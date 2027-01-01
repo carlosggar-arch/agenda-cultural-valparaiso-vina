@@ -1,0 +1,5287 @@
+{
+  "cold_load": {
+    "cities": [
+      "valparaiso",
+      "gijon"
+    ],
+    "origins": [
+      "github-pages",
+      "cloudflare"
+    ],
+    "roundtrip": "valparaiso->gijon->valparaiso",
+    "roundtrip_filter": "7-dias"
+  },
+  "core_execution": {
+    "authority": {
+      "mode": "ordinary"
+    },
+    "binding": {
+      "acquisition_shas": {
+        "gijon": "f3d2828ff8bb62a75b6c3e44cd727e03ba70ed28"
+      },
+      "core_sha": "330a3d0edf02d6eb1fb945ad644435267d927f9c",
+      "fence_sha256": "b9fc5e3ad188655ba6c3e268dd9286491481ceed62456d24d60ff07733a37a2b",
+      "finalizer": {
+        "run_attempt": 1,
+        "run_id": 53180464879
+      },
+      "intent_id": "3ab814ea57d7aeb8069358dc331e94af6dda67bb5818c744aeaa28d0980e0bf3",
+      "lineage_sha256": "e04985b22b8dd4aa3144b009a5bc3dfb716f1a2d47269324400ef799b5866d61",
+      "parent_sha": "2999a18d14ab08af4b977198a7aaefc7a7764933",
+      "public_sha": "816fffc1fb62e37d96cde74a7e15df093e04c642",
+      "publisher": {
+        "run_attempt": 1,
+        "run_id": 53179351828
+      },
+      "receipt_sha256": "608dbd0c1444dfe072f12dd76c62518c6bad5561a0411955e608a1b32a2e0eba",
+      "release_bundle_sha256": "373242d88c1ff5a0025af2c1db5d43a2e4a012b2ab88af3ea99a12b4b9bca042",
+      "release_id": "v271-bd253bbb886b",
+      "sigstore_bundle_sha256": "d877c03f7620d9a8849d724b983c57df544687e288a2c45431be5c3ec17ff9d0"
+    },
+    "binding_sha256": "399822806745d57886a3dd5e8ffe5a9414218fb77c42569fd2325df2f3b208d3",
+    "canonical": {
+      "run_attempt": 1,
+      "run_id": 53180705979
+    },
+    "contract": "core-publication-execution-binding",
+    "execution": {
+      "run_attempt": 1,
+      "run_id": 53180705979,
+      "workflow_head_sha": "816fffc1fb62e37d96cde74a7e15df093e04c642"
+    },
+    "role": "canonical",
+    "version": "2.0.0"
+  },
+  "critical_assets": {
+    "count": 15,
+    "local_sha256": {
+      "agenda_web.json": "d3b8d8f6c2a1597f2f82c3f349a47b7676113cadf3be9c30fcd605e5c53d620e",
+      "app/app.js": "34150b57a16c642e7c9f2a6a54cea7051ca6b8708d0ffd4c6d59d28a8e125e04",
+      "app/data/gijon/agenda_web.json": "6077b583b8813738495bcea599a8810ed25e22d21ad6341b68c54898f109ac9f",
+      "app/data/release-bundle.json": "373242d88c1ff5a0025af2c1db5d43a2e4a012b2ab88af3ea99a12b4b9bca042",
+      "app/data/source-registry.json": "b5f2579db0e707ed0f028922156d11bd95b8a0f3ccd47664d02680150be4417e",
+      "app/data/venue-registry.json": "c98c50157e7c0181b08925743ccfb2e4ae40bcca103b148d5ac1fca30f9dae34",
+      "app/event-image-renderer.mjs": "f13e4be42dcca64a609c28785d6807e10d4e6c2621bd20d0678549d748dbaea7",
+      "app/index.html": "8a6cde94f252f5f85267400d1f9d7b4106a2816fcc83159220c71f59db3ee321",
+      "app/pwa.js": "254d05c0837e35709c767074b700ae5d9c7115cfcdcf9071635ee168a550078a",
+      "app/release-version.js": "87de3824ed4434b68fe74c87e69d242befc8c52a1e64a898050c44cbc3ae4ae6",
+      "app/service-worker-assets.generated.js": "bb78021ba6ac3911d02243264d2205356b24bfee56f90336a1ee010fd6b4a858",
+      "assets/agenda.js": "bae8caf28b929e512997fdbaacbde6db9a5153fa45162e59006460ecc577cad5",
+      "assets/root-agenda-bootstrap.mjs": "57908771d0c852a74818144c010de9586889533908f9b107786b284d7cecc5df",
+      "fuentes_publicas.json": "1edd2261fe41a0c6e78402b9acc9e03383804e67ac009d97d836a991e9c54b95",
+      "index.html": "a9bd409b7941d9d59829edb3cd5ea8dbdef656f56d332dd37e08f283a22693da"
+    },
+    "network_reverified": true,
+    "origins_sha256": {
+      "cloudflare": {
+        "agenda_web.json": "d3b8d8f6c2a1597f2f82c3f349a47b7676113cadf3be9c30fcd605e5c53d620e",
+        "app/app.js": "34150b57a16c642e7c9f2a6a54cea7051ca6b8708d0ffd4c6d59d28a8e125e04",
+        "app/data/gijon/agenda_web.json": "6077b583b8813738495bcea599a8810ed25e22d21ad6341b68c54898f109ac9f",
+        "app/data/release-bundle.json": "373242d88c1ff5a0025af2c1db5d43a2e4a012b2ab88af3ea99a12b4b9bca042",
+        "app/data/source-registry.json": "b5f2579db0e707ed0f028922156d11bd95b8a0f3ccd47664d02680150be4417e",
+        "app/data/venue-registry.json": "c98c50157e7c0181b08925743ccfb2e4ae40bcca103b148d5ac1fca30f9dae34",
+        "app/event-image-renderer.mjs": "f13e4be42dcca64a609c28785d6807e10d4e6c2621bd20d0678549d748dbaea7",
+        "app/index.html": "8a6cde94f252f5f85267400d1f9d7b4106a2816fcc83159220c71f59db3ee321",
+        "app/pwa.js": "254d05c0837e35709c767074b700ae5d9c7115cfcdcf9071635ee168a550078a",
+        "app/release-version.js": "87de3824ed4434b68fe74c87e69d242befc8c52a1e64a898050c44cbc3ae4ae6",
+        "app/service-worker-assets.generated.js": "bb78021ba6ac3911d02243264d2205356b24bfee56f90336a1ee010fd6b4a858",
+        "assets/agenda.js": "bae8caf28b929e512997fdbaacbde6db9a5153fa45162e59006460ecc577cad5",
+        "assets/root-agenda-bootstrap.mjs": "57908771d0c852a74818144c010de9586889533908f9b107786b284d7cecc5df",
+        "fuentes_publicas.json": "1edd2261fe41a0c6e78402b9acc9e03383804e67ac009d97d836a991e9c54b95",
+        "index.html": "a9bd409b7941d9d59829edb3cd5ea8dbdef656f56d332dd37e08f283a22693da"
+      },
+      "github-pages": {
+        "agenda_web.json": "d3b8d8f6c2a1597f2f82c3f349a47b7676113cadf3be9c30fcd605e5c53d620e",
+        "app/app.js": "34150b57a16c642e7c9f2a6a54cea7051ca6b8708d0ffd4c6d59d28a8e125e04",
+        "app/data/gijon/agenda_web.json": "6077b583b8813738495bcea599a8810ed25e22d21ad6341b68c54898f109ac9f",
+        "app/data/release-bundle.json": "373242d88c1ff5a0025af2c1db5d43a2e4a012b2ab88af3ea99a12b4b9bca042",
+        "app/data/source-registry.json": "b5f2579db0e707ed0f028922156d11bd95b8a0f3ccd47664d02680150be4417e",
+        "app/data/venue-registry.json": "c98c50157e7c0181b08925743ccfb2e4ae40bcca103b148d5ac1fca30f9dae34",
+        "app/event-image-renderer.mjs": "f13e4be42dcca64a609c28785d6807e10d4e6c2621bd20d0678549d748dbaea7",
+        "app/index.html": "8a6cde94f252f5f85267400d1f9d7b4106a2816fcc83159220c71f59db3ee321",
+        "app/pwa.js": "254d05c0837e35709c767074b700ae5d9c7115cfcdcf9071635ee168a550078a",
+        "app/release-version.js": "87de3824ed4434b68fe74c87e69d242befc8c52a1e64a898050c44cbc3ae4ae6",
+        "app/service-worker-assets.generated.js": "bb78021ba6ac3911d02243264d2205356b24bfee56f90336a1ee010fd6b4a858",
+        "assets/agenda.js": "bae8caf28b929e512997fdbaacbde6db9a5153fa45162e59006460ecc577cad5",
+        "assets/root-agenda-bootstrap.mjs": "57908771d0c852a74818144c010de9586889533908f9b107786b284d7cecc5df",
+        "fuentes_publicas.json": "1edd2261fe41a0c6e78402b9acc9e03383804e67ac009d97d836a991e9c54b95",
+        "index.html": "a9bd409b7941d9d59829edb3cd5ea8dbdef656f56d332dd37e08f283a22693da"
+      }
+    }
+  },
+  "head_sha": "816fffc1fb62e37d96cde74a7e15df093e04c642",
+  "history_chain": {
+    "algorithm": "sha256",
+    "attestation_sha256": "73046e5a9deec44b358c5cc530af41da7fee3ad52d85019712cc7f3f7fee5e2a",
+    "previous_archive_sha256": "6734bd74a305ee068942649c7fdf06d093120e9ec53c4a8cd5c4f225fa77fcf0",
+    "previous_path": "data/releases/v271/2999a18d14ab08af4b977198a7aaefc7a7764933.json",
+    "schema_version": "1.0.0"
+  },
+  "official_event_images": {
+    "agenda_0768a1997baff439d954fa6c": {
+      "dimensions": [
+        240,
+        300
+      ],
+      "evidence_commit": "816fffc1fb62e37d96cde74a7e15df093e04c642",
+      "origin_url": null,
+      "origins_sha256": {
+        "cloudflare": "f58921df11fbbb56999e0b896b1c662e4069529cb1743258f3442c7d0f136219",
+        "github-pages": "f58921df11fbbb56999e0b896b1c662e4069529cb1743258f3442c7d0f136219"
+      },
+      "provenance_kind": "owned_publication",
+      "published_url": "./assets/event-images/valparaiso/f58921df11fbbb56999e0b89.webp",
+      "repository_path": "app/assets/event-images/valparaiso/f58921df11fbbb56999e0b89.webp",
+      "sha256": "f58921df11fbbb56999e0b896b1c662e4069529cb1743258f3442c7d0f136219",
+      "title": "Papanegro",
+      "visually_verified_surfaces": [
+        "app",
+        "web"
+      ]
+    },
+    "agenda_2041998389f2f0601826dd20": {
+      "dimensions": [
+        240,
+        300
+      ],
+      "evidence_commit": "816fffc1fb62e37d96cde74a7e15df093e04c642",
+      "origin_url": null,
+      "origins_sha256": {
+        "cloudflare": "cbbbc976e39e514fe0c90b7901c9bd66aa9be71c9e0da34941273aa07be2ee7d",
+        "github-pages": "cbbbc976e39e514fe0c90b7901c9bd66aa9be71c9e0da34941273aa07be2ee7d"
+      },
+      "provenance_kind": "owned_publication",
+      "published_url": "./assets/event-images/valparaiso/cbbbc976e39e514fe0c90b79.webp",
+      "repository_path": "app/assets/event-images/valparaiso/cbbbc976e39e514fe0c90b79.webp",
+      "sha256": "cbbbc976e39e514fe0c90b7901c9bd66aa9be71c9e0da34941273aa07be2ee7d",
+      "title": "Electrodomésticos",
+      "visually_verified_surfaces": [
+        "app",
+        "web"
+      ]
+    }
+  },
+  "publication_state": "published_and_visually_verified",
+  "release": 271,
+  "release_fingerprint": "bd253bbb886b75cf4c6390d22e7b9dcb22a074e32cff6f2972a6f6cff35d18fb",
+  "release_id": "v271-bd253bbb886b",
+  "schema_version": "1.0.0",
+  "verified_at": "2027-01-01T18:32:17Z",
+  "warm_reopen": {
+    "cloudflare": {
+      "cold_seconds": 1.16,
+      "processed_cache": "ready",
+      "release": 271,
+      "speedup": 1.67,
+      "viewport": "390x844",
+      "warm_seconds": 0.69
+    },
+    "github-pages": {
+      "cold_seconds": 1.58,
+      "processed_cache": "ready",
+      "release": 271,
+      "speedup": 3.61,
+      "viewport": "390x844",
+      "warm_seconds": 0.44
+    }
+  },
+  "web_pwa_exact_id_parity": {
+    "at": "2027-01-01T18:31:00Z",
+    "rows": [
+      {
+        "at": "2027-01-01T18:31:00Z",
+        "city": "gijon",
+        "count": 35,
+        "ids": [
+          "agenda_gijon_0c8bd2f0994aa51f",
+          "agenda_gijon_b26e0067cb3912d9",
+          "gijon_bioparc_acuario_gijon_fc60f8f5812f8e7a",
+          "agenda_gijon_7c6a8a011acc419d",
+          "agenda_gijon_2b14850f51dfc48b",
+          "agenda_gijon_57c888241143271d",
+          "agenda_gijon_48a449007f822874",
+          "gijon_laboral_ciudad_cultura_5ae5056634dd9513",
+          "agenda_gijon_1b2dce7b0a5d4164",
+          "gijon_laboral_ciudad_cultura_a06331fc6e92663c",
+          "agenda_gijon_f7702dbc1a843b8f",
+          "agenda_gijon_36e2a88706d8d9b5",
+          "agenda_gijon_672710420bf2e4e0",
+          "gijon_ciclismo_asturias_66b7c0fa37d98819",
+          "gijon_laboral_ciudad_cultura_229d3806419a20b4",
+          "agenda_gijon_d283b64ab45bec74",
+          "gijon_bioparc_acuario_gijon_24f3e3ccf5689f56",
+          "gijon_bioparc_acuario_gijon_53eba1cf20c1b540",
+          "gijon_camara_recinto_ferial_gijon_b9c7cac5454579a6",
+          "agenda_gijon_f8f47ef86533faa0",
+          "agenda_gijon_e9bd8866eed2800a",
+          "agenda_gijon_b1d110560816ce46",
+          "agenda_gijon_84b57d588c4463bd",
+          "agenda_gijon_8c682d1527b32ed6",
+          "agenda_gijon_9b6cafbe655b42ed",
+          "agenda_gijon_66cd55d71284f5aa",
+          "agenda_gijon_e98bbd102414cbb3",
+          "gijon_laboral_centro_arte_de61cb2048c21ecb",
+          "gijon_laboral_centro_arte_39eabbc5bd5344aa",
+          "gijon_laboral_centro_arte_0ae89f171df00083",
+          "gijon_laboral_centro_arte_8a79c3f263886c44",
+          "agenda_gijon_8024b9d1208572de",
+          "agenda_gijon_101ee4ae0421e50f",
+          "agenda_gijon_12d27e02dceaa453",
+          "agenda_gijon_8c186635513dfe9f"
+        ],
+        "origin": "cloudflare",
+        "presentation": [
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_0c8bd2f0994aa51f",
+            "section": "7-dias",
+            "temporal": "today"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_b26e0067cb3912d9",
+            "section": "7-dias",
+            "temporal": "today"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "gijon_bioparc_acuario_gijon_fc60f8f5812f8e7a",
+            "section": "7-dias",
+            "temporal": "today"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_7c6a8a011acc419d",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_2b14850f51dfc48b",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_57c888241143271d",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_48a449007f822874",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_laboral_ciudad_cultura_5ae5056634dd9513",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_1b2dce7b0a5d4164",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "teatro",
+            "id": "gijon_laboral_ciudad_cultura_a06331fc6e92663c",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_f7702dbc1a843b8f",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_36e2a88706d8d9b5",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_672710420bf2e4e0",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "deportes-actividad-fisica",
+            "id": "gijon_ciclismo_asturias_66b7c0fa37d98819",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "teatro",
+            "id": "gijon_laboral_ciudad_cultura_229d3806419a20b4",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_d283b64ab45bec74",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "gijon_bioparc_acuario_gijon_24f3e3ccf5689f56",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "gijon_bioparc_acuario_gijon_53eba1cf20c1b540",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "ferias-vida-local",
+            "id": "gijon_camara_recinto_ferial_gijon_b9c7cac5454579a6",
+            "section": "7-dias",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_f8f47ef86533faa0",
+            "section": "7-dias",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_e9bd8866eed2800a",
+            "section": "7-dias",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_b1d110560816ce46",
+            "section": "7-dias",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_84b57d588c4463bd",
+            "section": "7-dias",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_8c682d1527b32ed6",
+            "section": "7-dias",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_9b6cafbe655b42ed",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_66cd55d71284f5aa",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_e98bbd102414cbb3",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "gijon_laboral_centro_arte_de61cb2048c21ecb",
+            "section": "7-dias",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "gijon_laboral_centro_arte_39eabbc5bd5344aa",
+            "section": "7-dias",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "gijon_laboral_centro_arte_0ae89f171df00083",
+            "section": "7-dias",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "gijon_laboral_centro_arte_8a79c3f263886c44",
+            "section": "7-dias",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_8024b9d1208572de",
+            "section": "7-dias",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_101ee4ae0421e50f",
+            "section": "7-dias",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_12d27e02dceaa453",
+            "section": "7-dias",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_8c186635513dfe9f",
+            "section": "7-dias",
+            "temporal": "ongoing"
+          }
+        ],
+        "state": "7-dias"
+      },
+      {
+        "at": "2027-01-01T18:31:00Z",
+        "city": "gijon",
+        "count": 18,
+        "ids": [
+          "agenda_gijon_0c8bd2f0994aa51f",
+          "agenda_gijon_b26e0067cb3912d9",
+          "gijon_bioparc_acuario_gijon_fc60f8f5812f8e7a",
+          "gijon_camara_recinto_ferial_gijon_b9c7cac5454579a6",
+          "agenda_gijon_f8f47ef86533faa0",
+          "agenda_gijon_e9bd8866eed2800a",
+          "agenda_gijon_b1d110560816ce46",
+          "agenda_gijon_84b57d588c4463bd",
+          "agenda_gijon_8c682d1527b32ed6",
+          "gijon_laboral_centro_arte_de61cb2048c21ecb",
+          "gijon_laboral_centro_arte_39eabbc5bd5344aa",
+          "gijon_laboral_centro_arte_0ae89f171df00083",
+          "gijon_laboral_centro_arte_8a79c3f263886c44",
+          "agenda_gijon_8024b9d1208572de",
+          "agenda_gijon_101ee4ae0421e50f",
+          "agenda_gijon_12d27e02dceaa453",
+          "agenda_gijon_8c186635513dfe9f",
+          "agenda_gijon_7c6a8a011acc419d"
+        ],
+        "origin": "cloudflare",
+        "presentation": [
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_0c8bd2f0994aa51f",
+            "section": "hoy",
+            "temporal": "today"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_b26e0067cb3912d9",
+            "section": "hoy",
+            "temporal": "today"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "gijon_bioparc_acuario_gijon_fc60f8f5812f8e7a",
+            "section": "hoy",
+            "temporal": "today"
+          },
+          {
+            "category": "ferias-vida-local",
+            "id": "gijon_camara_recinto_ferial_gijon_b9c7cac5454579a6",
+            "section": "hoy",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_f8f47ef86533faa0",
+            "section": "hoy",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_e9bd8866eed2800a",
+            "section": "hoy",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_b1d110560816ce46",
+            "section": "hoy",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_84b57d588c4463bd",
+            "section": "hoy",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_8c682d1527b32ed6",
+            "section": "hoy",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "gijon_laboral_centro_arte_de61cb2048c21ecb",
+            "section": "hoy",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "gijon_laboral_centro_arte_39eabbc5bd5344aa",
+            "section": "hoy",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "gijon_laboral_centro_arte_0ae89f171df00083",
+            "section": "hoy",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "gijon_laboral_centro_arte_8a79c3f263886c44",
+            "section": "hoy",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_8024b9d1208572de",
+            "section": "hoy",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_101ee4ae0421e50f",
+            "section": "hoy",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_12d27e02dceaa453",
+            "section": "hoy",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_8c186635513dfe9f",
+            "section": "hoy",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_7c6a8a011acc419d",
+            "section": "hoy",
+            "temporal": "ongoing"
+          }
+        ],
+        "state": "hoy"
+      },
+      {
+        "at": "2027-01-01T18:31:00Z",
+        "city": "gijon",
+        "count": 146,
+        "ids": [
+          "agenda_gijon_0c8bd2f0994aa51f",
+          "agenda_gijon_b26e0067cb3912d9",
+          "gijon_bioparc_acuario_gijon_fc60f8f5812f8e7a",
+          "agenda_gijon_7c6a8a011acc419d",
+          "agenda_gijon_2b14850f51dfc48b",
+          "agenda_gijon_57c888241143271d",
+          "agenda_gijon_48a449007f822874",
+          "gijon_laboral_ciudad_cultura_5ae5056634dd9513",
+          "agenda_gijon_1b2dce7b0a5d4164",
+          "gijon_laboral_ciudad_cultura_a06331fc6e92663c",
+          "agenda_gijon_f7702dbc1a843b8f",
+          "agenda_gijon_36e2a88706d8d9b5",
+          "agenda_gijon_672710420bf2e4e0",
+          "gijon_ciclismo_asturias_66b7c0fa37d98819",
+          "gijon_laboral_ciudad_cultura_229d3806419a20b4",
+          "agenda_gijon_d283b64ab45bec74",
+          "gijon_bioparc_acuario_gijon_24f3e3ccf5689f56",
+          "gijon_bioparc_acuario_gijon_53eba1cf20c1b540",
+          "gijon_camara_recinto_ferial_gijon_b9c7cac5454579a6",
+          "agenda_gijon_f8f47ef86533faa0",
+          "agenda_gijon_e9bd8866eed2800a",
+          "agenda_gijon_b1d110560816ce46",
+          "agenda_gijon_8c40e10547cd7f46",
+          "agenda_gijon_3de349a8b8a3998c",
+          "agenda_gijon_84b57d588c4463bd",
+          "agenda_gijon_8c682d1527b32ed6",
+          "agenda_gijon_9b6cafbe655b42ed",
+          "agenda_gijon_66cd55d71284f5aa",
+          "agenda_gijon_e98bbd102414cbb3",
+          "gijon_ciclismo_asturias_f852a247d668d486",
+          "agenda_gijon_01eb090399c4d6de",
+          "agenda_gijon_7000f879cd89e27b",
+          "agenda_gijon_41f6ffb7242df23a",
+          "agenda_gijon_cd255e4a56b111d5",
+          "gijon_laboral_ciudad_cultura_ecf39bf6542d5e24",
+          "gijon_meidinerz_jazz_club_e67b86d79ddf8451",
+          "gijon_meidinerz_jazz_club_1197cf0bb7a3e57c",
+          "gijon_meidinerz_jazz_club_c7a260c59d132ed6",
+          "agenda_gijon_47a721fbf22a4cf3",
+          "gijon_meidinerz_jazz_club_320cdaac8cf19a61",
+          "agenda_gijon_58d143949799f7f5",
+          "gijon_camara_recinto_ferial_gijon_7e543fd6e6a865e5",
+          "agenda_gijon_1a0adb781e1cf108",
+          "agenda_gijon_3a577b9efc985ce8",
+          "gijon_gijon_arena_b95cb9f7ddc30b2b",
+          "gijon_meidinerz_jazz_club_0ed4fbb9942774fc",
+          "gijon_teatro_albeniz_gijon_1107e6acaaa8c477",
+          "gijon_bioparc_acuario_gijon_66d3554cbe086981",
+          "agenda_gijon_1605a766ecc46b2d",
+          "agenda_gijon_5a8c75d4fac807da",
+          "agenda_gijon_a8028387ad1ab5f7",
+          "agenda_gijon_0876b3ad7fb1276e",
+          "agenda_gijon_87feae3afd7abd99",
+          "agenda_gijon_d03738bcdee2ae45",
+          "agenda_gijon_ce97d4b08adbe8f1",
+          "agenda_gijon_0b7275aab27561c0",
+          "agenda_gijon_fc3868c1e7901224",
+          "agenda_gijon_719a6f0b7d0fde80",
+          "agenda_gijon_d9d12ced9f5ea860",
+          "agenda_gijon_c776bf548e86e007",
+          "gijon_teatro_albeniz_gijon_a46df0b9d5b22a90",
+          "gijon_meidinerz_jazz_club_bcfaeaa9e7528f1c",
+          "gijon_meidinerz_jazz_club_f9d9d4a88808dbd9",
+          "gijon_camara_recinto_ferial_gijon_002196566365628c",
+          "agenda_gijon_607633857588cad0",
+          "gijon_teatro_albeniz_gijon_bcaa60454196267d",
+          "gijon_camara_recinto_ferial_gijon_11735f1b95b69129",
+          "agenda_gijon_c9925f72e337fd74",
+          "agenda_gijon_c0c69ba9f435a6a0",
+          "gijon_gijon_arena_67a184e4bad47b06",
+          "agenda_gijon_154d9c034c7b1813",
+          "gijon_teatro_albeniz_gijon_616c8946833ba089",
+          "gijon_teatro_albeniz_gijon_3d2a82a1457c41ab",
+          "gijon_camara_recinto_ferial_gijon_789b9ccaf015b58c",
+          "agenda_gijon_85f767999a408952",
+          "agenda_gijon_20335a962b95d8a9",
+          "agenda_gijon_d291b84ee41b4f40",
+          "agenda_gijon_f8175d5b3228d631",
+          "agenda_gijon_d1848a2ee83deae7",
+          "agenda_gijon_57e3f47390c9adc3",
+          "gijon_teatro_albeniz_gijon_828f0ea6d4e7af0b",
+          "gijon_gijon_arena_08b1cd9debeebc48",
+          "gijon_teatro_albeniz_gijon_26e6c7bc35a0d911",
+          "agenda_gijon_037971f49bb6759c",
+          "gijon_gijon_arena_73aa4ff9d5786e79",
+          "agenda_gijon_6204e6c6b149d366",
+          "agenda_gijon_0db3954357f1148e",
+          "gijon_teatro_albeniz_gijon_c92c54db2f193ccc",
+          "gijon_teatro_albeniz_gijon_13fd1445daf85ce0",
+          "gijon_teatro_albeniz_gijon_303609e125fa52d3",
+          "agenda_gijon_cde4a9d54277206a",
+          "agenda_gijon_0af809f76c415350",
+          "gijon_teatro_albeniz_gijon_2b2f3d7043897b72",
+          "gijon_laboral_ciudad_cultura_4ec1d6d29b9f7752",
+          "agenda_gijon_c4a05b6a2740ca7b",
+          "gijon_laboral_ciudad_cultura_312e78286078f0c5",
+          "agenda_gijon_bbb486e40dcc6586",
+          "gijon_gijon_arena_cc65641049aaf08c",
+          "gijon_camara_recinto_ferial_gijon_1c1b2dddcb0f1926",
+          "gijon_gijon_arena_2da7ef16f470824a",
+          "gijon_camara_recinto_ferial_gijon_ac5f2ae173678416",
+          "agenda_gijon_3238065ebf4a2f9f",
+          "agenda_gijon_1200967ccdf6a6e3",
+          "agenda_gijon_ed6dde11b23a65ba",
+          "agenda_gijon_3960f2c2c7347476",
+          "gijon_laboral_ciudad_cultura_c3290c6e650368f9",
+          "gijon_gijon_arena_2563150fc9160922",
+          "agenda_gijon_9119fe2616531caf",
+          "agenda_gijon_0e59f5c4050d06f7",
+          "agenda_gijon_615c9c7078230b45",
+          "agenda_gijon_e01e5524028d2603",
+          "agenda_gijon_ca5a862f52e97782",
+          "agenda_gijon_5db503a4ec5d4097",
+          "agenda_gijon_3e2bd508dd8e1ca5",
+          "agenda_gijon_41104788da36f6d5",
+          "agenda_gijon_8c787d611eb06d56",
+          "agenda_gijon_55bfd5b278b2c329",
+          "agenda_gijon_56907aa5fb2c60e5",
+          "agenda_gijon_09748bddd2f79bd4",
+          "agenda_gijon_96191c99d1f2f413",
+          "agenda_gijon_742ddaf0143e609f",
+          "agenda_gijon_9d986cba2dcece39",
+          "agenda_gijon_06b02933f7c6776a",
+          "agenda_gijon_83d3aa9d098895cc",
+          "agenda_gijon_c5fe5b41973d8c68",
+          "agenda_gijon_a1dea1a9cdd60abd",
+          "agenda_gijon_a5abf6802b6462e4",
+          "gijon_gijon_arena_87c95316453ed9f4",
+          "agenda_gijon_7b4e8b2461858ff7",
+          "agenda_gijon_cb276d1cbead2722",
+          "agenda_gijon_4b19d6ee47c89791",
+          "agenda_gijon_313825e159d8808f",
+          "agenda_gijon_1ce7e6384f34783a",
+          "agenda_gijon_26ad9eab85dca661",
+          "agenda_gijon_97c9e3446e913167",
+          "gijon_gijon_arena_9478583da3d03158",
+          "gijon_camara_recinto_ferial_gijon_107bd0657a6e9096",
+          "agenda_gijon_ff462b89b0f48bb2",
+          "gijon_laboral_centro_arte_de61cb2048c21ecb",
+          "gijon_laboral_centro_arte_39eabbc5bd5344aa",
+          "gijon_laboral_centro_arte_0ae89f171df00083",
+          "gijon_laboral_centro_arte_8a79c3f263886c44",
+          "agenda_gijon_8024b9d1208572de",
+          "agenda_gijon_101ee4ae0421e50f",
+          "agenda_gijon_12d27e02dceaa453",
+          "agenda_gijon_8c186635513dfe9f"
+        ],
+        "origin": "cloudflare",
+        "presentation": [
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_0c8bd2f0994aa51f",
+            "section": "todos",
+            "temporal": "today"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_b26e0067cb3912d9",
+            "section": "todos",
+            "temporal": "today"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "gijon_bioparc_acuario_gijon_fc60f8f5812f8e7a",
+            "section": "todos",
+            "temporal": "today"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_7c6a8a011acc419d",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_2b14850f51dfc48b",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_57c888241143271d",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_48a449007f822874",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_laboral_ciudad_cultura_5ae5056634dd9513",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_1b2dce7b0a5d4164",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "teatro",
+            "id": "gijon_laboral_ciudad_cultura_a06331fc6e92663c",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_f7702dbc1a843b8f",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_36e2a88706d8d9b5",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_672710420bf2e4e0",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "deportes-actividad-fisica",
+            "id": "gijon_ciclismo_asturias_66b7c0fa37d98819",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "teatro",
+            "id": "gijon_laboral_ciudad_cultura_229d3806419a20b4",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_d283b64ab45bec74",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "gijon_bioparc_acuario_gijon_24f3e3ccf5689f56",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "gijon_bioparc_acuario_gijon_53eba1cf20c1b540",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "ferias-vida-local",
+            "id": "gijon_camara_recinto_ferial_gijon_b9c7cac5454579a6",
+            "section": "todos",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_f8f47ef86533faa0",
+            "section": "todos",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_e9bd8866eed2800a",
+            "section": "todos",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_b1d110560816ce46",
+            "section": "todos",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_8c40e10547cd7f46",
+            "section": "todos",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_3de349a8b8a3998c",
+            "section": "todos",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_84b57d588c4463bd",
+            "section": "todos",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_8c682d1527b32ed6",
+            "section": "todos",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_9b6cafbe655b42ed",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_66cd55d71284f5aa",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_e98bbd102414cbb3",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "deportes-actividad-fisica",
+            "id": "gijon_ciclismo_asturias_f852a247d668d486",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "charlas-conferencias",
+            "id": "agenda_gijon_01eb090399c4d6de",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_7000f879cd89e27b",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "cine",
+            "id": "agenda_gijon_41f6ffb7242df23a",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_cd255e4a56b111d5",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "gijon_laboral_ciudad_cultura_ecf39bf6542d5e24",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_meidinerz_jazz_club_e67b86d79ddf8451",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_meidinerz_jazz_club_1197cf0bb7a3e57c",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_meidinerz_jazz_club_c7a260c59d132ed6",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "literatura",
+            "id": "agenda_gijon_47a721fbf22a4cf3",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_meidinerz_jazz_club_320cdaac8cf19a61",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_58d143949799f7f5",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_camara_recinto_ferial_gijon_7e543fd6e6a865e5",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_1a0adb781e1cf108",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_3a577b9efc985ce8",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_gijon_arena_b95cb9f7ddc30b2b",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_meidinerz_jazz_club_0ed4fbb9942774fc",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_teatro_albeniz_gijon_1107e6acaaa8c477",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "gijon_bioparc_acuario_gijon_66d3554cbe086981",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_1605a766ecc46b2d",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_5a8c75d4fac807da",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_a8028387ad1ab5f7",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "cine",
+            "id": "agenda_gijon_0876b3ad7fb1276e",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_87feae3afd7abd99",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_d03738bcdee2ae45",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "charlas-conferencias",
+            "id": "agenda_gijon_ce97d4b08adbe8f1",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_0b7275aab27561c0",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "charlas-conferencias",
+            "id": "agenda_gijon_fc3868c1e7901224",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_719a6f0b7d0fde80",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_d9d12ced9f5ea860",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "cine",
+            "id": "agenda_gijon_c776bf548e86e007",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_teatro_albeniz_gijon_a46df0b9d5b22a90",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_meidinerz_jazz_club_bcfaeaa9e7528f1c",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_meidinerz_jazz_club_f9d9d4a88808dbd9",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "gijon_camara_recinto_ferial_gijon_002196566365628c",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_607633857588cad0",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_teatro_albeniz_gijon_bcaa60454196267d",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_camara_recinto_ferial_gijon_11735f1b95b69129",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_c9925f72e337fd74",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "cine",
+            "id": "agenda_gijon_c0c69ba9f435a6a0",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_gijon_arena_67a184e4bad47b06",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_154d9c034c7b1813",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_teatro_albeniz_gijon_616c8946833ba089",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_teatro_albeniz_gijon_3d2a82a1457c41ab",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "gijon_camara_recinto_ferial_gijon_789b9ccaf015b58c",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "charlas-conferencias",
+            "id": "agenda_gijon_85f767999a408952",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_20335a962b95d8a9",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "charlas-conferencias",
+            "id": "agenda_gijon_d291b84ee41b4f40",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_f8175d5b3228d631",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "charlas-conferencias",
+            "id": "agenda_gijon_d1848a2ee83deae7",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_57e3f47390c9adc3",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_teatro_albeniz_gijon_828f0ea6d4e7af0b",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_gijon_arena_08b1cd9debeebc48",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_teatro_albeniz_gijon_26e6c7bc35a0d911",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_037971f49bb6759c",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_gijon_arena_73aa4ff9d5786e79",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_6204e6c6b149d366",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_0db3954357f1148e",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_teatro_albeniz_gijon_c92c54db2f193ccc",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_teatro_albeniz_gijon_13fd1445daf85ce0",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_teatro_albeniz_gijon_303609e125fa52d3",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "charlas-conferencias",
+            "id": "agenda_gijon_cde4a9d54277206a",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_0af809f76c415350",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_teatro_albeniz_gijon_2b2f3d7043897b72",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_laboral_ciudad_cultura_4ec1d6d29b9f7752",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_c4a05b6a2740ca7b",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_laboral_ciudad_cultura_312e78286078f0c5",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_bbb486e40dcc6586",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_gijon_arena_cc65641049aaf08c",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_camara_recinto_ferial_gijon_1c1b2dddcb0f1926",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_gijon_arena_2da7ef16f470824a",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_camara_recinto_ferial_gijon_ac5f2ae173678416",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_3238065ebf4a2f9f",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_1200967ccdf6a6e3",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_ed6dde11b23a65ba",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_3960f2c2c7347476",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_laboral_ciudad_cultura_c3290c6e650368f9",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_gijon_arena_2563150fc9160922",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_9119fe2616531caf",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_0e59f5c4050d06f7",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_615c9c7078230b45",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_e01e5524028d2603",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_ca5a862f52e97782",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_5db503a4ec5d4097",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_3e2bd508dd8e1ca5",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_41104788da36f6d5",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_8c787d611eb06d56",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_55bfd5b278b2c329",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_56907aa5fb2c60e5",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_09748bddd2f79bd4",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_96191c99d1f2f413",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_742ddaf0143e609f",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_9d986cba2dcece39",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_06b02933f7c6776a",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_83d3aa9d098895cc",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_c5fe5b41973d8c68",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_a1dea1a9cdd60abd",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_a5abf6802b6462e4",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_gijon_arena_87c95316453ed9f4",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_7b4e8b2461858ff7",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_cb276d1cbead2722",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_4b19d6ee47c89791",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_313825e159d8808f",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_1ce7e6384f34783a",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_26ad9eab85dca661",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_97c9e3446e913167",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_gijon_arena_9478583da3d03158",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "ferias-vida-local",
+            "id": "gijon_camara_recinto_ferial_gijon_107bd0657a6e9096",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "naturaleza-aire-libre",
+            "id": "agenda_gijon_ff462b89b0f48bb2",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "gijon_laboral_centro_arte_de61cb2048c21ecb",
+            "section": "todos",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "gijon_laboral_centro_arte_39eabbc5bd5344aa",
+            "section": "todos",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "gijon_laboral_centro_arte_0ae89f171df00083",
+            "section": "todos",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "gijon_laboral_centro_arte_8a79c3f263886c44",
+            "section": "todos",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_8024b9d1208572de",
+            "section": "todos",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_101ee4ae0421e50f",
+            "section": "todos",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_12d27e02dceaa453",
+            "section": "todos",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_8c186635513dfe9f",
+            "section": "todos",
+            "temporal": "ongoing"
+          }
+        ],
+        "state": "todos"
+      },
+      {
+        "at": "2027-01-01T18:31:00Z",
+        "city": "valparaiso",
+        "count": 17,
+        "ids": [
+          "agenda_c10f05b0d5f85bdce2048fc1",
+          "agenda_portaltickets_valparaiso_20f25d253df28689",
+          "agenda_b643201aa1baba1925c96929",
+          "agenda_622f1444ac2137b87c84f565",
+          "agenda_c417e35e3b411d32294299b1",
+          "agenda_44bf1b0fafc495c3125b1ff7",
+          "agenda_f66a594058661602bd7f174a",
+          "agenda_d3f6a359ac0f7d656a553d0f",
+          "agenda_7c51d9b8d2fe3bf838c455ff",
+          "agenda_926d40b4304597980cbe1428",
+          "agenda_790f5d1b4668da6b55f83e15",
+          "agenda_a11aaf2e48e937a87a953d90",
+          "agenda_9a56bfd8b39a1188ce72f0f0",
+          "agenda_portaltickets_valparaiso_5105be91a29b6972",
+          "agenda_dc09cb54ae6c80d7abdd6373",
+          "agenda_df58d73b66d663535b4e1ea7",
+          "agenda_b8615683c34be8a48af60a5e"
+        ],
+        "origin": "cloudflare",
+        "presentation": [
+          {
+            "category": "exposiciones",
+            "id": "agenda_c10f05b0d5f85bdce2048fc1",
+            "section": "7-dias",
+            "temporal": "today"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_20f25d253df28689",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_b643201aa1baba1925c96929",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cine",
+            "id": "agenda_622f1444ac2137b87c84f565",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_c417e35e3b411d32294299b1",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_44bf1b0fafc495c3125b1ff7",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_f66a594058661602bd7f174a",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_d3f6a359ac0f7d656a553d0f",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_7c51d9b8d2fe3bf838c455ff",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_926d40b4304597980cbe1428",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_790f5d1b4668da6b55f83e15",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_a11aaf2e48e937a87a953d90",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_9a56bfd8b39a1188ce72f0f0",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_5105be91a29b6972",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "deportes-actividad-fisica",
+            "id": "agenda_dc09cb54ae6c80d7abdd6373",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "deportes-actividad-fisica",
+            "id": "agenda_df58d73b66d663535b4e1ea7",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_b8615683c34be8a48af60a5e",
+            "section": "7-dias",
+            "temporal": "ongoing"
+          }
+        ],
+        "state": "7-dias"
+      },
+      {
+        "at": "2027-01-01T18:31:00Z",
+        "city": "valparaiso",
+        "count": 3,
+        "ids": [
+          "agenda_c10f05b0d5f85bdce2048fc1",
+          "agenda_b8615683c34be8a48af60a5e",
+          "agenda_f66a594058661602bd7f174a"
+        ],
+        "origin": "cloudflare",
+        "presentation": [
+          {
+            "category": "exposiciones",
+            "id": "agenda_c10f05b0d5f85bdce2048fc1",
+            "section": "hoy",
+            "temporal": "today"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_b8615683c34be8a48af60a5e",
+            "section": "hoy",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_f66a594058661602bd7f174a",
+            "section": "hoy",
+            "temporal": "ongoing"
+          }
+        ],
+        "state": "hoy"
+      },
+      {
+        "at": "2027-01-01T18:31:00Z",
+        "city": "valparaiso",
+        "count": 135,
+        "ids": [
+          "agenda_c10f05b0d5f85bdce2048fc1",
+          "agenda_portaltickets_valparaiso_20f25d253df28689",
+          "agenda_b643201aa1baba1925c96929",
+          "agenda_622f1444ac2137b87c84f565",
+          "agenda_c417e35e3b411d32294299b1",
+          "agenda_44bf1b0fafc495c3125b1ff7",
+          "agenda_f66a594058661602bd7f174a",
+          "agenda_d3f6a359ac0f7d656a553d0f",
+          "agenda_7c51d9b8d2fe3bf838c455ff",
+          "agenda_926d40b4304597980cbe1428",
+          "agenda_790f5d1b4668da6b55f83e15",
+          "agenda_a11aaf2e48e937a87a953d90",
+          "agenda_9a56bfd8b39a1188ce72f0f0",
+          "agenda_portaltickets_valparaiso_5105be91a29b6972",
+          "agenda_portaltickets_valparaiso_3e8f9abc8bbf1735",
+          "agenda_portaltickets_valparaiso_0d795fcaf8ea97ba",
+          "agenda_1437575bbf94f679f142d9f3",
+          "agenda_portaltickets_valparaiso_2fe86e9eaaa23789",
+          "agenda_e85ef171672cc5f2402b2a9b",
+          "agenda_portaltickets_valparaiso_daff07704502a5a7",
+          "agenda_trotamundos_9b0beefab1221e0256d6",
+          "agenda_portaltickets_valparaiso_5df719e086543052",
+          "agenda_portaltickets_valparaiso_ae55ec84189b4b44",
+          "agenda_2e68d7a51d102c28547cd122",
+          "agenda_portaltickets_valparaiso_faa57e9a5ade39a5",
+          "agenda_portaltickets_valparaiso_97e59b9fae8b6279",
+          "agenda_portaltickets_valparaiso_fe6f8570be2f4a91",
+          "agenda_portaltickets_valparaiso_5c0c3d410dc65672",
+          "agenda_portaltickets_valparaiso_a3c40ccd624dae7e",
+          "agenda_portaltickets_valparaiso_98be67e9c95fb358",
+          "agenda_portaltickets_valparaiso_16466f53d9f19635",
+          "agenda_portaltickets_valparaiso_f05a1502430db146",
+          "agenda_portaltickets_valparaiso_48cc03e5eb20f534",
+          "agenda_b8e4597965f721ba8f984f01",
+          "agenda_portaltickets_valparaiso_c10a733084905f62",
+          "agenda_portaltickets_valparaiso_5977144c97e20b75",
+          "agenda_portaltickets_valparaiso_9cc83922fcba3b5c",
+          "agenda_portaltickets_valparaiso_6f129e31c54e2070",
+          "agenda_14d0dedaf35f4558bef85435",
+          "agenda_3b4b23b90da063b190fecb3d",
+          "agenda_0768a1997baff439d954fa6c",
+          "agenda_cbc9dfca30748916f182fcab",
+          "agenda_portaltickets_valparaiso_940307b33407d038",
+          "agenda_portaltickets_valparaiso_354accee3ea44e45",
+          "agenda_296f628dedce8bfc424dbdbb",
+          "agenda_portaltickets_valparaiso_c77303c9f9f25468",
+          "agenda_portaltickets_valparaiso_53bc49f922bdba8f",
+          "agenda_a2b6ed0a182404ec1e2c3595",
+          "agenda_3115d535e53a1055678728ba",
+          "agenda_portaltickets_valparaiso_47bffbc1b0151c4b",
+          "agenda_portaltickets_valparaiso_7ab2ed83cfc38cfd",
+          "agenda_b9a75a5be94cd92cf6c738b8",
+          "agenda_721e5e910f24061dd75b822f",
+          "agenda_b2d2dca07831f8375015a024",
+          "agenda_portaltickets_valparaiso_0b1992db23887502",
+          "agenda_portaltickets_valparaiso_0ea46f7056a9e25c",
+          "agenda_portaltickets_valparaiso_7c484d0cc414807e",
+          "agenda_portaltickets_valparaiso_7ff80acb975ce134",
+          "agenda_portaltickets_valparaiso_9e934076bf977af5",
+          "agenda_portaltickets_valparaiso_a98a57c3a82cba9b",
+          "agenda_portaltickets_valparaiso_861a519207bbfb6c",
+          "agenda_portaltickets_valparaiso_ca7e820b61c7f8c7",
+          "agenda_portaltickets_valparaiso_4875a3256ad37f46",
+          "agenda_29bbd79f51c5410c905b7555",
+          "agenda_2041998389f2f0601826dd20",
+          "agenda_portaltickets_valparaiso_e2d31241601f7ef3",
+          "agenda_portaltickets_valparaiso_f53531eeb682cf68",
+          "agenda_portaltickets_valparaiso_f687db76bd383e15",
+          "agenda_portaltickets_valparaiso_c5fc9d377404c7b5",
+          "agenda_d5f1e394ad76f8ee1646ceae",
+          "agenda_portaltickets_valparaiso_635bdf54ae9ad2c5",
+          "agenda_146aaa9e5703ae88cd59ad79",
+          "agenda_726f9751efb6cd6644ad6eac",
+          "agenda_portaltickets_valparaiso_a6072ebf9c840853",
+          "agenda_c264e5dbc093bad8f91f4d6b",
+          "agenda_78d17f507d583f30d252d4b8",
+          "agenda_e1b527a4e2249fa8fd75bdc1",
+          "agenda_fb19aae29dcc86517da664b2",
+          "agenda_portaltickets_valparaiso_a8043bfc8b377c8f",
+          "agenda_59cfa3d69ae928c204ec4129",
+          "agenda_portaltickets_valparaiso_c214b5d00fad1898",
+          "agenda_0136c1899d2b762e147b210c",
+          "agenda_portaltickets_valparaiso_5cad6903c26cd176",
+          "agenda_portaltickets_valparaiso_356f36857e758aa0",
+          "agenda_41eb67dc9b31605b996f747a",
+          "agenda_museo_maritimo_nacional_30fce959a909e46f",
+          "agenda_portaltickets_valparaiso_b61e01eb42752aba",
+          "agenda_7969e6cda790aa3236831dcb",
+          "agenda_7edcf94375f7fd4112ed606a",
+          "agenda_cdcc58aef9bd5680eadf5bb0",
+          "agenda_8c7b845ec4ac41dc122f5b30",
+          "agenda_dc09cb54ae6c80d7abdd6373",
+          "agenda_df58d73b66d663535b4e1ea7",
+          "agenda_f9ca69e94f817351e0c63248",
+          "agenda_b8615683c34be8a48af60a5e",
+          "agenda_a475633dae49c81dc0aded04",
+          "agenda_0c0b66b104dfc14d0d53f4dc",
+          "agenda_21f76fe22f261356123886b1",
+          "agenda_05ea1b255498fd586b74793c",
+          "agenda_1ec1256c3363bbc642176b9c",
+          "agenda_3675588184f3dfeeb8ad5029",
+          "agenda_f34197002e1f0feb6ec0ef4f",
+          "agenda_90e4eeddf86108b53b2f1f03",
+          "agenda_0075312eff91bf8ee6d4005b",
+          "agenda_1fb0670e949fe3d00eb6bc36",
+          "agenda_fd4cba24b8a91a9a9e8f570d",
+          "agenda_dadfeb1b36d84f22dd296445",
+          "agenda_d2969ec23b60af861ec0b864",
+          "agenda_d728a98ec247407b27df8f47",
+          "agenda_2c42b31c19d0a316297ffff6",
+          "agenda_fabc335aeeb932287df338b2",
+          "agenda_faeb3203419f620d9e83b469",
+          "agenda_d257654c0963bc5199320142",
+          "agenda_6fd6955ac14ff947b0b9c970",
+          "agenda_034bfe96f63a4d540431f5b2",
+          "agenda_682737cbbf5a48ef8b8ebb8c",
+          "agenda_228e392e4c8eedebe361c522",
+          "agenda_f011f8e952fce138f4659302",
+          "agenda_7369ffcea780d3b6b4d24fae",
+          "agenda_f7ca4d07c9cae3fb2397c733",
+          "agenda_e889dccebee2a899329b23f7",
+          "agenda_3a8f28cc44475fbbf6f21f3e",
+          "agenda_aa51c9032674fd7a94af7609",
+          "agenda_d2c81e4f1f83eb1b766c6688",
+          "agenda_339db3c608f5c681e243015b",
+          "agenda_5bbf76d18585af7bdb83e18b",
+          "agenda_af9641e26777b638d01b3ca2",
+          "agenda_23aed5eceedc7b76e8df9289",
+          "agenda_f6833eb41f121be5a8fda870",
+          "agenda_f431c570f1e450e7ee078301",
+          "agenda_6050ef3675dca6309cd31d2b",
+          "agenda_a3e68f365747660910f1fbf4",
+          "agenda_a9a0b21237bb5585076ffcc7",
+          "agenda_ed99fc63ab56e2ffffa456cb",
+          "agenda_10ba69e08963eace52ab8593"
+        ],
+        "origin": "cloudflare",
+        "presentation": [
+          {
+            "category": "exposiciones",
+            "id": "agenda_c10f05b0d5f85bdce2048fc1",
+            "section": "todos",
+            "temporal": "today"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_20f25d253df28689",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_b643201aa1baba1925c96929",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cine",
+            "id": "agenda_622f1444ac2137b87c84f565",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_c417e35e3b411d32294299b1",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_44bf1b0fafc495c3125b1ff7",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_f66a594058661602bd7f174a",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_d3f6a359ac0f7d656a553d0f",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_7c51d9b8d2fe3bf838c455ff",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_926d40b4304597980cbe1428",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_790f5d1b4668da6b55f83e15",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_a11aaf2e48e937a87a953d90",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_9a56bfd8b39a1188ce72f0f0",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_5105be91a29b6972",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_3e8f9abc8bbf1735",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_0d795fcaf8ea97ba",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_1437575bbf94f679f142d9f3",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_2fe86e9eaaa23789",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_e85ef171672cc5f2402b2a9b",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_portaltickets_valparaiso_daff07704502a5a7",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_trotamundos_9b0beefab1221e0256d6",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_5df719e086543052",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_ae55ec84189b4b44",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_2e68d7a51d102c28547cd122",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_faa57e9a5ade39a5",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_portaltickets_valparaiso_97e59b9fae8b6279",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_fe6f8570be2f4a91",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_5c0c3d410dc65672",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_a3c40ccd624dae7e",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_98be67e9c95fb358",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_16466f53d9f19635",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_f05a1502430db146",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_48cc03e5eb20f534",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_b8e4597965f721ba8f984f01",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_c10a733084905f62",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_5977144c97e20b75",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_9cc83922fcba3b5c",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_6f129e31c54e2070",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_14d0dedaf35f4558bef85435",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_3b4b23b90da063b190fecb3d",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_0768a1997baff439d954fa6c",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_cbc9dfca30748916f182fcab",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_940307b33407d038",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_portaltickets_valparaiso_354accee3ea44e45",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_296f628dedce8bfc424dbdbb",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_c77303c9f9f25468",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_53bc49f922bdba8f",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_a2b6ed0a182404ec1e2c3595",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_3115d535e53a1055678728ba",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_47bffbc1b0151c4b",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_7ab2ed83cfc38cfd",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_b9a75a5be94cd92cf6c738b8",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_721e5e910f24061dd75b822f",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_b2d2dca07831f8375015a024",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_0b1992db23887502",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_0ea46f7056a9e25c",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_7c484d0cc414807e",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_7ff80acb975ce134",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_9e934076bf977af5",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_a98a57c3a82cba9b",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_861a519207bbfb6c",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_ca7e820b61c7f8c7",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_portaltickets_valparaiso_4875a3256ad37f46",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_29bbd79f51c5410c905b7555",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_2041998389f2f0601826dd20",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_e2d31241601f7ef3",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_f53531eeb682cf68",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_portaltickets_valparaiso_f687db76bd383e15",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_c5fc9d377404c7b5",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_d5f1e394ad76f8ee1646ceae",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_portaltickets_valparaiso_635bdf54ae9ad2c5",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_146aaa9e5703ae88cd59ad79",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_726f9751efb6cd6644ad6eac",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_a6072ebf9c840853",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_c264e5dbc093bad8f91f4d6b",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_78d17f507d583f30d252d4b8",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_e1b527a4e2249fa8fd75bdc1",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_fb19aae29dcc86517da664b2",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_a8043bfc8b377c8f",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_59cfa3d69ae928c204ec4129",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_c214b5d00fad1898",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_0136c1899d2b762e147b210c",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_5cad6903c26cd176",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_356f36857e758aa0",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_41eb67dc9b31605b996f747a",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_museo_maritimo_nacional_30fce959a909e46f",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_b61e01eb42752aba",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "deportes-actividad-fisica",
+            "id": "agenda_7969e6cda790aa3236831dcb",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_7edcf94375f7fd4112ed606a",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_cdcc58aef9bd5680eadf5bb0",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_8c7b845ec4ac41dc122f5b30",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "deportes-actividad-fisica",
+            "id": "agenda_dc09cb54ae6c80d7abdd6373",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "deportes-actividad-fisica",
+            "id": "agenda_df58d73b66d663535b4e1ea7",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_f9ca69e94f817351e0c63248",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_b8615683c34be8a48af60a5e",
+            "section": "todos",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_a475633dae49c81dc0aded04",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_0c0b66b104dfc14d0d53f4dc",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_21f76fe22f261356123886b1",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_05ea1b255498fd586b74793c",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_1ec1256c3363bbc642176b9c",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_3675588184f3dfeeb8ad5029",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_f34197002e1f0feb6ec0ef4f",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_90e4eeddf86108b53b2f1f03",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_0075312eff91bf8ee6d4005b",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_1fb0670e949fe3d00eb6bc36",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_fd4cba24b8a91a9a9e8f570d",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_dadfeb1b36d84f22dd296445",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_d2969ec23b60af861ec0b864",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_d728a98ec247407b27df8f47",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_2c42b31c19d0a316297ffff6",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_fabc335aeeb932287df338b2",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_faeb3203419f620d9e83b469",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_d257654c0963bc5199320142",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_6fd6955ac14ff947b0b9c970",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_034bfe96f63a4d540431f5b2",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_682737cbbf5a48ef8b8ebb8c",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_228e392e4c8eedebe361c522",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_f011f8e952fce138f4659302",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_7369ffcea780d3b6b4d24fae",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_f7ca4d07c9cae3fb2397c733",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_e889dccebee2a899329b23f7",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_3a8f28cc44475fbbf6f21f3e",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_aa51c9032674fd7a94af7609",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_d2c81e4f1f83eb1b766c6688",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_339db3c608f5c681e243015b",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_5bbf76d18585af7bdb83e18b",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_af9641e26777b638d01b3ca2",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_23aed5eceedc7b76e8df9289",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_f6833eb41f121be5a8fda870",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_f431c570f1e450e7ee078301",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_6050ef3675dca6309cd31d2b",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_a3e68f365747660910f1fbf4",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_a9a0b21237bb5585076ffcc7",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_ed99fc63ab56e2ffffa456cb",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "naturaleza-aire-libre",
+            "id": "agenda_10ba69e08963eace52ab8593",
+            "section": "todos",
+            "temporal": "always_available"
+          }
+        ],
+        "state": "todos"
+      },
+      {
+        "at": "2027-01-01T18:31:00Z",
+        "city": "gijon",
+        "count": 35,
+        "ids": [
+          "agenda_gijon_0c8bd2f0994aa51f",
+          "agenda_gijon_b26e0067cb3912d9",
+          "gijon_bioparc_acuario_gijon_fc60f8f5812f8e7a",
+          "agenda_gijon_7c6a8a011acc419d",
+          "agenda_gijon_2b14850f51dfc48b",
+          "agenda_gijon_57c888241143271d",
+          "agenda_gijon_48a449007f822874",
+          "gijon_laboral_ciudad_cultura_5ae5056634dd9513",
+          "agenda_gijon_1b2dce7b0a5d4164",
+          "gijon_laboral_ciudad_cultura_a06331fc6e92663c",
+          "agenda_gijon_f7702dbc1a843b8f",
+          "agenda_gijon_36e2a88706d8d9b5",
+          "agenda_gijon_672710420bf2e4e0",
+          "gijon_ciclismo_asturias_66b7c0fa37d98819",
+          "gijon_laboral_ciudad_cultura_229d3806419a20b4",
+          "agenda_gijon_d283b64ab45bec74",
+          "gijon_bioparc_acuario_gijon_24f3e3ccf5689f56",
+          "gijon_bioparc_acuario_gijon_53eba1cf20c1b540",
+          "gijon_camara_recinto_ferial_gijon_b9c7cac5454579a6",
+          "agenda_gijon_f8f47ef86533faa0",
+          "agenda_gijon_e9bd8866eed2800a",
+          "agenda_gijon_b1d110560816ce46",
+          "agenda_gijon_84b57d588c4463bd",
+          "agenda_gijon_8c682d1527b32ed6",
+          "agenda_gijon_9b6cafbe655b42ed",
+          "agenda_gijon_66cd55d71284f5aa",
+          "agenda_gijon_e98bbd102414cbb3",
+          "gijon_laboral_centro_arte_de61cb2048c21ecb",
+          "gijon_laboral_centro_arte_39eabbc5bd5344aa",
+          "gijon_laboral_centro_arte_0ae89f171df00083",
+          "gijon_laboral_centro_arte_8a79c3f263886c44",
+          "agenda_gijon_8024b9d1208572de",
+          "agenda_gijon_101ee4ae0421e50f",
+          "agenda_gijon_12d27e02dceaa453",
+          "agenda_gijon_8c186635513dfe9f"
+        ],
+        "origin": "github-pages",
+        "presentation": [
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_0c8bd2f0994aa51f",
+            "section": "7-dias",
+            "temporal": "today"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_b26e0067cb3912d9",
+            "section": "7-dias",
+            "temporal": "today"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "gijon_bioparc_acuario_gijon_fc60f8f5812f8e7a",
+            "section": "7-dias",
+            "temporal": "today"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_7c6a8a011acc419d",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_2b14850f51dfc48b",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_57c888241143271d",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_48a449007f822874",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_laboral_ciudad_cultura_5ae5056634dd9513",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_1b2dce7b0a5d4164",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "teatro",
+            "id": "gijon_laboral_ciudad_cultura_a06331fc6e92663c",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_f7702dbc1a843b8f",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_36e2a88706d8d9b5",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_672710420bf2e4e0",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "deportes-actividad-fisica",
+            "id": "gijon_ciclismo_asturias_66b7c0fa37d98819",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "teatro",
+            "id": "gijon_laboral_ciudad_cultura_229d3806419a20b4",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_d283b64ab45bec74",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "gijon_bioparc_acuario_gijon_24f3e3ccf5689f56",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "gijon_bioparc_acuario_gijon_53eba1cf20c1b540",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "ferias-vida-local",
+            "id": "gijon_camara_recinto_ferial_gijon_b9c7cac5454579a6",
+            "section": "7-dias",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_f8f47ef86533faa0",
+            "section": "7-dias",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_e9bd8866eed2800a",
+            "section": "7-dias",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_b1d110560816ce46",
+            "section": "7-dias",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_84b57d588c4463bd",
+            "section": "7-dias",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_8c682d1527b32ed6",
+            "section": "7-dias",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_9b6cafbe655b42ed",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_66cd55d71284f5aa",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_e98bbd102414cbb3",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "gijon_laboral_centro_arte_de61cb2048c21ecb",
+            "section": "7-dias",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "gijon_laboral_centro_arte_39eabbc5bd5344aa",
+            "section": "7-dias",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "gijon_laboral_centro_arte_0ae89f171df00083",
+            "section": "7-dias",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "gijon_laboral_centro_arte_8a79c3f263886c44",
+            "section": "7-dias",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_8024b9d1208572de",
+            "section": "7-dias",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_101ee4ae0421e50f",
+            "section": "7-dias",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_12d27e02dceaa453",
+            "section": "7-dias",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_8c186635513dfe9f",
+            "section": "7-dias",
+            "temporal": "ongoing"
+          }
+        ],
+        "state": "7-dias"
+      },
+      {
+        "at": "2027-01-01T18:31:00Z",
+        "city": "gijon",
+        "count": 18,
+        "ids": [
+          "agenda_gijon_0c8bd2f0994aa51f",
+          "agenda_gijon_b26e0067cb3912d9",
+          "gijon_bioparc_acuario_gijon_fc60f8f5812f8e7a",
+          "gijon_camara_recinto_ferial_gijon_b9c7cac5454579a6",
+          "agenda_gijon_f8f47ef86533faa0",
+          "agenda_gijon_e9bd8866eed2800a",
+          "agenda_gijon_b1d110560816ce46",
+          "agenda_gijon_84b57d588c4463bd",
+          "agenda_gijon_8c682d1527b32ed6",
+          "gijon_laboral_centro_arte_de61cb2048c21ecb",
+          "gijon_laboral_centro_arte_39eabbc5bd5344aa",
+          "gijon_laboral_centro_arte_0ae89f171df00083",
+          "gijon_laboral_centro_arte_8a79c3f263886c44",
+          "agenda_gijon_8024b9d1208572de",
+          "agenda_gijon_101ee4ae0421e50f",
+          "agenda_gijon_12d27e02dceaa453",
+          "agenda_gijon_8c186635513dfe9f",
+          "agenda_gijon_7c6a8a011acc419d"
+        ],
+        "origin": "github-pages",
+        "presentation": [
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_0c8bd2f0994aa51f",
+            "section": "hoy",
+            "temporal": "today"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_b26e0067cb3912d9",
+            "section": "hoy",
+            "temporal": "today"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "gijon_bioparc_acuario_gijon_fc60f8f5812f8e7a",
+            "section": "hoy",
+            "temporal": "today"
+          },
+          {
+            "category": "ferias-vida-local",
+            "id": "gijon_camara_recinto_ferial_gijon_b9c7cac5454579a6",
+            "section": "hoy",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_f8f47ef86533faa0",
+            "section": "hoy",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_e9bd8866eed2800a",
+            "section": "hoy",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_b1d110560816ce46",
+            "section": "hoy",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_84b57d588c4463bd",
+            "section": "hoy",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_8c682d1527b32ed6",
+            "section": "hoy",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "gijon_laboral_centro_arte_de61cb2048c21ecb",
+            "section": "hoy",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "gijon_laboral_centro_arte_39eabbc5bd5344aa",
+            "section": "hoy",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "gijon_laboral_centro_arte_0ae89f171df00083",
+            "section": "hoy",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "gijon_laboral_centro_arte_8a79c3f263886c44",
+            "section": "hoy",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_8024b9d1208572de",
+            "section": "hoy",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_101ee4ae0421e50f",
+            "section": "hoy",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_12d27e02dceaa453",
+            "section": "hoy",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_8c186635513dfe9f",
+            "section": "hoy",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_7c6a8a011acc419d",
+            "section": "hoy",
+            "temporal": "ongoing"
+          }
+        ],
+        "state": "hoy"
+      },
+      {
+        "at": "2027-01-01T18:31:00Z",
+        "city": "gijon",
+        "count": 146,
+        "ids": [
+          "agenda_gijon_0c8bd2f0994aa51f",
+          "agenda_gijon_b26e0067cb3912d9",
+          "gijon_bioparc_acuario_gijon_fc60f8f5812f8e7a",
+          "agenda_gijon_7c6a8a011acc419d",
+          "agenda_gijon_2b14850f51dfc48b",
+          "agenda_gijon_57c888241143271d",
+          "agenda_gijon_48a449007f822874",
+          "gijon_laboral_ciudad_cultura_5ae5056634dd9513",
+          "agenda_gijon_1b2dce7b0a5d4164",
+          "gijon_laboral_ciudad_cultura_a06331fc6e92663c",
+          "agenda_gijon_f7702dbc1a843b8f",
+          "agenda_gijon_36e2a88706d8d9b5",
+          "agenda_gijon_672710420bf2e4e0",
+          "gijon_ciclismo_asturias_66b7c0fa37d98819",
+          "gijon_laboral_ciudad_cultura_229d3806419a20b4",
+          "agenda_gijon_d283b64ab45bec74",
+          "gijon_bioparc_acuario_gijon_24f3e3ccf5689f56",
+          "gijon_bioparc_acuario_gijon_53eba1cf20c1b540",
+          "gijon_camara_recinto_ferial_gijon_b9c7cac5454579a6",
+          "agenda_gijon_f8f47ef86533faa0",
+          "agenda_gijon_e9bd8866eed2800a",
+          "agenda_gijon_b1d110560816ce46",
+          "agenda_gijon_8c40e10547cd7f46",
+          "agenda_gijon_3de349a8b8a3998c",
+          "agenda_gijon_84b57d588c4463bd",
+          "agenda_gijon_8c682d1527b32ed6",
+          "agenda_gijon_9b6cafbe655b42ed",
+          "agenda_gijon_66cd55d71284f5aa",
+          "agenda_gijon_e98bbd102414cbb3",
+          "gijon_ciclismo_asturias_f852a247d668d486",
+          "agenda_gijon_01eb090399c4d6de",
+          "agenda_gijon_7000f879cd89e27b",
+          "agenda_gijon_41f6ffb7242df23a",
+          "agenda_gijon_cd255e4a56b111d5",
+          "gijon_laboral_ciudad_cultura_ecf39bf6542d5e24",
+          "gijon_meidinerz_jazz_club_e67b86d79ddf8451",
+          "gijon_meidinerz_jazz_club_1197cf0bb7a3e57c",
+          "gijon_meidinerz_jazz_club_c7a260c59d132ed6",
+          "agenda_gijon_47a721fbf22a4cf3",
+          "gijon_meidinerz_jazz_club_320cdaac8cf19a61",
+          "agenda_gijon_58d143949799f7f5",
+          "gijon_camara_recinto_ferial_gijon_7e543fd6e6a865e5",
+          "agenda_gijon_1a0adb781e1cf108",
+          "agenda_gijon_3a577b9efc985ce8",
+          "gijon_gijon_arena_b95cb9f7ddc30b2b",
+          "gijon_meidinerz_jazz_club_0ed4fbb9942774fc",
+          "gijon_teatro_albeniz_gijon_1107e6acaaa8c477",
+          "gijon_bioparc_acuario_gijon_66d3554cbe086981",
+          "agenda_gijon_1605a766ecc46b2d",
+          "agenda_gijon_5a8c75d4fac807da",
+          "agenda_gijon_a8028387ad1ab5f7",
+          "agenda_gijon_0876b3ad7fb1276e",
+          "agenda_gijon_87feae3afd7abd99",
+          "agenda_gijon_d03738bcdee2ae45",
+          "agenda_gijon_ce97d4b08adbe8f1",
+          "agenda_gijon_0b7275aab27561c0",
+          "agenda_gijon_fc3868c1e7901224",
+          "agenda_gijon_719a6f0b7d0fde80",
+          "agenda_gijon_d9d12ced9f5ea860",
+          "agenda_gijon_c776bf548e86e007",
+          "gijon_teatro_albeniz_gijon_a46df0b9d5b22a90",
+          "gijon_meidinerz_jazz_club_bcfaeaa9e7528f1c",
+          "gijon_meidinerz_jazz_club_f9d9d4a88808dbd9",
+          "gijon_camara_recinto_ferial_gijon_002196566365628c",
+          "agenda_gijon_607633857588cad0",
+          "gijon_teatro_albeniz_gijon_bcaa60454196267d",
+          "gijon_camara_recinto_ferial_gijon_11735f1b95b69129",
+          "agenda_gijon_c9925f72e337fd74",
+          "agenda_gijon_c0c69ba9f435a6a0",
+          "gijon_gijon_arena_67a184e4bad47b06",
+          "agenda_gijon_154d9c034c7b1813",
+          "gijon_teatro_albeniz_gijon_616c8946833ba089",
+          "gijon_teatro_albeniz_gijon_3d2a82a1457c41ab",
+          "gijon_camara_recinto_ferial_gijon_789b9ccaf015b58c",
+          "agenda_gijon_85f767999a408952",
+          "agenda_gijon_20335a962b95d8a9",
+          "agenda_gijon_d291b84ee41b4f40",
+          "agenda_gijon_f8175d5b3228d631",
+          "agenda_gijon_d1848a2ee83deae7",
+          "agenda_gijon_57e3f47390c9adc3",
+          "gijon_teatro_albeniz_gijon_828f0ea6d4e7af0b",
+          "gijon_gijon_arena_08b1cd9debeebc48",
+          "gijon_teatro_albeniz_gijon_26e6c7bc35a0d911",
+          "agenda_gijon_037971f49bb6759c",
+          "gijon_gijon_arena_73aa4ff9d5786e79",
+          "agenda_gijon_6204e6c6b149d366",
+          "agenda_gijon_0db3954357f1148e",
+          "gijon_teatro_albeniz_gijon_c92c54db2f193ccc",
+          "gijon_teatro_albeniz_gijon_13fd1445daf85ce0",
+          "gijon_teatro_albeniz_gijon_303609e125fa52d3",
+          "agenda_gijon_cde4a9d54277206a",
+          "agenda_gijon_0af809f76c415350",
+          "gijon_teatro_albeniz_gijon_2b2f3d7043897b72",
+          "gijon_laboral_ciudad_cultura_4ec1d6d29b9f7752",
+          "agenda_gijon_c4a05b6a2740ca7b",
+          "gijon_laboral_ciudad_cultura_312e78286078f0c5",
+          "agenda_gijon_bbb486e40dcc6586",
+          "gijon_gijon_arena_cc65641049aaf08c",
+          "gijon_camara_recinto_ferial_gijon_1c1b2dddcb0f1926",
+          "gijon_gijon_arena_2da7ef16f470824a",
+          "gijon_camara_recinto_ferial_gijon_ac5f2ae173678416",
+          "agenda_gijon_3238065ebf4a2f9f",
+          "agenda_gijon_1200967ccdf6a6e3",
+          "agenda_gijon_ed6dde11b23a65ba",
+          "agenda_gijon_3960f2c2c7347476",
+          "gijon_laboral_ciudad_cultura_c3290c6e650368f9",
+          "gijon_gijon_arena_2563150fc9160922",
+          "agenda_gijon_9119fe2616531caf",
+          "agenda_gijon_0e59f5c4050d06f7",
+          "agenda_gijon_615c9c7078230b45",
+          "agenda_gijon_e01e5524028d2603",
+          "agenda_gijon_ca5a862f52e97782",
+          "agenda_gijon_5db503a4ec5d4097",
+          "agenda_gijon_3e2bd508dd8e1ca5",
+          "agenda_gijon_41104788da36f6d5",
+          "agenda_gijon_8c787d611eb06d56",
+          "agenda_gijon_55bfd5b278b2c329",
+          "agenda_gijon_56907aa5fb2c60e5",
+          "agenda_gijon_09748bddd2f79bd4",
+          "agenda_gijon_96191c99d1f2f413",
+          "agenda_gijon_742ddaf0143e609f",
+          "agenda_gijon_9d986cba2dcece39",
+          "agenda_gijon_06b02933f7c6776a",
+          "agenda_gijon_83d3aa9d098895cc",
+          "agenda_gijon_c5fe5b41973d8c68",
+          "agenda_gijon_a1dea1a9cdd60abd",
+          "agenda_gijon_a5abf6802b6462e4",
+          "gijon_gijon_arena_87c95316453ed9f4",
+          "agenda_gijon_7b4e8b2461858ff7",
+          "agenda_gijon_cb276d1cbead2722",
+          "agenda_gijon_4b19d6ee47c89791",
+          "agenda_gijon_313825e159d8808f",
+          "agenda_gijon_1ce7e6384f34783a",
+          "agenda_gijon_26ad9eab85dca661",
+          "agenda_gijon_97c9e3446e913167",
+          "gijon_gijon_arena_9478583da3d03158",
+          "gijon_camara_recinto_ferial_gijon_107bd0657a6e9096",
+          "agenda_gijon_ff462b89b0f48bb2",
+          "gijon_laboral_centro_arte_de61cb2048c21ecb",
+          "gijon_laboral_centro_arte_39eabbc5bd5344aa",
+          "gijon_laboral_centro_arte_0ae89f171df00083",
+          "gijon_laboral_centro_arte_8a79c3f263886c44",
+          "agenda_gijon_8024b9d1208572de",
+          "agenda_gijon_101ee4ae0421e50f",
+          "agenda_gijon_12d27e02dceaa453",
+          "agenda_gijon_8c186635513dfe9f"
+        ],
+        "origin": "github-pages",
+        "presentation": [
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_0c8bd2f0994aa51f",
+            "section": "todos",
+            "temporal": "today"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_b26e0067cb3912d9",
+            "section": "todos",
+            "temporal": "today"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "gijon_bioparc_acuario_gijon_fc60f8f5812f8e7a",
+            "section": "todos",
+            "temporal": "today"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_7c6a8a011acc419d",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_2b14850f51dfc48b",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_57c888241143271d",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_48a449007f822874",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_laboral_ciudad_cultura_5ae5056634dd9513",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_1b2dce7b0a5d4164",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "teatro",
+            "id": "gijon_laboral_ciudad_cultura_a06331fc6e92663c",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_f7702dbc1a843b8f",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_36e2a88706d8d9b5",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_672710420bf2e4e0",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "deportes-actividad-fisica",
+            "id": "gijon_ciclismo_asturias_66b7c0fa37d98819",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "teatro",
+            "id": "gijon_laboral_ciudad_cultura_229d3806419a20b4",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_d283b64ab45bec74",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "gijon_bioparc_acuario_gijon_24f3e3ccf5689f56",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "gijon_bioparc_acuario_gijon_53eba1cf20c1b540",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "ferias-vida-local",
+            "id": "gijon_camara_recinto_ferial_gijon_b9c7cac5454579a6",
+            "section": "todos",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_f8f47ef86533faa0",
+            "section": "todos",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_e9bd8866eed2800a",
+            "section": "todos",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_b1d110560816ce46",
+            "section": "todos",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_8c40e10547cd7f46",
+            "section": "todos",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_3de349a8b8a3998c",
+            "section": "todos",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_84b57d588c4463bd",
+            "section": "todos",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_8c682d1527b32ed6",
+            "section": "todos",
+            "temporal": "ending_soon"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_9b6cafbe655b42ed",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_66cd55d71284f5aa",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_e98bbd102414cbb3",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "deportes-actividad-fisica",
+            "id": "gijon_ciclismo_asturias_f852a247d668d486",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "charlas-conferencias",
+            "id": "agenda_gijon_01eb090399c4d6de",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_7000f879cd89e27b",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "cine",
+            "id": "agenda_gijon_41f6ffb7242df23a",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_cd255e4a56b111d5",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "gijon_laboral_ciudad_cultura_ecf39bf6542d5e24",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_meidinerz_jazz_club_e67b86d79ddf8451",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_meidinerz_jazz_club_1197cf0bb7a3e57c",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_meidinerz_jazz_club_c7a260c59d132ed6",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "literatura",
+            "id": "agenda_gijon_47a721fbf22a4cf3",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_meidinerz_jazz_club_320cdaac8cf19a61",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_58d143949799f7f5",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_camara_recinto_ferial_gijon_7e543fd6e6a865e5",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_1a0adb781e1cf108",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_3a577b9efc985ce8",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_gijon_arena_b95cb9f7ddc30b2b",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_meidinerz_jazz_club_0ed4fbb9942774fc",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_teatro_albeniz_gijon_1107e6acaaa8c477",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "gijon_bioparc_acuario_gijon_66d3554cbe086981",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_1605a766ecc46b2d",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_5a8c75d4fac807da",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_a8028387ad1ab5f7",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "cine",
+            "id": "agenda_gijon_0876b3ad7fb1276e",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_87feae3afd7abd99",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_d03738bcdee2ae45",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "charlas-conferencias",
+            "id": "agenda_gijon_ce97d4b08adbe8f1",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_0b7275aab27561c0",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "charlas-conferencias",
+            "id": "agenda_gijon_fc3868c1e7901224",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_gijon_719a6f0b7d0fde80",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_d9d12ced9f5ea860",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "cine",
+            "id": "agenda_gijon_c776bf548e86e007",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_teatro_albeniz_gijon_a46df0b9d5b22a90",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_meidinerz_jazz_club_bcfaeaa9e7528f1c",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_meidinerz_jazz_club_f9d9d4a88808dbd9",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "gijon_camara_recinto_ferial_gijon_002196566365628c",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_607633857588cad0",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_teatro_albeniz_gijon_bcaa60454196267d",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_camara_recinto_ferial_gijon_11735f1b95b69129",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_c9925f72e337fd74",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "cine",
+            "id": "agenda_gijon_c0c69ba9f435a6a0",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_gijon_arena_67a184e4bad47b06",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_154d9c034c7b1813",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_teatro_albeniz_gijon_616c8946833ba089",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_teatro_albeniz_gijon_3d2a82a1457c41ab",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "gijon_camara_recinto_ferial_gijon_789b9ccaf015b58c",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "charlas-conferencias",
+            "id": "agenda_gijon_85f767999a408952",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_20335a962b95d8a9",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "charlas-conferencias",
+            "id": "agenda_gijon_d291b84ee41b4f40",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_f8175d5b3228d631",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "charlas-conferencias",
+            "id": "agenda_gijon_d1848a2ee83deae7",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_57e3f47390c9adc3",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_teatro_albeniz_gijon_828f0ea6d4e7af0b",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_gijon_arena_08b1cd9debeebc48",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_teatro_albeniz_gijon_26e6c7bc35a0d911",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_037971f49bb6759c",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_gijon_arena_73aa4ff9d5786e79",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_6204e6c6b149d366",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_0db3954357f1148e",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_teatro_albeniz_gijon_c92c54db2f193ccc",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_teatro_albeniz_gijon_13fd1445daf85ce0",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_teatro_albeniz_gijon_303609e125fa52d3",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "charlas-conferencias",
+            "id": "agenda_gijon_cde4a9d54277206a",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_0af809f76c415350",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_teatro_albeniz_gijon_2b2f3d7043897b72",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_laboral_ciudad_cultura_4ec1d6d29b9f7752",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_c4a05b6a2740ca7b",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_laboral_ciudad_cultura_312e78286078f0c5",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_bbb486e40dcc6586",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_gijon_arena_cc65641049aaf08c",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_camara_recinto_ferial_gijon_1c1b2dddcb0f1926",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_gijon_arena_2da7ef16f470824a",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_camara_recinto_ferial_gijon_ac5f2ae173678416",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_3238065ebf4a2f9f",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_1200967ccdf6a6e3",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_ed6dde11b23a65ba",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_3960f2c2c7347476",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_laboral_ciudad_cultura_c3290c6e650368f9",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_gijon_arena_2563150fc9160922",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_9119fe2616531caf",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_0e59f5c4050d06f7",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_615c9c7078230b45",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_e01e5524028d2603",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_ca5a862f52e97782",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_5db503a4ec5d4097",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_3e2bd508dd8e1ca5",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_41104788da36f6d5",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_8c787d611eb06d56",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_55bfd5b278b2c329",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_56907aa5fb2c60e5",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_09748bddd2f79bd4",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_96191c99d1f2f413",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_742ddaf0143e609f",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_9d986cba2dcece39",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_06b02933f7c6776a",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_83d3aa9d098895cc",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_c5fe5b41973d8c68",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_a1dea1a9cdd60abd",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_a5abf6802b6462e4",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_gijon_arena_87c95316453ed9f4",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_7b4e8b2461858ff7",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_cb276d1cbead2722",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_4b19d6ee47c89791",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_313825e159d8808f",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_1ce7e6384f34783a",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_gijon_26ad9eab85dca661",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_gijon_97c9e3446e913167",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "gijon_gijon_arena_9478583da3d03158",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "ferias-vida-local",
+            "id": "gijon_camara_recinto_ferial_gijon_107bd0657a6e9096",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "naturaleza-aire-libre",
+            "id": "agenda_gijon_ff462b89b0f48bb2",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "gijon_laboral_centro_arte_de61cb2048c21ecb",
+            "section": "todos",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "gijon_laboral_centro_arte_39eabbc5bd5344aa",
+            "section": "todos",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "gijon_laboral_centro_arte_0ae89f171df00083",
+            "section": "todos",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "gijon_laboral_centro_arte_8a79c3f263886c44",
+            "section": "todos",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_8024b9d1208572de",
+            "section": "todos",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_101ee4ae0421e50f",
+            "section": "todos",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_12d27e02dceaa453",
+            "section": "todos",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_gijon_8c186635513dfe9f",
+            "section": "todos",
+            "temporal": "ongoing"
+          }
+        ],
+        "state": "todos"
+      },
+      {
+        "at": "2027-01-01T18:31:00Z",
+        "city": "valparaiso",
+        "count": 17,
+        "ids": [
+          "agenda_c10f05b0d5f85bdce2048fc1",
+          "agenda_portaltickets_valparaiso_20f25d253df28689",
+          "agenda_b643201aa1baba1925c96929",
+          "agenda_622f1444ac2137b87c84f565",
+          "agenda_c417e35e3b411d32294299b1",
+          "agenda_44bf1b0fafc495c3125b1ff7",
+          "agenda_f66a594058661602bd7f174a",
+          "agenda_d3f6a359ac0f7d656a553d0f",
+          "agenda_7c51d9b8d2fe3bf838c455ff",
+          "agenda_926d40b4304597980cbe1428",
+          "agenda_790f5d1b4668da6b55f83e15",
+          "agenda_a11aaf2e48e937a87a953d90",
+          "agenda_9a56bfd8b39a1188ce72f0f0",
+          "agenda_portaltickets_valparaiso_5105be91a29b6972",
+          "agenda_dc09cb54ae6c80d7abdd6373",
+          "agenda_df58d73b66d663535b4e1ea7",
+          "agenda_b8615683c34be8a48af60a5e"
+        ],
+        "origin": "github-pages",
+        "presentation": [
+          {
+            "category": "exposiciones",
+            "id": "agenda_c10f05b0d5f85bdce2048fc1",
+            "section": "7-dias",
+            "temporal": "today"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_20f25d253df28689",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_b643201aa1baba1925c96929",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cine",
+            "id": "agenda_622f1444ac2137b87c84f565",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_c417e35e3b411d32294299b1",
+            "section": "7-dias",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_44bf1b0fafc495c3125b1ff7",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_f66a594058661602bd7f174a",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_d3f6a359ac0f7d656a553d0f",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_7c51d9b8d2fe3bf838c455ff",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_926d40b4304597980cbe1428",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_790f5d1b4668da6b55f83e15",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_a11aaf2e48e937a87a953d90",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_9a56bfd8b39a1188ce72f0f0",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_5105be91a29b6972",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "deportes-actividad-fisica",
+            "id": "agenda_dc09cb54ae6c80d7abdd6373",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "deportes-actividad-fisica",
+            "id": "agenda_df58d73b66d663535b4e1ea7",
+            "section": "7-dias",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_b8615683c34be8a48af60a5e",
+            "section": "7-dias",
+            "temporal": "ongoing"
+          }
+        ],
+        "state": "7-dias"
+      },
+      {
+        "at": "2027-01-01T18:31:00Z",
+        "city": "valparaiso",
+        "count": 3,
+        "ids": [
+          "agenda_c10f05b0d5f85bdce2048fc1",
+          "agenda_b8615683c34be8a48af60a5e",
+          "agenda_f66a594058661602bd7f174a"
+        ],
+        "origin": "github-pages",
+        "presentation": [
+          {
+            "category": "exposiciones",
+            "id": "agenda_c10f05b0d5f85bdce2048fc1",
+            "section": "hoy",
+            "temporal": "today"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_b8615683c34be8a48af60a5e",
+            "section": "hoy",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_f66a594058661602bd7f174a",
+            "section": "hoy",
+            "temporal": "ongoing"
+          }
+        ],
+        "state": "hoy"
+      },
+      {
+        "at": "2027-01-01T18:31:00Z",
+        "city": "valparaiso",
+        "count": 135,
+        "ids": [
+          "agenda_c10f05b0d5f85bdce2048fc1",
+          "agenda_portaltickets_valparaiso_20f25d253df28689",
+          "agenda_b643201aa1baba1925c96929",
+          "agenda_622f1444ac2137b87c84f565",
+          "agenda_c417e35e3b411d32294299b1",
+          "agenda_44bf1b0fafc495c3125b1ff7",
+          "agenda_f66a594058661602bd7f174a",
+          "agenda_d3f6a359ac0f7d656a553d0f",
+          "agenda_7c51d9b8d2fe3bf838c455ff",
+          "agenda_926d40b4304597980cbe1428",
+          "agenda_790f5d1b4668da6b55f83e15",
+          "agenda_a11aaf2e48e937a87a953d90",
+          "agenda_9a56bfd8b39a1188ce72f0f0",
+          "agenda_portaltickets_valparaiso_5105be91a29b6972",
+          "agenda_portaltickets_valparaiso_3e8f9abc8bbf1735",
+          "agenda_portaltickets_valparaiso_0d795fcaf8ea97ba",
+          "agenda_1437575bbf94f679f142d9f3",
+          "agenda_portaltickets_valparaiso_2fe86e9eaaa23789",
+          "agenda_e85ef171672cc5f2402b2a9b",
+          "agenda_portaltickets_valparaiso_daff07704502a5a7",
+          "agenda_trotamundos_9b0beefab1221e0256d6",
+          "agenda_portaltickets_valparaiso_5df719e086543052",
+          "agenda_portaltickets_valparaiso_ae55ec84189b4b44",
+          "agenda_2e68d7a51d102c28547cd122",
+          "agenda_portaltickets_valparaiso_faa57e9a5ade39a5",
+          "agenda_portaltickets_valparaiso_97e59b9fae8b6279",
+          "agenda_portaltickets_valparaiso_fe6f8570be2f4a91",
+          "agenda_portaltickets_valparaiso_5c0c3d410dc65672",
+          "agenda_portaltickets_valparaiso_a3c40ccd624dae7e",
+          "agenda_portaltickets_valparaiso_98be67e9c95fb358",
+          "agenda_portaltickets_valparaiso_16466f53d9f19635",
+          "agenda_portaltickets_valparaiso_f05a1502430db146",
+          "agenda_portaltickets_valparaiso_48cc03e5eb20f534",
+          "agenda_b8e4597965f721ba8f984f01",
+          "agenda_portaltickets_valparaiso_c10a733084905f62",
+          "agenda_portaltickets_valparaiso_5977144c97e20b75",
+          "agenda_portaltickets_valparaiso_9cc83922fcba3b5c",
+          "agenda_portaltickets_valparaiso_6f129e31c54e2070",
+          "agenda_14d0dedaf35f4558bef85435",
+          "agenda_3b4b23b90da063b190fecb3d",
+          "agenda_0768a1997baff439d954fa6c",
+          "agenda_cbc9dfca30748916f182fcab",
+          "agenda_portaltickets_valparaiso_940307b33407d038",
+          "agenda_portaltickets_valparaiso_354accee3ea44e45",
+          "agenda_296f628dedce8bfc424dbdbb",
+          "agenda_portaltickets_valparaiso_c77303c9f9f25468",
+          "agenda_portaltickets_valparaiso_53bc49f922bdba8f",
+          "agenda_a2b6ed0a182404ec1e2c3595",
+          "agenda_3115d535e53a1055678728ba",
+          "agenda_portaltickets_valparaiso_47bffbc1b0151c4b",
+          "agenda_portaltickets_valparaiso_7ab2ed83cfc38cfd",
+          "agenda_b9a75a5be94cd92cf6c738b8",
+          "agenda_721e5e910f24061dd75b822f",
+          "agenda_b2d2dca07831f8375015a024",
+          "agenda_portaltickets_valparaiso_0b1992db23887502",
+          "agenda_portaltickets_valparaiso_0ea46f7056a9e25c",
+          "agenda_portaltickets_valparaiso_7c484d0cc414807e",
+          "agenda_portaltickets_valparaiso_7ff80acb975ce134",
+          "agenda_portaltickets_valparaiso_9e934076bf977af5",
+          "agenda_portaltickets_valparaiso_a98a57c3a82cba9b",
+          "agenda_portaltickets_valparaiso_861a519207bbfb6c",
+          "agenda_portaltickets_valparaiso_ca7e820b61c7f8c7",
+          "agenda_portaltickets_valparaiso_4875a3256ad37f46",
+          "agenda_29bbd79f51c5410c905b7555",
+          "agenda_2041998389f2f0601826dd20",
+          "agenda_portaltickets_valparaiso_e2d31241601f7ef3",
+          "agenda_portaltickets_valparaiso_f53531eeb682cf68",
+          "agenda_portaltickets_valparaiso_f687db76bd383e15",
+          "agenda_portaltickets_valparaiso_c5fc9d377404c7b5",
+          "agenda_d5f1e394ad76f8ee1646ceae",
+          "agenda_portaltickets_valparaiso_635bdf54ae9ad2c5",
+          "agenda_146aaa9e5703ae88cd59ad79",
+          "agenda_726f9751efb6cd6644ad6eac",
+          "agenda_portaltickets_valparaiso_a6072ebf9c840853",
+          "agenda_c264e5dbc093bad8f91f4d6b",
+          "agenda_78d17f507d583f30d252d4b8",
+          "agenda_e1b527a4e2249fa8fd75bdc1",
+          "agenda_fb19aae29dcc86517da664b2",
+          "agenda_portaltickets_valparaiso_a8043bfc8b377c8f",
+          "agenda_59cfa3d69ae928c204ec4129",
+          "agenda_portaltickets_valparaiso_c214b5d00fad1898",
+          "agenda_0136c1899d2b762e147b210c",
+          "agenda_portaltickets_valparaiso_5cad6903c26cd176",
+          "agenda_portaltickets_valparaiso_356f36857e758aa0",
+          "agenda_41eb67dc9b31605b996f747a",
+          "agenda_museo_maritimo_nacional_30fce959a909e46f",
+          "agenda_portaltickets_valparaiso_b61e01eb42752aba",
+          "agenda_7969e6cda790aa3236831dcb",
+          "agenda_7edcf94375f7fd4112ed606a",
+          "agenda_cdcc58aef9bd5680eadf5bb0",
+          "agenda_8c7b845ec4ac41dc122f5b30",
+          "agenda_dc09cb54ae6c80d7abdd6373",
+          "agenda_df58d73b66d663535b4e1ea7",
+          "agenda_f9ca69e94f817351e0c63248",
+          "agenda_b8615683c34be8a48af60a5e",
+          "agenda_a475633dae49c81dc0aded04",
+          "agenda_0c0b66b104dfc14d0d53f4dc",
+          "agenda_21f76fe22f261356123886b1",
+          "agenda_05ea1b255498fd586b74793c",
+          "agenda_1ec1256c3363bbc642176b9c",
+          "agenda_3675588184f3dfeeb8ad5029",
+          "agenda_f34197002e1f0feb6ec0ef4f",
+          "agenda_90e4eeddf86108b53b2f1f03",
+          "agenda_0075312eff91bf8ee6d4005b",
+          "agenda_1fb0670e949fe3d00eb6bc36",
+          "agenda_fd4cba24b8a91a9a9e8f570d",
+          "agenda_dadfeb1b36d84f22dd296445",
+          "agenda_d2969ec23b60af861ec0b864",
+          "agenda_d728a98ec247407b27df8f47",
+          "agenda_2c42b31c19d0a316297ffff6",
+          "agenda_fabc335aeeb932287df338b2",
+          "agenda_faeb3203419f620d9e83b469",
+          "agenda_d257654c0963bc5199320142",
+          "agenda_6fd6955ac14ff947b0b9c970",
+          "agenda_034bfe96f63a4d540431f5b2",
+          "agenda_682737cbbf5a48ef8b8ebb8c",
+          "agenda_228e392e4c8eedebe361c522",
+          "agenda_f011f8e952fce138f4659302",
+          "agenda_7369ffcea780d3b6b4d24fae",
+          "agenda_f7ca4d07c9cae3fb2397c733",
+          "agenda_e889dccebee2a899329b23f7",
+          "agenda_3a8f28cc44475fbbf6f21f3e",
+          "agenda_aa51c9032674fd7a94af7609",
+          "agenda_d2c81e4f1f83eb1b766c6688",
+          "agenda_339db3c608f5c681e243015b",
+          "agenda_5bbf76d18585af7bdb83e18b",
+          "agenda_af9641e26777b638d01b3ca2",
+          "agenda_23aed5eceedc7b76e8df9289",
+          "agenda_f6833eb41f121be5a8fda870",
+          "agenda_f431c570f1e450e7ee078301",
+          "agenda_6050ef3675dca6309cd31d2b",
+          "agenda_a3e68f365747660910f1fbf4",
+          "agenda_a9a0b21237bb5585076ffcc7",
+          "agenda_ed99fc63ab56e2ffffa456cb",
+          "agenda_10ba69e08963eace52ab8593"
+        ],
+        "origin": "github-pages",
+        "presentation": [
+          {
+            "category": "exposiciones",
+            "id": "agenda_c10f05b0d5f85bdce2048fc1",
+            "section": "todos",
+            "temporal": "today"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_20f25d253df28689",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_b643201aa1baba1925c96929",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cine",
+            "id": "agenda_622f1444ac2137b87c84f565",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_c417e35e3b411d32294299b1",
+            "section": "todos",
+            "temporal": "this_weekend"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_44bf1b0fafc495c3125b1ff7",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_f66a594058661602bd7f174a",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_d3f6a359ac0f7d656a553d0f",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_7c51d9b8d2fe3bf838c455ff",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_926d40b4304597980cbe1428",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_790f5d1b4668da6b55f83e15",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_a11aaf2e48e937a87a953d90",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_9a56bfd8b39a1188ce72f0f0",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_5105be91a29b6972",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_3e8f9abc8bbf1735",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_0d795fcaf8ea97ba",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_1437575bbf94f679f142d9f3",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_2fe86e9eaaa23789",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_e85ef171672cc5f2402b2a9b",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_portaltickets_valparaiso_daff07704502a5a7",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_trotamundos_9b0beefab1221e0256d6",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_5df719e086543052",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_ae55ec84189b4b44",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_2e68d7a51d102c28547cd122",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_faa57e9a5ade39a5",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_portaltickets_valparaiso_97e59b9fae8b6279",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_fe6f8570be2f4a91",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_5c0c3d410dc65672",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_a3c40ccd624dae7e",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_98be67e9c95fb358",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_16466f53d9f19635",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_f05a1502430db146",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_48cc03e5eb20f534",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_b8e4597965f721ba8f984f01",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_c10a733084905f62",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_5977144c97e20b75",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_9cc83922fcba3b5c",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_6f129e31c54e2070",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_14d0dedaf35f4558bef85435",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_3b4b23b90da063b190fecb3d",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_0768a1997baff439d954fa6c",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_cbc9dfca30748916f182fcab",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_940307b33407d038",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_portaltickets_valparaiso_354accee3ea44e45",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_296f628dedce8bfc424dbdbb",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_c77303c9f9f25468",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_53bc49f922bdba8f",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_a2b6ed0a182404ec1e2c3595",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_3115d535e53a1055678728ba",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_47bffbc1b0151c4b",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_7ab2ed83cfc38cfd",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_b9a75a5be94cd92cf6c738b8",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_721e5e910f24061dd75b822f",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_b2d2dca07831f8375015a024",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_0b1992db23887502",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_0ea46f7056a9e25c",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_7c484d0cc414807e",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_7ff80acb975ce134",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_9e934076bf977af5",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_a98a57c3a82cba9b",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_861a519207bbfb6c",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_ca7e820b61c7f8c7",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_portaltickets_valparaiso_4875a3256ad37f46",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_29bbd79f51c5410c905b7555",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_2041998389f2f0601826dd20",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_e2d31241601f7ef3",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_f53531eeb682cf68",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_portaltickets_valparaiso_f687db76bd383e15",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_c5fc9d377404c7b5",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_d5f1e394ad76f8ee1646ceae",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_portaltickets_valparaiso_635bdf54ae9ad2c5",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_146aaa9e5703ae88cd59ad79",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_726f9751efb6cd6644ad6eac",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_a6072ebf9c840853",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_c264e5dbc093bad8f91f4d6b",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_78d17f507d583f30d252d4b8",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_e1b527a4e2249fa8fd75bdc1",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_fb19aae29dcc86517da664b2",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_a8043bfc8b377c8f",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "teatro",
+            "id": "agenda_59cfa3d69ae928c204ec4129",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_c214b5d00fad1898",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_0136c1899d2b762e147b210c",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_5cad6903c26cd176",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_356f36857e758aa0",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_41eb67dc9b31605b996f747a",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_museo_maritimo_nacional_30fce959a909e46f",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_portaltickets_valparaiso_b61e01eb42752aba",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "deportes-actividad-fisica",
+            "id": "agenda_7969e6cda790aa3236831dcb",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_7edcf94375f7fd4112ed606a",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "cursos-talleres-campus",
+            "id": "agenda_cdcc58aef9bd5680eadf5bb0",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "musica",
+            "id": "agenda_8c7b845ec4ac41dc122f5b30",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "deportes-actividad-fisica",
+            "id": "agenda_dc09cb54ae6c80d7abdd6373",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "deportes-actividad-fisica",
+            "id": "agenda_df58d73b66d663535b4e1ea7",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_f9ca69e94f817351e0c63248",
+            "section": "todos",
+            "temporal": "upcoming"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_b8615683c34be8a48af60a5e",
+            "section": "todos",
+            "temporal": "ongoing"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_a475633dae49c81dc0aded04",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_0c0b66b104dfc14d0d53f4dc",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_21f76fe22f261356123886b1",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_05ea1b255498fd586b74793c",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_1ec1256c3363bbc642176b9c",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_3675588184f3dfeeb8ad5029",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_f34197002e1f0feb6ec0ef4f",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_90e4eeddf86108b53b2f1f03",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_0075312eff91bf8ee6d4005b",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_1fb0670e949fe3d00eb6bc36",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_fd4cba24b8a91a9a9e8f570d",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_dadfeb1b36d84f22dd296445",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_d2969ec23b60af861ec0b864",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_d728a98ec247407b27df8f47",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_2c42b31c19d0a316297ffff6",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_fabc335aeeb932287df338b2",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_faeb3203419f620d9e83b469",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_d257654c0963bc5199320142",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_6fd6955ac14ff947b0b9c970",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_034bfe96f63a4d540431f5b2",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_682737cbbf5a48ef8b8ebb8c",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_228e392e4c8eedebe361c522",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_f011f8e952fce138f4659302",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_7369ffcea780d3b6b4d24fae",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_f7ca4d07c9cae3fb2397c733",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_e889dccebee2a899329b23f7",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_3a8f28cc44475fbbf6f21f3e",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_aa51c9032674fd7a94af7609",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_d2c81e4f1f83eb1b766c6688",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_339db3c608f5c681e243015b",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_5bbf76d18585af7bdb83e18b",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_af9641e26777b638d01b3ca2",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_23aed5eceedc7b76e8df9289",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_f6833eb41f121be5a8fda870",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_f431c570f1e450e7ee078301",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_6050ef3675dca6309cd31d2b",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_a3e68f365747660910f1fbf4",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_a9a0b21237bb5585076ffcc7",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "exposiciones",
+            "id": "agenda_ed99fc63ab56e2ffffa456cb",
+            "section": "todos",
+            "temporal": "always_available"
+          },
+          {
+            "category": "naturaleza-aire-libre",
+            "id": "agenda_10ba69e08963eace52ab8593",
+            "section": "todos",
+            "temporal": "always_available"
+          }
+        ],
+        "state": "todos"
+      }
+    ]
+  },
+  "workflow": {
+    "repository": "carlosggar-arch/agenda-cultural-valparaiso-vina",
+    "run_attempt": "1",
+    "run_id": "53180705979",
+    "workflow": "Publish and production verification"
+  }
+}
