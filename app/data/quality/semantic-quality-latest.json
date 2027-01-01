@@ -1,30 +1,13 @@
 {
   "baseline_error": null,
   "compare_ref": null,
-  "fingerprint": "2af5911e1e24397f52955141b6b179a3626ce6594d0e7d8d12be26e6edbc34d6",
-  "generated_at": "2027-01-01T08:08:02Z",
+  "fingerprint": "d0917ba7795df4aaffe6c4fb1df59aded0b848e3c57cf277e397809391051fbe",
+  "generated_at": "2027-01-01T12:55:27Z",
   "history_schema_version": "1.0.0",
   "schema_version": "1.0.0",
   "semantic_contract": "1.0.0",
   "source_anomalies": [],
   "source_metrics": {
-    "gijon::ateneo jovellanos actividades": {
-      "category_distribution": {
-        "charlas-conferencias": 0.285714,
-        "exposiciones": 0.142857,
-        "literatura": 0.142857,
-        "musica": 0.142857,
-        "unclassified": 0.285714
-      },
-      "city_id": "gijon",
-      "dominant_category": "charlas-conferencias",
-      "dominant_share": 0.285714,
-      "source_name": "Ateneo Jovellanos — Actividades",
-      "source_url": "https://ateneojovellanos.es/actividades/",
-      "total": 7,
-      "unclassified": 2,
-      "unclassified_rate": 0.285714
-    },
     "gijon::bioparc acuario de gijon actividades y talleres": {
       "category_distribution": {
         "cursos-talleres-campus": 1.0
@@ -38,92 +21,35 @@
       "unclassified": 0,
       "unclassified_rate": 0.0
     },
-    "gijon::bola 8 rock club": {
+    "gijon::camara de comercio de gijon recinto ferial y palacio de congresos": {
       "category_distribution": {
-        "musica": 1.0
+        "ferias-vida-local": 0.25,
+        "musica": 0.5,
+        "teatro": 0.25
       },
       "city_id": "gijon",
       "dominant_category": "musica",
-      "dominant_share": 1.0,
-      "source_name": "Bola 8 Rock Club",
-      "source_url": "https://tickety.es/event/rafa-pons-en-gijon-bola-8",
-      "total": 1,
-      "unclassified": 0,
-      "unclassified_rate": 0.0
-    },
-    "gijon::camara de comercio de gijon recinto ferial y palacio de congresos": {
-      "category_distribution": {
-        "ferias-vida-local": 0.857143,
-        "musica": 0.142857
-      },
-      "city_id": "gijon",
-      "dominant_category": "ferias-vida-local",
-      "dominant_share": 0.857143,
+      "dominant_share": 0.5,
       "source_name": "Cámara de Comercio de Gijón — Recinto Ferial y Palacio de Congresos",
       "source_url": "https://recintoferialasturias.camaragijon.es/es/tratarAplicacionAgenda.do",
-      "total": 7,
+      "total": 8,
       "unclassified": 0,
       "unclassified_rate": 0.0
     },
     "gijon::centro de cultura antiguo instituto": {
       "category_distribution": {
-        "charlas-conferencias": 0.085106,
-        "cine": 0.085106,
-        "cursos-talleres-campus": 0.191489,
-        "exposiciones": 0.06383,
-        "literatura": 0.12766,
-        "musica": 0.085106,
-        "teatro": 0.319149,
-        "unclassified": 0.042553
+        "charlas-conferencias": 0.285714,
+        "cine": 0.142857,
+        "exposiciones": 0.428571,
+        "literatura": 0.071429,
+        "musica": 0.071429
       },
       "city_id": "gijon",
-      "dominant_category": "teatro",
-      "dominant_share": 0.319149,
+      "dominant_category": "exposiciones",
+      "dominant_share": 0.428571,
       "source_name": "Centro de Cultura Antiguo Instituto",
       "source_url": "https://www.gijon.es/es/directorio/centro-de-cultura-antiguo-instituto",
-      "total": 47,
-      "unclassified": 2,
-      "unclassified_rate": 0.042553
-    },
-    "gijon::danza xixon": {
-      "category_distribution": {
-        "cine": 0.047619,
-        "teatro": 0.952381
-      },
-      "city_id": "gijon",
-      "dominant_category": "teatro",
-      "dominant_share": 0.952381,
-      "source_name": "Danza Xixón",
-      "source_url": "https://www.gijon.es/es/eventos/danza-xixon",
-      "total": 21,
-      "unclassified": 0,
-      "unclassified_rate": 0.0
-    },
-    "gijon::el huerto espacio escenico": {
-      "category_distribution": {
-        "cursos-talleres-campus": 0.111111,
-        "musica": 0.055556,
-        "teatro": 0.833333
-      },
-      "city_id": "gijon",
-      "dominant_category": "teatro",
-      "dominant_share": 0.833333,
-      "source_name": "El Huerto Espacio Escénico",
-      "source_url": "https://zigzagdanza.com/el-huerto-gijon/",
-      "total": 18,
-      "unclassified": 0,
-      "unclassified_rate": 0.0
-    },
-    "gijon::el percebe comedy": {
-      "category_distribution": {
-        "teatro": 1.0
-      },
-      "city_id": "gijon",
-      "dominant_category": "teatro",
-      "dominant_share": 1.0,
-      "source_name": "El Percebe Comedy",
-      "source_url": "https://elpercebecomedy.com/percebe/",
-      "total": 1,
+      "total": 14,
       "unclassified": 0,
       "unclassified_rate": 0.0
     },
@@ -136,20 +62,7 @@
       "dominant_share": 1.0,
       "source_name": "Federación de Ciclismo del Principado de Asturias — Calendario",
       "source_url": "https://ciclismoasturiano.es/es/smartweb/seccion/seccion/asturias/CALENDARIO",
-      "total": 4,
-      "unclassified": 0,
-      "unclassified_rate": 0.0
-    },
-    "gijon::felix feria del libro de gijon xixon": {
-      "category_distribution": {
-        "exposiciones": 1.0
-      },
-      "city_id": "gijon",
-      "dominant_category": "exposiciones",
-      "dominant_share": 1.0,
-      "source_name": "FeLiX — Feria del Libro de Gijón/Xixón",
-      "source_url": "https://www.gijon.es/es/eventos/feria-del-libro-de-gijonxixon",
-      "total": 1,
+      "total": 2,
       "unclassified": 0,
       "unclassified_rate": 0.0
     },
@@ -162,18 +75,20 @@
       "dominant_share": 1.0,
       "source_name": "Gijón Arena — Próximos eventos",
       "source_url": "https://gijonarena.com/conciertos/",
-      "total": 8,
+      "total": 9,
       "unclassified": 0,
       "unclassified_rate": 0.0
     },
     "gijon::jardin botanico atlantico": {
       "category_distribution": {
+        "cursos-talleres-campus": 0.333333,
         "exposiciones": 0.166667,
-        "literatura": 0.833333
+        "naturaleza-aire-libre": 0.166667,
+        "teatro": 0.333333
       },
       "city_id": "gijon",
-      "dominant_category": "literatura",
-      "dominant_share": 0.833333,
+      "dominant_category": "cursos-talleres-campus",
+      "dominant_share": 0.333333,
       "source_name": "Jardín Botánico Atlántico",
       "source_url": "https://www.gijon.es/es/directorio/jardin-botanico-atlantico-de-gijon",
       "total": 6,
@@ -182,31 +97,28 @@
     },
     "gijon::laboral centro de arte y creacion industrial": {
       "category_distribution": {
-        "cursos-talleres-campus": 0.125,
-        "exposiciones": 0.625,
-        "teatro": 0.25
+        "exposiciones": 1.0
       },
       "city_id": "gijon",
       "dominant_category": "exposiciones",
-      "dominant_share": 0.625,
+      "dominant_share": 1.0,
       "source_name": "LABoral Centro de Arte y Creación Industrial",
       "source_url": "https://laboralcentrodearte.org/es/",
-      "total": 8,
+      "total": 4,
       "unclassified": 0,
       "unclassified_rate": 0.0
     },
     "gijon::laboral ciudad de la cultura agenda": {
       "category_distribution": {
-        "cursos-talleres-campus": 0.216216,
-        "musica": 0.405405,
-        "teatro": 0.378378
+        "musica": 0.571429,
+        "teatro": 0.428571
       },
       "city_id": "gijon",
       "dominant_category": "musica",
-      "dominant_share": 0.405405,
+      "dominant_share": 0.571429,
       "source_name": "Laboral Ciudad de la Cultura — Agenda",
       "source_url": "https://www.laboralciudaddelacultura.com/agenda/",
-      "total": 37,
+      "total": 7,
       "unclassified": 0,
       "unclassified_rate": 0.0
     },
@@ -219,93 +131,52 @@
       "dominant_share": 1.0,
       "source_name": "Meidinerz Jazz Club",
       "source_url": "https://meidinerzjazzclub.com/",
-      "total": 4,
-      "unclassified": 0,
-      "unclassified_rate": 0.0
-    },
-    "gijon::museo del ferrocarril de asturias": {
-      "category_distribution": {
-        "exposiciones": 1.0
-      },
-      "city_id": "gijon",
-      "dominant_category": "exposiciones",
-      "dominant_share": 1.0,
-      "source_name": "Museo del Ferrocarril de Asturias",
-      "source_url": "https://www.gijon.es/es/directorio/museo-del-ferrocarril-de-asturias",
-      "total": 1,
+      "total": 7,
       "unclassified": 0,
       "unclassified_rate": 0.0
     },
     "gijon::open data ayuntamiento de gijon xixon agenda de eventos": {
       "category_distribution": {
-        "cine": 0.150943,
-        "cursos-talleres-campus": 0.075472,
-        "exposiciones": 0.566038,
-        "literatura": 0.056604,
-        "musica": 0.09434,
-        "teatro": 0.018868,
-        "unclassified": 0.037736
+        "charlas-conferencias": 0.136364,
+        "cine": 0.090909,
+        "cursos-talleres-campus": 0.272727,
+        "exposiciones": 0.363636,
+        "musica": 0.045455,
+        "teatro": 0.090909
       },
       "city_id": "gijon",
       "dominant_category": "exposiciones",
-      "dominant_share": 0.566038,
+      "dominant_share": 0.363636,
       "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
       "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "total": 53,
-      "unclassified": 2,
-      "unclassified_rate": 0.037736
-    },
-    "gijon::sala acapulco conciertos": {
-      "category_distribution": {
-        "musica": 1.0
-      },
-      "city_id": "gijon",
-      "dominant_category": "musica",
-      "dominant_share": 1.0,
-      "source_name": "Sala Acapulco — Conciertos",
-      "source_url": "https://www.instagram.com/sala_acapulco_conciertos/",
-      "total": 2,
+      "total": 22,
       "unclassified": 0,
       "unclassified_rate": 0.0
     },
     "gijon::teatro albeniz gijon": {
       "category_distribution": {
-        "musica": 0.615385,
-        "unclassified": 0.384615
-      },
-      "city_id": "gijon",
-      "dominant_category": "musica",
-      "dominant_share": 0.615385,
-      "source_name": "Teatro Albéniz Gijón",
-      "source_url": "https://www.teatroalbenizgijon.com/agenda/lista/",
-      "total": 13,
-      "unclassified": 5,
-      "unclassified_rate": 0.384615
-    },
-    "gijon::teatro jovellanos": {
-      "category_distribution": {
-        "musica": 0.380952,
-        "teatro": 0.619048
-      },
-      "city_id": "gijon",
-      "dominant_category": "teatro",
-      "dominant_share": 0.619048,
-      "source_name": "Teatro Jovellanos",
-      "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "total": 42,
-      "unclassified": 0,
-      "unclassified_rate": 0.0
-    },
-    "gijon::toma 3 xixon": {
-      "category_distribution": {
         "musica": 1.0
       },
       "city_id": "gijon",
       "dominant_category": "musica",
       "dominant_share": 1.0,
-      "source_name": "Toma 3 Xixón",
-      "source_url": "https://www.instagram.com/toma3_xixon/",
-      "total": 1,
+      "source_name": "Teatro Albéniz Gijón",
+      "source_url": "https://www.teatroalbenizgijon.com/agenda/lista/",
+      "total": 11,
+      "unclassified": 0,
+      "unclassified_rate": 0.0
+    },
+    "gijon::teatro jovellanos": {
+      "category_distribution": {
+        "musica": 0.615385,
+        "teatro": 0.384615
+      },
+      "city_id": "gijon",
+      "dominant_category": "musica",
+      "dominant_share": 0.615385,
+      "source_name": "Teatro Jovellanos",
+      "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
+      "total": 52,
       "unclassified": 0,
       "unclassified_rate": 0.0
     },
@@ -659,125 +530,14 @@
       "unclassified_rate": 0.0
     }
   },
-  "source_ref": "6f2196cbd124c96d404215324a1090cdd441d792",
+  "source_ref": "89d90ddba9561760b7071781eb2640044a26d03b",
   "summary": {
     "anomaly_count": 0,
     "critical_anomaly_count": 0,
-    "source_count": 47,
-    "total_events": 421,
-    "unclassified_count": 11,
-    "unclassified_rate": 0.026128
+    "source_count": 38,
+    "total_events": 281,
+    "unclassified_count": 0,
+    "unclassified_rate": 0.0
   },
-  "unclassified_queue": [
-    {
-      "candidates": [],
-      "city_id": "gijon",
-      "event_id": "gijon_ateneo_jovellanos_d3747ef616c9c71f",
-      "evidence": [],
-      "score": 0,
-      "source_name": "Ateneo Jovellanos — Actividades",
-      "source_url": "https://ateneojovellanos.es/actividades/",
-      "title": "EL PRIORATO DE FANO Y EL ANTIGUO VALLE DE RANÓN DE GIJÓN"
-    },
-    {
-      "candidates": [],
-      "city_id": "gijon",
-      "event_id": "gijon_ateneo_jovellanos_c64b017fff31c227",
-      "evidence": [],
-      "score": 0,
-      "source_name": "Ateneo Jovellanos — Actividades",
-      "source_url": "https://ateneojovellanos.es/actividades/",
-      "title": "GUARDIANAS DE LAS TIERRAS DEL NORTE"
-    },
-    {
-      "candidates": [],
-      "city_id": "gijon",
-      "event_id": "agenda_gijon_56958d5f043d36de",
-      "evidence": [],
-      "score": 0,
-      "source_name": "Centro de Cultura Antiguo Instituto",
-      "source_url": "https://www.gijon.es/es/directorio/centro-de-cultura-antiguo-instituto",
-      "title": "Encuentro Internacional de Fotoperiodismo de Asturias"
-    },
-    {
-      "candidates": [],
-      "city_id": "gijon",
-      "event_id": "agenda_gijon_976f7f678e6e0f63",
-      "evidence": [],
-      "score": 0,
-      "source_name": "Centro de Cultura Antiguo Instituto",
-      "source_url": "https://www.gijon.es/es/directorio/centro-de-cultura-antiguo-instituto",
-      "title": "Jornadas AVASI (Acción y voluntariado ante el Sida)"
-    },
-    {
-      "candidates": [],
-      "city_id": "gijon",
-      "event_id": "agenda_gijon_b41cea67e1df44c8",
-      "evidence": [],
-      "score": 0,
-      "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
-      "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "title": "IUTALKS by Jovellanos 2026"
-    },
-    {
-      "candidates": [],
-      "city_id": "gijon",
-      "event_id": "agenda_gijon_c8f1eabd5d4c412a",
-      "evidence": [],
-      "score": 0,
-      "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
-      "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "title": "Tertulia fotográfica \"Playas para recordar\""
-    },
-    {
-      "candidates": [],
-      "city_id": "gijon",
-      "event_id": "gijon_teatro_albeniz_gijon_a4cba9d37e873c0d",
-      "evidence": [],
-      "score": 0,
-      "source_name": "Teatro Albéniz Gijón",
-      "source_url": "https://www.teatroalbenizgijon.com/agenda/lista/",
-      "title": "Halloween con Skatman – 31 octubre"
-    },
-    {
-      "candidates": [],
-      "city_id": "gijon",
-      "event_id": "gijon_teatro_albeniz_gijon_d96ad471868fb562",
-      "evidence": [],
-      "score": 0,
-      "source_name": "Teatro Albéniz Gijón",
-      "source_url": "https://www.teatroalbenizgijon.com/agenda/lista/",
-      "title": "Real Ravers – Fatima Hajji – 24 octubre"
-    },
-    {
-      "candidates": [],
-      "city_id": "gijon",
-      "event_id": "gijon_teatro_albeniz_gijon_190728e9a00ca256",
-      "evidence": [],
-      "score": 0,
-      "source_name": "Teatro Albéniz Gijón",
-      "source_url": "https://www.teatroalbenizgijon.com/agenda/lista/",
-      "title": "Real Ravers – SNTS – 7 Noviembre"
-    },
-    {
-      "candidates": [],
-      "city_id": "gijon",
-      "event_id": "gijon_teatro_albeniz_gijon_73796f392cdaa35f",
-      "evidence": [],
-      "score": 0,
-      "source_name": "Teatro Albéniz Gijón",
-      "source_url": "https://www.teatroalbenizgijon.com/agenda/lista/",
-      "title": "Real Ravers – Skryption 3h Set – 3 octubre"
-    },
-    {
-      "candidates": [],
-      "city_id": "gijon",
-      "event_id": "gijon_teatro_albeniz_gijon_dff4c8c532c803a1",
-      "evidence": [],
-      "score": 0,
-      "source_name": "Teatro Albéniz Gijón",
-      "source_url": "https://www.teatroalbenizgijon.com/agenda/lista/",
-      "title": "The Reina Club – Ingenieros 9 Octubre"
-    }
-  ]
+  "unclassified_queue": []
 }
