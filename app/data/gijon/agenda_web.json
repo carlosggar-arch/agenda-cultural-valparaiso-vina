@@ -1,8 +1,8 @@
 {
   "schema_version": "1.3.0",
-  "generated_at": "2027-01-01T12:55:04+00:00",
+  "generated_at": "2027-01-01T18:28:19+00:00",
   "publication_date": "2027-01-01",
-  "selection_started_at": "2027-01-01T13:45:42+01:00",
+  "selection_started_at": "2027-01-01T19:18:50+01:00",
   "timezone": "Europe/Madrid",
   "counts": {
     "total": 152,
@@ -232,15 +232,15 @@
       "scope": "Gijón",
       "event_count": 7,
       "status": "degraded_verified_schedule",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='www.laboralciudaddelacultura.com', port=443): Max retries exceeded with url: /agenda/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.laboralciudaddelacultura.com', port=443) at 0x7eff487c4770>, 'Connection to www.laboralciudaddelacultura.com timed out. (connect timeout=5)')); prior schedules independently confirmed; coverage unknown",
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='www.laboralciudaddelacultura.com', port=443): Max retries exceeded with url: /agenda/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.laboralciudaddelacultura.com', port=443) at 0x7ff705ed8d70>, 'Connection to www.laboralciudaddelacultura.com timed out. (connect timeout=5)')); prior schedules independently confirmed; coverage unknown",
       "availability": {
         "state": "query_failed",
         "coverage": "unknown",
-        "attempted_at": "2027-01-01T13:46:13+01:00",
+        "attempted_at": "2027-01-01T19:19:21+01:00",
         "urls": [
           "https://www.laboralciudaddelacultura.com/agenda/"
         ],
-        "error": "ConnectTimeout: HTTPSConnectionPool(host='www.laboralciudaddelacultura.com', port=443): Max retries exceeded with url: /agenda/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.laboralciudaddelacultura.com', port=443) at 0x7eff487c4770>, 'Connection to www.laboralciudaddelacultura.com timed out. (connect timeout=5)'))",
+        "error": "ConnectTimeout: HTTPSConnectionPool(host='www.laboralciudaddelacultura.com', port=443): Max retries exceeded with url: /agenda/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.laboralciudaddelacultura.com', port=443) at 0x7ff705ed8d70>, 'Connection to www.laboralciudaddelacultura.com timed out. (connect timeout=5)'))",
         "evidence": "source_run_sidecar",
         "scope": "current_generation_only"
       },
@@ -256,10 +256,10 @@
             "start": "2027-01-03T17:30:00+01:00",
             "venue": "teatro de la laboral",
             "ticket_url": "https://entradas.turismoasturias.es/es/laboral-ciudad-de-la-cultura/el-pollo-pepe/",
-            "checked_at": "2027-01-01T13:51:18+01:00",
+            "checked_at": "2027-01-01T19:24:19+01:00",
             "prior_verified_at": "2026-09-22T00:04:11+02:00",
             "prior_official_url": "https://www.laboralciudaddelacultura.com/agenda/-/calendarsuite/event/el-pollo-pepe-la-gran-aventura/17937524/kiUgFekyAvs3",
-            "document_sha256": "4f585eb585ba9514d19a9498d485af998c61144d0c9f4d34cdf8f35dd08bc032"
+            "document_sha256": "fd60c514ca26202fb3ed2ff0cafbaf71ccc1cd6185b9f301c45573314fc398bb"
           },
           {
             "event_id": "gijon_laboral_ciudad_cultura_312e78286078f0c5",
@@ -267,10 +267,10 @@
             "start": "2027-02-13T21:00:00+01:00",
             "venue": "teatro de la laboral",
             "ticket_url": "https://entradas.turismoasturias.es/es/laboral-ciudad-de-la-cultura/belen-aguilera/",
-            "checked_at": "2027-01-01T13:51:19+01:00",
+            "checked_at": "2027-01-01T19:24:20+01:00",
             "prior_verified_at": "2026-09-22T00:04:11+02:00",
             "prior_official_url": "https://www.laboralciudaddelacultura.com/agenda/-/calendarsuite/event/belen-aguilera-puro-teatro-tour/17063341/kiUgFekyAvs3",
-            "document_sha256": "1db3a6c99908e018b1dec06e5ab4db7b542a808201ca28463b2e45fd758d5697"
+            "document_sha256": "94bf2e079ee3bbb8c5fdb1b7cc8698129e4a0797204f3958e6819afcff618db6"
           },
           {
             "event_id": "gijon_laboral_ciudad_cultura_4ec1d6d29b9f7752",
@@ -278,10 +278,10 @@
             "start": "2027-02-12T20:30:00+01:00",
             "venue": "teatro de la laboral",
             "ticket_url": "https://entradas.turismoasturias.es/es/laboral-ciudad-de-la-cultura/albert-pla/",
-            "checked_at": "2027-01-01T13:51:19+01:00",
+            "checked_at": "2027-01-01T19:24:20+01:00",
             "prior_verified_at": "2026-09-22T00:04:11+02:00",
             "prior_official_url": "https://www.laboralciudaddelacultura.com/agenda/-/calendarsuite/event/albert-pla-no-quiero-hablar-de-mi-pero-yo/17481820/kiUgFekyAvs3",
-            "document_sha256": "3067b59957530a8e06bda6be33a199a1575c10312ed99a7bbfa55819f66779c1"
+            "document_sha256": "899786feb04cc9772b1873ad1f69f37ff5ce279c710306929f46caed7ab02bdc"
           },
           {
             "event_id": "gijon_laboral_ciudad_cultura_5ae5056634dd9513",
@@ -289,10 +289,10 @@
             "start": "2027-01-02T17:30:00+01:00",
             "venue": "teatro de la laboral",
             "ticket_url": "https://entradas.turismoasturias.es/es/laboral-ciudad-de-la-cultura/abraham-cupeiro-2027/",
-            "checked_at": "2027-01-01T13:51:16+01:00",
+            "checked_at": "2027-01-01T19:24:18+01:00",
             "prior_verified_at": "2026-09-22T00:04:11+02:00",
             "prior_official_url": "https://www.laboralciudaddelacultura.com/agenda/-/calendarsuite/event/abraham-cupeiro-loira/17817485/kiUgFekyAvs3",
-            "document_sha256": "9491248ee7654db3dd77451befa17f1609229d79382c4534a62d561b0c9b054b"
+            "document_sha256": "b01b9cb9e27acb3d3943b1e67ff417331823b7cbac9b1e3f3e4abf11b6f48b74"
           },
           {
             "event_id": "gijon_laboral_ciudad_cultura_a06331fc6e92663c",
@@ -300,10 +300,10 @@
             "start": "2027-01-02T21:00:00+01:00",
             "venue": "teatro de la laboral",
             "ticket_url": "https://entradas.turismoasturias.es/es/laboral-ciudad-de-la-cultura/miguel-miguel/",
-            "checked_at": "2027-01-01T13:51:17+01:00",
+            "checked_at": "2027-01-01T19:24:18+01:00",
             "prior_verified_at": "2026-09-22T00:04:11+02:00",
             "prior_official_url": "https://www.laboralciudaddelacultura.com/agenda/-/calendarsuite/event/miguel-miguel-acojonado-/17817416/kiUgFekyAvs3",
-            "document_sha256": "0c5f28781ef39a2fc1b8fa89cf51a89cdbae2dfba5132d9a46f454667758cff4"
+            "document_sha256": "ee896c9f8e3c0a5ac5d2b6e7d734826ffc5cf787716ec6ce9081b5c502319298"
           },
           {
             "event_id": "gijon_laboral_ciudad_cultura_c3290c6e650368f9",
@@ -311,10 +311,10 @@
             "start": "2027-03-05T21:00:00+01:00",
             "venue": "teatro de la laboral",
             "ticket_url": "https://entradas.turismoasturias.es/es/laboral-ciudad-de-la-cultura/malu/",
-            "checked_at": "2027-01-01T13:51:20+01:00",
+            "checked_at": "2027-01-01T19:24:21+01:00",
             "prior_verified_at": "2026-09-22T00:04:11+02:00",
             "prior_official_url": "https://www.laboralciudaddelacultura.com/agenda/-/calendarsuite/event/malu-quince-tour/17237490/kiUgFekyAvs3",
-            "document_sha256": "27effa2de0a19eccafec073ca9240be2df9fcb8917bb1978f1373f9479b2779a"
+            "document_sha256": "98f9878ef57437e13acedee3ec74bb404e652d71b0e578cbfa4b060472e428df"
           },
           {
             "event_id": "gijon_laboral_ciudad_cultura_ecf39bf6542d5e24",
@@ -322,10 +322,10 @@
             "start": "2027-01-08T20:30:00+01:00",
             "venue": "teatro de la laboral",
             "ticket_url": "https://entradas.turismoasturias.es/es/laboral-ciudad-de-la-cultura/karim-2027/",
-            "checked_at": "2027-01-01T13:51:18+01:00",
+            "checked_at": "2027-01-01T19:24:19+01:00",
             "prior_verified_at": "2026-09-22T00:04:11+02:00",
             "prior_official_url": "https://www.laboralciudaddelacultura.com/agenda/-/calendarsuite/event/karim-solo-para-adultos/18005680/kiUgFekyAvs3",
-            "document_sha256": "5ab3da789bd71d1312fd4d7b7d620a6fc6018f7374a0811ccf71fbffc2bb349c"
+            "document_sha256": "2c43935c2598943bd15e186d599f37c867a2feade6f75ad131bf0a342e096885"
           }
         ]
       },
@@ -386,16 +386,16 @@
       "scope": "Gijón",
       "event_count": 0,
       "status": "unavailable_unknown",
-      "detail": "https://www.laboralcinemateca.es/programacion: ConnectTimeout: HTTPSConnectionPool(host='www.laboralcinemateca.es', port=443): Max retries exceeded with url: /programacion (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.laboralcinemateca.es', port=443) at 0x7eff47e6ad20>, 'Connection to www.laboralcinemateca.es timed out. (connect timeout=20)')); https://www.turismoasturias.es/agenda-de-asturias/cine-y-espectaculos: ConnectTimeout: HTTPSConnectionPool(host='www.turismoasturias.es', port=443): Max retries exceeded with url: /agenda-de-asturias/cine-y-espectaculos (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.turismoasturias.es', port=443) at 0x7eff4831f350>, 'Connection to www.turismoasturias.es timed out. (connect timeout=20)'))",
+      "detail": "https://www.laboralcinemateca.es/programacion: ConnectTimeout: HTTPSConnectionPool(host='www.laboralcinemateca.es', port=443): Max retries exceeded with url: /programacion (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.laboralcinemateca.es', port=443) at 0x7ff7062b3ef0>, 'Connection to www.laboralcinemateca.es timed out. (connect timeout=20)')); https://www.turismoasturias.es/agenda-de-asturias/cine-y-espectaculos: ConnectTimeout: HTTPSConnectionPool(host='www.turismoasturias.es', port=443): Max retries exceeded with url: /agenda-de-asturias/cine-y-espectaculos (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.turismoasturias.es', port=443) at 0x7ff7062b33e0>, 'Connection to www.turismoasturias.es timed out. (connect timeout=20)'))",
       "availability": {
         "state": "query_failed",
         "coverage": "unknown",
-        "attempted_at": "2027-01-01T13:48:31+01:00",
+        "attempted_at": "2027-01-01T19:21:38+01:00",
         "urls": [
           "https://www.laboralcinemateca.es/programacion",
           "https://www.turismoasturias.es/agenda-de-asturias/cine-y-espectaculos"
         ],
-        "error": "https://www.laboralcinemateca.es/programacion: ConnectTimeout: HTTPSConnectionPool(host='www.laboralcinemateca.es', port=443): Max retries exceeded with url: /programacion (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.laboralcinemateca.es', port=443) at 0x7eff47e6ad20>, 'Connection to www.laboralcinemateca.es timed out. (connect timeout=20)')); https://www.turismoasturias.es/agenda-de-asturias/cine-y-espectaculos: ConnectTimeout: HTTPSConnectionPool(host='www.turismoasturias.es', port=443): Max retries exceeded with url: /agenda-de-asturias/cine-y-espectaculos (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.turismoasturias.es', port=443) at 0x7eff4831f350>, 'Connection to www.turismoasturias.es timed out. (connect timeout=20)'))",
+        "error": "https://www.laboralcinemateca.es/programacion: ConnectTimeout: HTTPSConnectionPool(host='www.laboralcinemateca.es', port=443): Max retries exceeded with url: /programacion (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.laboralcinemateca.es', port=443) at 0x7ff7062b3ef0>, 'Connection to www.laboralcinemateca.es timed out. (connect timeout=20)')); https://www.turismoasturias.es/agenda-de-asturias/cine-y-espectaculos: ConnectTimeout: HTTPSConnectionPool(host='www.turismoasturias.es', port=443): Max retries exceeded with url: /agenda-de-asturias/cine-y-espectaculos (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.turismoasturias.es', port=443) at 0x7ff7062b33e0>, 'Connection to www.turismoasturias.es timed out. (connect timeout=20)'))",
         "evidence": "source_run_sidecar",
         "scope": "current_generation_only"
       },
@@ -457,16 +457,16 @@
       "scope": "Gijón",
       "event_count": 0,
       "status": "unavailable_unknown",
-      "detail": "https://www.museobarjola.es/es/exposiciones.asp: ConnectTimeout: HTTPSConnectionPool(host='museobarjola.asturias.es', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='museobarjola.asturias.es', port=443) at 0x7eff480ab230>, 'Connection to museobarjola.asturias.es timed out. (connect timeout=5)')); https://www.museobarjola.es/: ConnectTimeout: HTTPSConnectionPool(host='museobarjola.asturias.es', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='museobarjola.asturias.es', port=443) at 0x7eff48633e00>, 'Connection to museobarjola.asturias.es timed out. (connect timeout=5)'))",
+      "detail": "https://www.museobarjola.es/es/exposiciones.asp: ConnectTimeout: HTTPSConnectionPool(host='museobarjola.asturias.es', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='museobarjola.asturias.es', port=443) at 0x7ff70652c4a0>, 'Connection to museobarjola.asturias.es timed out. (connect timeout=5)')); https://www.museobarjola.es/: ConnectTimeout: HTTPSConnectionPool(host='museobarjola.asturias.es', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='museobarjola.asturias.es', port=443) at 0x7ff7062aff80>, 'Connection to museobarjola.asturias.es timed out. (connect timeout=5)'))",
       "availability": {
         "state": "query_failed",
         "coverage": "unknown",
-        "attempted_at": "2027-01-01T13:48:46+01:00",
+        "attempted_at": "2027-01-01T19:21:51+01:00",
         "urls": [
           "https://www.museobarjola.es/es/exposiciones.asp",
           "https://www.museobarjola.es/"
         ],
-        "error": "https://www.museobarjola.es/es/exposiciones.asp: ConnectTimeout: HTTPSConnectionPool(host='museobarjola.asturias.es', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='museobarjola.asturias.es', port=443) at 0x7eff480ab230>, 'Connection to museobarjola.asturias.es timed out. (connect timeout=5)')); https://www.museobarjola.es/: ConnectTimeout: HTTPSConnectionPool(host='museobarjola.asturias.es', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='museobarjola.asturias.es', port=443) at 0x7eff48633e00>, 'Connection to museobarjola.asturias.es timed out. (connect timeout=5)'))",
+        "error": "https://www.museobarjola.es/es/exposiciones.asp: ConnectTimeout: HTTPSConnectionPool(host='museobarjola.asturias.es', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='museobarjola.asturias.es', port=443) at 0x7ff70652c4a0>, 'Connection to museobarjola.asturias.es timed out. (connect timeout=5)')); https://www.museobarjola.es/: ConnectTimeout: HTTPSConnectionPool(host='museobarjola.asturias.es', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='museobarjola.asturias.es', port=443) at 0x7ff7062aff80>, 'Connection to museobarjola.asturias.es timed out. (connect timeout=5)'))",
         "evidence": "source_run_sidecar",
         "scope": "current_generation_only"
       },
@@ -691,12 +691,12 @@
       "diagnostics": {
         "reviewed_items": 52,
         "dated_candidates": 1,
-        "published_events": 8,
+        "published_events": 7,
         "filtered_or_deduplicated": 0,
-        "with_start_time": 3,
+        "with_start_time": 2,
         "without_start_time": 5,
-        "time_coverage_percent": 38,
-        "time_adequacy_percent": 62,
+        "time_coverage_percent": 29,
+        "time_adequacy_percent": 57,
         "actionable_time_gaps": 3,
         "no_single_start_expected": 2,
         "venue_hours_available": 0,
@@ -1157,15 +1157,15 @@
       "scope": "Asturias",
       "event_count": 0,
       "status": "unavailable_unknown",
-      "detail": "ConnectTimeout: HTTPSConnectionPool(host='www.turismoasturias.es', port=443): Max retries exceeded with url: /agenda-de-asturias/deporte (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.turismoasturias.es', port=443) at 0x7eff44614830>, 'Connection to www.turismoasturias.es timed out. (connect timeout=20)'))",
+      "detail": "ConnectTimeout: HTTPSConnectionPool(host='www.turismoasturias.es', port=443): Max retries exceeded with url: /agenda-de-asturias/deporte (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.turismoasturias.es', port=443) at 0x7ff7056baab0>, 'Connection to www.turismoasturias.es timed out. (connect timeout=20)'))",
       "availability": {
         "state": "query_failed",
         "coverage": "unknown",
-        "attempted_at": "2027-01-01T13:50:24+01:00",
+        "attempted_at": "2027-01-01T19:23:26+01:00",
         "urls": [
           "https://www.turismoasturias.es/agenda-de-asturias/deporte"
         ],
-        "error": "ConnectTimeout: HTTPSConnectionPool(host='www.turismoasturias.es', port=443): Max retries exceeded with url: /agenda-de-asturias/deporte (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.turismoasturias.es', port=443) at 0x7eff44614830>, 'Connection to www.turismoasturias.es timed out. (connect timeout=20)'))",
+        "error": "ConnectTimeout: HTTPSConnectionPool(host='www.turismoasturias.es', port=443): Max retries exceeded with url: /agenda-de-asturias/deporte (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.turismoasturias.es', port=443) at 0x7ff7056baab0>, 'Connection to www.turismoasturias.es timed out. (connect timeout=20)'))",
         "evidence": "source_run_sidecar",
         "scope": "current_generation_only"
       },
@@ -1765,10 +1765,10 @@
       "organizer": "FMCE y UP",
       "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
       "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "last_verified_at": "2027-01-01T13:45:43+01:00",
+      "last_verified_at": "2027-01-01T19:18:51+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:45:43+01:00",
+        "last_verified_at": "2027-01-01T19:18:51+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -1897,10 +1897,10 @@
       "source_id": "laboral_centro_arte",
       "source_name": "LABoral Centro de Arte y Creación Industrial",
       "source_url": "https://laboralcentrodearte.org/es/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -2004,10 +2004,10 @@
       "source_id": "laboral_centro_arte",
       "source_name": "LABoral Centro de Arte y Creación Industrial",
       "source_url": "https://laboralcentrodearte.org/es/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -2102,10 +2102,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
       "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "last_verified_at": "2027-01-01T13:45:43+01:00",
+      "last_verified_at": "2027-01-01T19:18:51+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:45:43+01:00",
+        "last_verified_at": "2027-01-01T19:18:51+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -2226,10 +2226,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Centro de Cultura Antiguo Instituto",
       "source_url": "https://www.gijon.es/es/directorio/centro-de-cultura-antiguo-instituto",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -2346,10 +2346,10 @@
       "organizer": "FMCE y UP",
       "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
       "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "last_verified_at": "2027-01-01T13:45:43+01:00",
+      "last_verified_at": "2027-01-01T19:18:51+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:45:43+01:00",
+        "last_verified_at": "2027-01-01T19:18:51+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -2377,8 +2377,19 @@
       "audience": "General",
       "registration_requirements": null,
       "image": {
-        "url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-10/Expo_CosiquinesdeLaCampa_Tarjet%C3%B3n_1_2.jpg?itok=FALvjIkq",
-        "alt": "Cosiquines de La Campa"
+        "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-10/Expo_CosiquinesdeLaCampa_Tarjet%C3%B3n_1_2.jpg?itok=FALvjIkq",
+        "url": "./assets/event-images/gijon/3e1f757bb00ce4654e94d160.webp",
+        "alt": "Cosiquines de La Campa",
+        "cache": {
+          "source_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-10/Expo_CosiquinesdeLaCampa_Tarjet%C3%B3n_1_2.jpg?itok=FALvjIkq",
+          "repository_path": "app/assets/event-images/gijon/3e1f757bb00ce4654e94d160.webp",
+          "sha256": "3e1f757bb00ce4654e94d1600ffab8f545d90799b59213d737fe1183e4ba9d4a",
+          "format": "webp",
+          "width": 890,
+          "height": 678,
+          "cached_at": "2027-01-01T18:25:47+00:00",
+          "source_content_type": "image/jpeg"
+        }
       },
       "editorial": {
         "classification": "event",
@@ -2394,12 +2405,7 @@
         "time_audit_reason": "official_opening_hours_replace_single_start",
         "time_audit_duration_days": 254,
         "content_quality": "rich",
-        "content_quality_issues": [],
-        "official_image_materialization": {
-          "status": "pending",
-          "reason": "download_budget_exhausted",
-          "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-10/Expo_CosiquinesdeLaCampa_Tarjet%C3%B3n_1_2.jpg?itok=FALvjIkq"
-        }
+        "content_quality_issues": []
       },
       "source_id": "gijon_opendata_events"
     },
@@ -2460,10 +2466,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Jardín Botánico Atlántico",
       "source_url": "https://www.gijon.es/es/directorio/jardin-botanico-atlantico-de-gijon",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -2576,10 +2582,10 @@
       "source_id": "laboral_centro_arte",
       "source_name": "LABoral Centro de Arte y Creación Industrial",
       "source_url": "https://laboralcentrodearte.org/es/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -2600,8 +2606,19 @@
       "audience": null,
       "registration_requirements": null,
       "image": {
-        "url": "https://laboralcentrodearte.org/wp-content/uploads/2026/07/header-web-la-tempestad.webp",
-        "alt": "La tempestad"
+        "origin_url": "https://laboralcentrodearte.org/wp-content/uploads/2026/07/header-web-la-tempestad.webp",
+        "url": "./assets/event-images/gijon/089edef730f6c3c5e50e155f.webp",
+        "alt": "La tempestad",
+        "cache": {
+          "source_url": "https://laboralcentrodearte.org/wp-content/uploads/2026/07/header-web-la-tempestad.webp",
+          "repository_path": "app/assets/event-images/gijon/089edef730f6c3c5e50e155f.webp",
+          "sha256": "089edef730f6c3c5e50e155fa13aa9def2b09da86174baaf39ca7c7092a98a54",
+          "format": "webp",
+          "width": 1600,
+          "height": 800,
+          "cached_at": "2027-01-01T18:25:47+00:00",
+          "source_content_type": "image/webp"
+        }
       },
       "editorial": {
         "classification": "event",
@@ -2611,12 +2628,7 @@
         "time_audit_reason": "official_opening_hours_replace_single_start",
         "time_audit_duration_days": 205,
         "content_quality": "rich",
-        "content_quality_issues": [],
-        "official_image_materialization": {
-          "status": "pending",
-          "reason": "download_budget_exhausted",
-          "origin_url": "https://laboralcentrodearte.org/wp-content/uploads/2026/07/header-web-la-tempestad.webp"
-        }
+        "content_quality_issues": []
       }
     },
     {
@@ -2677,10 +2689,10 @@
       "source_id": "laboral_centro_arte",
       "source_name": "LABoral Centro de Arte y Creación Industrial",
       "source_url": "https://laboralcentrodearte.org/es/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -2701,8 +2713,19 @@
       "audience": null,
       "registration_requirements": null,
       "image": {
-        "url": "https://laboralcentrodearte.org/wp-content/uploads/2026/10/IMG_9048-scaled-e1793356566439.webp",
-        "alt": "Visita guiada a la exposición «La tempestad»"
+        "origin_url": "https://laboralcentrodearte.org/wp-content/uploads/2026/10/IMG_9048-scaled-e1793356566439.webp",
+        "url": "./assets/event-images/gijon/276d8cc0c2827b689d17d3f9.webp",
+        "alt": "Visita guiada a la exposición «La tempestad»",
+        "cache": {
+          "source_url": "https://laboralcentrodearte.org/wp-content/uploads/2026/10/IMG_9048-scaled-e1793356566439.webp",
+          "repository_path": "app/assets/event-images/gijon/276d8cc0c2827b689d17d3f9.webp",
+          "sha256": "276d8cc0c2827b689d17d3f91071614a80103faaafacf95d875d66cb2bb902f2",
+          "format": "webp",
+          "width": 1583,
+          "height": 1583,
+          "cached_at": "2027-01-01T18:25:47+00:00",
+          "source_content_type": "image/webp"
+        }
       },
       "editorial": {
         "classification": "program",
@@ -2714,12 +2737,7 @@
         "time_audit_reason": "official_opening_hours_replace_single_start",
         "time_audit_duration_days": 133,
         "content_quality": "rich",
-        "content_quality_issues": [],
-        "official_image_materialization": {
-          "status": "pending",
-          "reason": "download_budget_exhausted",
-          "origin_url": "https://laboralcentrodearte.org/wp-content/uploads/2026/10/IMG_9048-scaled-e1793356566439.webp"
-        }
+        "content_quality_issues": []
       }
     },
     {
@@ -2771,10 +2789,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
       "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "last_verified_at": "2027-01-01T13:45:43+01:00",
+      "last_verified_at": "2027-01-01T19:18:51+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:45:43+01:00",
+        "last_verified_at": "2027-01-01T19:18:51+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -2905,10 +2923,10 @@
       "organizer": "FMCE y UP",
       "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
       "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "last_verified_at": "2027-01-01T13:45:43+01:00",
+      "last_verified_at": "2027-01-01T19:18:51+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:45:43+01:00",
+        "last_verified_at": "2027-01-01T19:18:51+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -3027,10 +3045,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Jardín Botánico Atlántico",
       "source_url": "https://www.gijon.es/es/directorio/jardin-botanico-atlantico-de-gijon",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -3161,10 +3179,10 @@
       "organizer": "FMCE y UP",
       "source_name": "Centro de Cultura Antiguo Instituto",
       "source_url": "https://www.gijon.es/es/directorio/centro-de-cultura-antiguo-instituto",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -3275,10 +3293,10 @@
       "organizer": "FMCE y UP",
       "source_name": "Centro de Cultura Antiguo Instituto",
       "source_url": "https://www.gijon.es/es/directorio/centro-de-cultura-antiguo-instituto",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -3397,10 +3415,10 @@
       "organizer": "FMCE y UP",
       "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
       "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "last_verified_at": "2027-01-01T13:45:43+01:00",
+      "last_verified_at": "2027-01-01T19:18:51+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:45:43+01:00",
+        "last_verified_at": "2027-01-01T19:18:51+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -3432,8 +3450,19 @@
       "audience": "General",
       "registration_requirements": null,
       "image": {
-        "url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Imagen%20web.jpg?h=f301e58f&itok=TlyO5osd",
-        "alt": "Armando exposición temporal"
+        "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Imagen%20web.jpg?h=f301e58f&itok=TlyO5osd",
+        "url": "./assets/event-images/gijon/3c68808e6cab1fbf97559fb7.webp",
+        "alt": "Armando exposición temporal",
+        "cache": {
+          "source_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Imagen%20web.jpg?h=f301e58f&itok=TlyO5osd",
+          "repository_path": "app/assets/event-images/gijon/3c68808e6cab1fbf97559fb7.webp",
+          "sha256": "3c68808e6cab1fbf97559fb7a6bbca1af804c3b230ae6ebec6be6e464c1ddf6a",
+          "format": "webp",
+          "width": 890,
+          "height": 668,
+          "cached_at": "2027-01-01T18:25:47+00:00",
+          "source_content_type": "image/jpeg"
+        }
       },
       "editorial": {
         "classification": "event",
@@ -3463,12 +3492,7 @@
         "content_quality": "adequate",
         "content_quality_issues": [
           "structured_description"
-        ],
-        "official_image_materialization": {
-          "status": "pending",
-          "reason": "download_budget_exhausted",
-          "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Imagen%20web.jpg?h=f301e58f&itok=TlyO5osd"
-        }
+        ]
       },
       "source_id": "gijon_opendata_events"
     },
@@ -3529,10 +3553,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
       "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "last_verified_at": "2027-01-01T13:45:43+01:00",
+      "last_verified_at": "2027-01-01T19:18:51+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:45:43+01:00",
+        "last_verified_at": "2027-01-01T19:18:51+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -3657,10 +3681,10 @@
       "source_id": "laboral_centro_arte",
       "source_name": "LABoral Centro de Arte y Creación Industrial",
       "source_url": "https://laboralcentrodearte.org/es/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -3756,10 +3780,10 @@
       "source_id": "camara_recinto_ferial_gijon",
       "source_name": "Cámara de Comercio de Gijón — Recinto Ferial y Palacio de Congresos",
       "source_url": "https://recintoferialasturias.camaragijon.es/es/tratarAplicacionAgenda.do",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -3865,10 +3889,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
       "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "last_verified_at": "2027-01-01T13:45:43+01:00",
+      "last_verified_at": "2027-01-01T19:18:51+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:45:43+01:00",
+        "last_verified_at": "2027-01-01T19:18:51+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -3994,10 +4018,10 @@
       "organizer": "FMCE y UP",
       "source_name": "Centro de Cultura Antiguo Instituto",
       "source_url": "https://www.gijon.es/es/directorio/centro-de-cultura-antiguo-instituto",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -4120,7 +4144,7 @@
         "price_stage": null,
         "price_confirmed": false,
         "information_completeness": "partial",
-        "advisory_text": "Confirma precio y condiciones en la fuente oficial.",
+        "advisory_text": "Confirma precio y condiciones en la fuente oficial. Se conserva la última versión pública verificada porque esta actualización no reprodujo el evento. Confirma posibles cambios en el enlace oficial.",
         "external_link_quality": "direct_official",
         "time_information_quality": "confirmed_start_time",
         "time_followup_needed": false,
@@ -4237,10 +4261,10 @@
       "source_id": "bioparc_acuario_gijon",
       "source_name": "BIOPARC Acuario de Gijón — Actividades y talleres",
       "source_url": "https://acuariogijon.es/prepara-tu-visita/actividades-y-talleres/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -4335,10 +4359,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -4440,10 +4464,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Jardín Botánico Atlántico",
       "source_url": "https://www.gijon.es/es/directorio/jardin-botanico-atlantico-de-gijon",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -4498,127 +4522,6 @@
       }
     },
     {
-      "id": "agenda_gijon_57c888241143271d",
-      "title": "Visita guiada a la Villa Romana de Veranes",
-      "event_type": "event",
-      "primary_category": {
-        "id": "cursos-talleres-campus",
-        "label": "Cursos, talleres y experiencias"
-      },
-      "categories": [
-        {
-          "id": "cursos-talleres-campus",
-          "label": "Cursos, talleres y experiencias"
-        }
-      ],
-      "schedule": {
-        "mode": "single",
-        "start": "2027-01-02T12:00:00+01:00",
-        "end": "2027-01-02",
-        "timezone": "Europe/Madrid",
-        "display_text": "2027-01-02 · 12:00",
-        "occurrences": []
-      },
-      "location": {
-        "venue_id": "1199",
-        "city": "Gijón",
-        "commune": "Gijón/Xixón",
-        "venue": "Museo Villa Romana de Veranes",
-        "address": "L'abadía de Cenero",
-        "online": false,
-        "latitude": null,
-        "longitude": null
-      },
-      "price": {
-        "is_free": null,
-        "currency": "EUR",
-        "min_amount": null,
-        "max_amount": null,
-        "display_text": "Consultar condiciones"
-      },
-      "links": {
-        "official": "https://drupal.gijon.es/es/visita-guiada-la-villa-romana-de-veranes",
-        "tickets": null,
-        "registration": null,
-        "source": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-        "municipal_page": "https://www.gijon.es/visita-guiada-la-villa-romana-de-veranes"
-      },
-      "organizer": "FMCE y UP",
-      "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
-      "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "last_verified_at": "2027-01-01T13:45:43+01:00",
-      "public_status": {
-        "source_official": true,
-        "last_verified_at": "2027-01-01T13:45:43+01:00",
-        "registration_open": null,
-        "registration_closed": null,
-        "cancelled": false,
-        "sold_out": null,
-        "price_stage": null,
-        "price_confirmed": false,
-        "information_completeness": "partial",
-        "advisory_text": "Confirma precio y condiciones en la fuente oficial.",
-        "external_link_quality": "direct_official",
-        "time_information_quality": "confirmed_start_time",
-        "time_followup_needed": false,
-        "time_external_update_pending": false,
-        "content_information_quality": "adequate",
-        "content_followup_needed": false,
-        "source_enrichment_opportunity": false
-      },
-      "description": "Actividad de museo en Museo Villa Romana de Veranes. Organiza FMCE y UP. Público general.",
-      "tags": [
-        "Fundación Municipal de Cultura",
-        "Museos",
-        "Museos Arqueológicos",
-        "Museo Villa Romana de Veranes",
-        "Visitas guiadas",
-        "Navidad"
-      ],
-      "audience": "General",
-      "registration_requirements": null,
-      "image": {
-        "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2020-07/Veranes_01_0.jpg?h=319d7c77&itok=QdTRyamM",
-        "url": "./assets/event-images/gijon/a61b023b2b5fe3dce0ef95ff.webp",
-        "alt": "Villa Veranes",
-        "cache": {
-          "source_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2020-07/Veranes_01_0.jpg?h=319d7c77&itok=QdTRyamM",
-          "repository_path": "app/assets/event-images/gijon/a61b023b2b5fe3dce0ef95ff.webp",
-          "sha256": "a61b023b2b5fe3dce0ef95ff49f6aea53a6a3cba64254b066217dd6429af1c7a",
-          "format": "webp",
-          "width": 890,
-          "height": 667,
-          "cached_at": "2027-01-01T12:52:51+00:00",
-          "source_content_type": "image/jpeg"
-        }
-      },
-      "editorial": {
-        "classification": "event",
-        "reason": "dated_event",
-        "duration_days": 0,
-        "link_audit_reason": "verified_rich_official_page",
-        "original_municipal_alias": "https://www.gijon.es/visita-guiada-la-villa-romana-de-veranes",
-        "direct_official_source": "https://drupal.gijon.es/es/visita-guiada-la-villa-romana-de-veranes",
-        "direct_official_candidate": "https://drupal.gijon.es/es/visita-guiada-la-villa-romana-de-veranes",
-        "time_audit_status": "confirmed_start_time",
-        "time_audit_reason": "explicit_start_time",
-        "time_audit_duration_days": 1,
-        "description_enrichment_reason": "structured_official_fields",
-        "description_enrichment_basis": [
-          "category",
-          "venue",
-          "organizer",
-          "audience"
-        ],
-        "original_generic_description": "Actividad publicada en la Agenda de Eventos del Ayuntamiento de Gijón/Xixón.",
-        "content_quality": "adequate",
-        "content_quality_issues": [
-          "structured_description"
-        ]
-      },
-      "source_id": "gijon_opendata_events"
-    },
-    {
       "id": "agenda_gijon_2b14850f51dfc48b",
       "title": "Visita guiada a la exposición ''Cosiquines de La Campa''",
       "event_type": "event",
@@ -4667,10 +4570,10 @@
       "organizer": "FMCE y UP",
       "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
       "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "last_verified_at": "2027-01-01T13:45:43+01:00",
+      "last_verified_at": "2027-01-01T19:18:51+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:45:43+01:00",
+        "last_verified_at": "2027-01-01T19:18:51+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -4721,6 +4624,127 @@
         "original_municipal_alias": "https://www.gijon.es/visita-guiada-la-exposicion-cosiquines-de-la-campa",
         "direct_official_source": "https://drupal.gijon.es/es/visita-guiada-la-exposicion-cosiquines-de-la-campa",
         "direct_official_candidate": "https://drupal.gijon.es/es/visita-guiada-la-exposicion-cosiquines-de-la-campa",
+        "time_audit_status": "confirmed_start_time",
+        "time_audit_reason": "explicit_start_time",
+        "time_audit_duration_days": 1,
+        "description_enrichment_reason": "structured_official_fields",
+        "description_enrichment_basis": [
+          "category",
+          "venue",
+          "organizer",
+          "audience"
+        ],
+        "original_generic_description": "Actividad publicada en la Agenda de Eventos del Ayuntamiento de Gijón/Xixón.",
+        "content_quality": "adequate",
+        "content_quality_issues": [
+          "structured_description"
+        ]
+      },
+      "source_id": "gijon_opendata_events"
+    },
+    {
+      "id": "agenda_gijon_57c888241143271d",
+      "title": "Visita guiada a la Villa Romana de Veranes",
+      "event_type": "event",
+      "primary_category": {
+        "id": "cursos-talleres-campus",
+        "label": "Cursos, talleres y experiencias"
+      },
+      "categories": [
+        {
+          "id": "cursos-talleres-campus",
+          "label": "Cursos, talleres y experiencias"
+        }
+      ],
+      "schedule": {
+        "mode": "single",
+        "start": "2027-01-02T12:00:00+01:00",
+        "end": "2027-01-02",
+        "timezone": "Europe/Madrid",
+        "display_text": "2027-01-02 · 12:00",
+        "occurrences": []
+      },
+      "location": {
+        "venue_id": "1199",
+        "city": "Gijón",
+        "commune": "Gijón/Xixón",
+        "venue": "Museo Villa Romana de Veranes",
+        "address": "L'abadía de Cenero",
+        "online": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "price": {
+        "is_free": null,
+        "currency": "EUR",
+        "min_amount": null,
+        "max_amount": null,
+        "display_text": "Consultar condiciones"
+      },
+      "links": {
+        "official": "https://drupal.gijon.es/es/visita-guiada-la-villa-romana-de-veranes",
+        "tickets": null,
+        "registration": null,
+        "source": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
+        "municipal_page": "https://www.gijon.es/visita-guiada-la-villa-romana-de-veranes"
+      },
+      "organizer": "FMCE y UP",
+      "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
+      "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
+      "last_verified_at": "2027-01-01T19:18:51+01:00",
+      "public_status": {
+        "source_official": true,
+        "last_verified_at": "2027-01-01T19:18:51+01:00",
+        "registration_open": null,
+        "registration_closed": null,
+        "cancelled": false,
+        "sold_out": null,
+        "price_stage": null,
+        "price_confirmed": false,
+        "information_completeness": "partial",
+        "advisory_text": "Confirma precio y condiciones en la fuente oficial.",
+        "external_link_quality": "direct_official",
+        "time_information_quality": "confirmed_start_time",
+        "time_followup_needed": false,
+        "time_external_update_pending": false,
+        "content_information_quality": "adequate",
+        "content_followup_needed": false,
+        "source_enrichment_opportunity": false
+      },
+      "description": "Actividad de museo en Museo Villa Romana de Veranes. Organiza FMCE y UP. Público general.",
+      "tags": [
+        "Fundación Municipal de Cultura",
+        "Museos",
+        "Museos Arqueológicos",
+        "Museo Villa Romana de Veranes",
+        "Visitas guiadas",
+        "Navidad"
+      ],
+      "audience": "General",
+      "registration_requirements": null,
+      "image": {
+        "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2020-07/Veranes_01_0.jpg?h=319d7c77&itok=QdTRyamM",
+        "url": "./assets/event-images/gijon/a61b023b2b5fe3dce0ef95ff.webp",
+        "alt": "Villa Veranes",
+        "cache": {
+          "source_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2020-07/Veranes_01_0.jpg?h=319d7c77&itok=QdTRyamM",
+          "repository_path": "app/assets/event-images/gijon/a61b023b2b5fe3dce0ef95ff.webp",
+          "sha256": "a61b023b2b5fe3dce0ef95ff49f6aea53a6a3cba64254b066217dd6429af1c7a",
+          "format": "webp",
+          "width": 890,
+          "height": 667,
+          "cached_at": "2027-01-01T12:52:51+00:00",
+          "source_content_type": "image/jpeg"
+        }
+      },
+      "editorial": {
+        "classification": "event",
+        "reason": "dated_event",
+        "duration_days": 0,
+        "link_audit_reason": "verified_rich_official_page",
+        "original_municipal_alias": "https://www.gijon.es/visita-guiada-la-villa-romana-de-veranes",
+        "direct_official_source": "https://drupal.gijon.es/es/visita-guiada-la-villa-romana-de-veranes",
+        "direct_official_candidate": "https://drupal.gijon.es/es/visita-guiada-la-villa-romana-de-veranes",
         "time_audit_status": "confirmed_start_time",
         "time_audit_reason": "explicit_start_time",
         "time_audit_duration_days": 1,
@@ -4814,10 +4838,10 @@
       "source_id": "bioparc_acuario_gijon",
       "source_name": "BIOPARC Acuario de Gijón — Actividades y talleres",
       "source_url": "https://acuariogijon.es/prepara-tu-visita/actividades-y-talleres/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -4938,10 +4962,10 @@
           "start": "2027-01-02T17:30:00+01:00",
           "venue": "teatro de la laboral",
           "ticket_url": "https://entradas.turismoasturias.es/es/laboral-ciudad-de-la-cultura/abraham-cupeiro-2027/",
-          "checked_at": "2027-01-01T13:51:16+01:00",
+          "checked_at": "2027-01-01T19:24:18+01:00",
           "prior_verified_at": "2026-09-22T00:04:11+02:00",
           "prior_official_url": "https://www.laboralciudaddelacultura.com/agenda/-/calendarsuite/event/abraham-cupeiro-loira/17817485/kiUgFekyAvs3",
-          "document_sha256": "9491248ee7654db3dd77451befa17f1609229d79382c4534a62d561b0c9b054b"
+          "document_sha256": "b01b9cb9e27acb3d3943b1e67ff417331823b7cbac9b1e3f3e4abf11b6f48b74"
         }
       },
       "description": "\"¿Por qué Loira ? Encontrar un título para un disco tan diverso y dispar no fue tarea fácil. Le di muchas vueltas, durante horas, días... hasta que, casi sin darme cuenta, la respuesta estaba justo delante de mí. O, mejor dicho, tumbada en el sofá. Mi fiel compañera canina me dio la clave. Ella es mestiza, como este álbum. Fue abandonada, como muchos de los instrumentos que utilizo. Le encanta la música, quizá porque es ciega y el oído se ha convertido en su sentido más afinado. Durante la cuarentena, no dudaba en acompañarme mientras grababa vídeos en el salón de casa, siempre cerca, atenta al ritmo, desde su rincón en el sofá. Soy de los que cree que, en la mirada de un animal se esconde eso que tanto nos falta a los humanos para enderezar el rumbo. Hay ternura, fidelidad, silencio y verdad. Y por eso este disco lleva su nombre. Porque es, como ella, mezcla, memoria, ternura y resistencia\". Formación: Abraham Cupeiro (trompeta, karnyx, duduk, dord, saxo soprano en Do, corna, cornetín), Davide Salvado y Matthew Ward (voces), Alba Barreiro (arpa), Sabela Caamaño (acordeón), Antonio Cienfuegos (contrabajo), Cibrán Seixo (violín). Salida a la venta el 17/7/2026, a las 12:00 horas. Pr",
@@ -5036,10 +5060,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -5167,10 +5191,10 @@
           "start": "2027-01-02T21:00:00+01:00",
           "venue": "teatro de la laboral",
           "ticket_url": "https://entradas.turismoasturias.es/es/laboral-ciudad-de-la-cultura/miguel-miguel/",
-          "checked_at": "2027-01-01T13:51:17+01:00",
+          "checked_at": "2027-01-01T19:24:18+01:00",
           "prior_verified_at": "2026-09-22T00:04:11+02:00",
           "prior_official_url": "https://www.laboralciudaddelacultura.com/agenda/-/calendarsuite/event/miguel-miguel-acojonado-/17817416/kiUgFekyAvs3",
-          "document_sha256": "0c5f28781ef39a2fc1b8fa89cf51a89cdbae2dfba5132d9a46f454667758cff4"
+          "document_sha256": "ee896c9f8e3c0a5ac5d2b6e7d734826ffc5cf787716ec6ce9081b5c502319298"
         }
       },
       "description": "¡Acojonado! es el nuevo show de Miguel Miguel, en el que recupera todas sus experiencias vividas en todos estos años. Es una mezcla de lo vivido, lo que estamos viviendo y lo que nos queda por vivir después de los cuarenta y sus principales consecuencias de esta edad. Habla de la mala suerte, de los problemas de la gente que tienen ahora y los que teníamos antes. Ser el pequeño de cuatro hermanos ha ayudado mucho a Miguel Miguel para sobrevivir cual ñu cruzando el Amazonas. Miguel Miguel está acojonado, ¿y tú? ¡Humor, risas, chistes e incluso magia dentro de un mismo show! Salida a la venta el 17/7/2026, a las 12:00 horas. Precio: 18 €. Público infantil de 0 a 3 años que no ocupe butaca (por cuestiones de aforo, esta tipología de entradas tiene disponibilidad limitada): 1 €. Descuento del 20% para Club Cultura Principado de Asturias o Pasaporte Cultural hasta 12/12/2026, limitado a 200 unidades. Duración: 90 min. Consultar puntos de venta de entradas .",
@@ -5266,10 +5290,10 @@
       "source_id": "ciclismo_asturias",
       "source_name": "Federación de Ciclismo del Principado de Asturias — Calendario",
       "source_url": "https://ciclismoasturiano.es/es/smartweb/seccion/seccion/asturias/CALENDARIO",
-      "last_verified_at": "2027-01-01T13:51:37+01:00",
+      "last_verified_at": "2027-01-01T19:24:35+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:37+01:00",
+        "last_verified_at": "2027-01-01T19:24:35+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -5367,10 +5391,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Jardín Botánico Atlántico",
       "source_url": "https://www.gijon.es/es/directorio/jardin-botanico-atlantico-de-gijon",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -5425,127 +5449,6 @@
       }
     },
     {
-      "id": "agenda_gijon_672710420bf2e4e0",
-      "title": "Visita guiada a la Villa Romana de Veranes",
-      "event_type": "event",
-      "primary_category": {
-        "id": "cursos-talleres-campus",
-        "label": "Cursos, talleres y experiencias"
-      },
-      "categories": [
-        {
-          "id": "cursos-talleres-campus",
-          "label": "Cursos, talleres y experiencias"
-        }
-      ],
-      "schedule": {
-        "mode": "single",
-        "start": "2027-01-03T12:00:00+01:00",
-        "end": "2027-01-03",
-        "timezone": "Europe/Madrid",
-        "display_text": "2027-01-03 · 12:00",
-        "occurrences": []
-      },
-      "location": {
-        "venue_id": "1199",
-        "city": "Gijón",
-        "commune": "Gijón/Xixón",
-        "venue": "Museo Villa Romana de Veranes",
-        "address": "L'abadía de Cenero",
-        "online": false,
-        "latitude": null,
-        "longitude": null
-      },
-      "price": {
-        "is_free": null,
-        "currency": "EUR",
-        "min_amount": null,
-        "max_amount": null,
-        "display_text": "Consultar condiciones"
-      },
-      "links": {
-        "official": "https://drupal.gijon.es/es/visita-guiada-la-villa-romana-de-veranes",
-        "tickets": null,
-        "registration": null,
-        "source": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-        "municipal_page": "https://www.gijon.es/visita-guiada-la-villa-romana-de-veranes"
-      },
-      "organizer": "FMCE y UP",
-      "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
-      "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "last_verified_at": "2027-01-01T13:45:43+01:00",
-      "public_status": {
-        "source_official": true,
-        "last_verified_at": "2027-01-01T13:45:43+01:00",
-        "registration_open": null,
-        "registration_closed": null,
-        "cancelled": false,
-        "sold_out": null,
-        "price_stage": null,
-        "price_confirmed": false,
-        "information_completeness": "partial",
-        "advisory_text": "Confirma precio y condiciones en la fuente oficial.",
-        "external_link_quality": "direct_official",
-        "time_information_quality": "confirmed_start_time",
-        "time_followup_needed": false,
-        "time_external_update_pending": false,
-        "content_information_quality": "adequate",
-        "content_followup_needed": false,
-        "source_enrichment_opportunity": false
-      },
-      "description": "Actividad de museo en Museo Villa Romana de Veranes. Organiza FMCE y UP. Público general.",
-      "tags": [
-        "Fundación Municipal de Cultura",
-        "Museos",
-        "Museos Arqueológicos",
-        "Museo Villa Romana de Veranes",
-        "Visitas guiadas",
-        "Navidad"
-      ],
-      "audience": "General",
-      "registration_requirements": null,
-      "image": {
-        "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2020-07/Veranes_01_0.jpg?h=319d7c77&itok=QdTRyamM",
-        "url": "./assets/event-images/gijon/a61b023b2b5fe3dce0ef95ff.webp",
-        "alt": "Villa Veranes",
-        "cache": {
-          "source_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2020-07/Veranes_01_0.jpg?h=319d7c77&itok=QdTRyamM",
-          "repository_path": "app/assets/event-images/gijon/a61b023b2b5fe3dce0ef95ff.webp",
-          "sha256": "a61b023b2b5fe3dce0ef95ff49f6aea53a6a3cba64254b066217dd6429af1c7a",
-          "format": "webp",
-          "width": 890,
-          "height": 667,
-          "cached_at": "2027-01-01T12:52:51+00:00",
-          "source_content_type": "image/jpeg"
-        }
-      },
-      "editorial": {
-        "classification": "event",
-        "reason": "dated_event",
-        "duration_days": 0,
-        "link_audit_reason": "verified_rich_official_page",
-        "original_municipal_alias": "https://www.gijon.es/visita-guiada-la-villa-romana-de-veranes",
-        "direct_official_source": "https://drupal.gijon.es/es/visita-guiada-la-villa-romana-de-veranes",
-        "direct_official_candidate": "https://drupal.gijon.es/es/visita-guiada-la-villa-romana-de-veranes",
-        "time_audit_status": "confirmed_start_time",
-        "time_audit_reason": "explicit_start_time",
-        "time_audit_duration_days": 1,
-        "description_enrichment_reason": "structured_official_fields",
-        "description_enrichment_basis": [
-          "category",
-          "venue",
-          "organizer",
-          "audience"
-        ],
-        "original_generic_description": "Actividad publicada en la Agenda de Eventos del Ayuntamiento de Gijón/Xixón.",
-        "content_quality": "adequate",
-        "content_quality_issues": [
-          "structured_description"
-        ]
-      },
-      "source_id": "gijon_opendata_events"
-    },
-    {
       "id": "agenda_gijon_36e2a88706d8d9b5",
       "title": "Visita guiada a la exposición ''Cosiquines de La Campa''",
       "event_type": "event",
@@ -5594,10 +5497,10 @@
       "organizer": "FMCE y UP",
       "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
       "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "last_verified_at": "2027-01-01T13:45:43+01:00",
+      "last_verified_at": "2027-01-01T19:18:51+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:45:43+01:00",
+        "last_verified_at": "2027-01-01T19:18:51+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -5648,6 +5551,127 @@
         "original_municipal_alias": "https://www.gijon.es/visita-guiada-la-exposicion-cosiquines-de-la-campa",
         "direct_official_source": "https://drupal.gijon.es/es/visita-guiada-la-exposicion-cosiquines-de-la-campa",
         "direct_official_candidate": "https://drupal.gijon.es/es/visita-guiada-la-exposicion-cosiquines-de-la-campa",
+        "time_audit_status": "confirmed_start_time",
+        "time_audit_reason": "explicit_start_time",
+        "time_audit_duration_days": 1,
+        "description_enrichment_reason": "structured_official_fields",
+        "description_enrichment_basis": [
+          "category",
+          "venue",
+          "organizer",
+          "audience"
+        ],
+        "original_generic_description": "Actividad publicada en la Agenda de Eventos del Ayuntamiento de Gijón/Xixón.",
+        "content_quality": "adequate",
+        "content_quality_issues": [
+          "structured_description"
+        ]
+      },
+      "source_id": "gijon_opendata_events"
+    },
+    {
+      "id": "agenda_gijon_672710420bf2e4e0",
+      "title": "Visita guiada a la Villa Romana de Veranes",
+      "event_type": "event",
+      "primary_category": {
+        "id": "cursos-talleres-campus",
+        "label": "Cursos, talleres y experiencias"
+      },
+      "categories": [
+        {
+          "id": "cursos-talleres-campus",
+          "label": "Cursos, talleres y experiencias"
+        }
+      ],
+      "schedule": {
+        "mode": "single",
+        "start": "2027-01-03T12:00:00+01:00",
+        "end": "2027-01-03",
+        "timezone": "Europe/Madrid",
+        "display_text": "2027-01-03 · 12:00",
+        "occurrences": []
+      },
+      "location": {
+        "venue_id": "1199",
+        "city": "Gijón",
+        "commune": "Gijón/Xixón",
+        "venue": "Museo Villa Romana de Veranes",
+        "address": "L'abadía de Cenero",
+        "online": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "price": {
+        "is_free": null,
+        "currency": "EUR",
+        "min_amount": null,
+        "max_amount": null,
+        "display_text": "Consultar condiciones"
+      },
+      "links": {
+        "official": "https://drupal.gijon.es/es/visita-guiada-la-villa-romana-de-veranes",
+        "tickets": null,
+        "registration": null,
+        "source": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
+        "municipal_page": "https://www.gijon.es/visita-guiada-la-villa-romana-de-veranes"
+      },
+      "organizer": "FMCE y UP",
+      "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
+      "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
+      "last_verified_at": "2027-01-01T19:18:51+01:00",
+      "public_status": {
+        "source_official": true,
+        "last_verified_at": "2027-01-01T19:18:51+01:00",
+        "registration_open": null,
+        "registration_closed": null,
+        "cancelled": false,
+        "sold_out": null,
+        "price_stage": null,
+        "price_confirmed": false,
+        "information_completeness": "partial",
+        "advisory_text": "Confirma precio y condiciones en la fuente oficial.",
+        "external_link_quality": "direct_official",
+        "time_information_quality": "confirmed_start_time",
+        "time_followup_needed": false,
+        "time_external_update_pending": false,
+        "content_information_quality": "adequate",
+        "content_followup_needed": false,
+        "source_enrichment_opportunity": false
+      },
+      "description": "Actividad de museo en Museo Villa Romana de Veranes. Organiza FMCE y UP. Público general.",
+      "tags": [
+        "Fundación Municipal de Cultura",
+        "Museos",
+        "Museos Arqueológicos",
+        "Museo Villa Romana de Veranes",
+        "Visitas guiadas",
+        "Navidad"
+      ],
+      "audience": "General",
+      "registration_requirements": null,
+      "image": {
+        "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2020-07/Veranes_01_0.jpg?h=319d7c77&itok=QdTRyamM",
+        "url": "./assets/event-images/gijon/a61b023b2b5fe3dce0ef95ff.webp",
+        "alt": "Villa Veranes",
+        "cache": {
+          "source_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2020-07/Veranes_01_0.jpg?h=319d7c77&itok=QdTRyamM",
+          "repository_path": "app/assets/event-images/gijon/a61b023b2b5fe3dce0ef95ff.webp",
+          "sha256": "a61b023b2b5fe3dce0ef95ff49f6aea53a6a3cba64254b066217dd6429af1c7a",
+          "format": "webp",
+          "width": 890,
+          "height": 667,
+          "cached_at": "2027-01-01T12:52:51+00:00",
+          "source_content_type": "image/jpeg"
+        }
+      },
+      "editorial": {
+        "classification": "event",
+        "reason": "dated_event",
+        "duration_days": 0,
+        "link_audit_reason": "verified_rich_official_page",
+        "original_municipal_alias": "https://www.gijon.es/visita-guiada-la-villa-romana-de-veranes",
+        "direct_official_source": "https://drupal.gijon.es/es/visita-guiada-la-villa-romana-de-veranes",
+        "direct_official_candidate": "https://drupal.gijon.es/es/visita-guiada-la-villa-romana-de-veranes",
         "time_audit_status": "confirmed_start_time",
         "time_audit_reason": "explicit_start_time",
         "time_audit_duration_days": 1,
@@ -5733,10 +5757,10 @@
       "source_id": "bioparc_acuario_gijon",
       "source_name": "BIOPARC Acuario de Gijón — Actividades y talleres",
       "source_url": "https://acuariogijon.es/prepara-tu-visita/actividades-y-talleres/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -5857,10 +5881,10 @@
           "start": "2027-01-03T17:30:00+01:00",
           "venue": "teatro de la laboral",
           "ticket_url": "https://entradas.turismoasturias.es/es/laboral-ciudad-de-la-cultura/el-pollo-pepe/",
-          "checked_at": "2027-01-01T13:51:18+01:00",
+          "checked_at": "2027-01-01T19:24:19+01:00",
           "prior_verified_at": "2026-09-22T00:04:11+02:00",
           "prior_official_url": "https://www.laboralciudaddelacultura.com/agenda/-/calendarsuite/event/el-pollo-pepe-la-gran-aventura/17937524/kiUgFekyAvs3",
-          "document_sha256": "4f585eb585ba9514d19a9498d485af998c61144d0c9f4d34cdf8f35dd08bc032"
+          "document_sha256": "fd60c514ca26202fb3ed2ff0cafbaf71ccc1cd6185b9f301c45573314fc398bb"
         }
       },
       "description": "¡El Pollo Pepe salta de los libros al escenario en una aventura musical para toda la familia! Junto a sus inseparables amigos -Clea la cerdita, Ramona la rana y López el perro-, el entrañable protagonista emprenderá un emocionante viaje para encontrar a su mamá. Música, humor, canciones y personajes de gran tamaño dan vida al universo del famoso cuento infantil en un espectáculo lleno de imaginación, amistad y trabajo en equipo. Una primera experiencia teatral ideal para niños y niñas de 1 a 8 años, que también hará disfrutar a los mayores. Dirigido a: recomendado a público infantil de 1 a 8 años. Precio: 22 €. Descuento del 20% para Club Cultura Principado de Asturias o Pasaporte Cultural hasta 14/12/2026, limitado a 100 unidades. Duración: 60 min. Consultar puntos de venta de entradas .",
@@ -5955,10 +5979,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -6062,10 +6086,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Jardín Botánico Atlántico",
       "source_url": "https://www.gijon.es/es/directorio/jardin-botanico-atlantico-de-gijon",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -6168,10 +6192,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -6274,10 +6298,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Jardín Botánico Atlántico",
       "source_url": "https://www.gijon.es/es/directorio/jardin-botanico-atlantico-de-gijon",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -6404,10 +6428,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -6512,10 +6536,10 @@
       "source_id": "ciclismo_asturias",
       "source_name": "Federación de Ciclismo del Principado de Asturias — Calendario",
       "source_url": "https://ciclismoasturiano.es/es/smartweb/seccion/seccion/asturias/CALENDARIO",
-      "last_verified_at": "2027-01-01T13:51:37+01:00",
+      "last_verified_at": "2027-01-01T19:24:35+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:37+01:00",
+        "last_verified_at": "2027-01-01T19:24:35+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -6615,10 +6639,10 @@
       "organizer": "FMCE y UP",
       "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
       "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "last_verified_at": "2027-01-01T13:45:43+01:00",
+      "last_verified_at": "2027-01-01T19:18:51+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:45:43+01:00",
+        "last_verified_at": "2027-01-01T19:18:51+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -6735,10 +6759,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
       "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "last_verified_at": "2027-01-01T13:45:43+01:00",
+      "last_verified_at": "2027-01-01T19:18:51+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:45:43+01:00",
+        "last_verified_at": "2027-01-01T19:18:51+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -6853,10 +6877,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
       "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "last_verified_at": "2027-01-01T13:45:43+01:00",
+      "last_verified_at": "2027-01-01T19:18:51+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:45:43+01:00",
+        "last_verified_at": "2027-01-01T19:18:51+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -6961,10 +6985,10 @@
       "organizer": "FMCE y UP",
       "source_name": "Centro de Cultura Antiguo Instituto",
       "source_url": "https://www.gijon.es/es/directorio/centro-de-cultura-antiguo-instituto",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -7070,10 +7094,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -7201,10 +7225,10 @@
           "start": "2027-01-08T20:30:00+01:00",
           "venue": "teatro de la laboral",
           "ticket_url": "https://entradas.turismoasturias.es/es/laboral-ciudad-de-la-cultura/karim-2027/",
-          "checked_at": "2027-01-01T13:51:18+01:00",
+          "checked_at": "2027-01-01T19:24:19+01:00",
           "prior_verified_at": "2026-09-22T00:04:11+02:00",
           "prior_official_url": "https://www.laboralciudaddelacultura.com/agenda/-/calendarsuite/event/karim-solo-para-adultos/18005680/kiUgFekyAvs3",
-          "document_sha256": "5ab3da789bd71d1312fd4d7b7d620a6fc6018f7374a0811ccf71fbffc2bb349c"
+          "document_sha256": "2c43935c2598943bd15e186d599f37c867a2feade6f75ad131bf0a342e096885"
         }
       },
       "description": "Cuando una persona se casa te enseña el vídeo de la boda pero Karim, como es cómico, te la va a contar. Aunque el protagonista tenga nombre árabe, es asturiano y como buen asturiano tuvo una boda de excesos. La boda tuvo de todo: fabada, sobres vacíos, un cuñado insoportable y hasta un enano. Pero, sobre todo, hubo muchas risas, porque el amor siempre empieza con una sonrisa. En el espectáculo hay magia, monólogos, improvisación y sombras chinescas. Todo ello con un toque irreverente y tierno a la vez, pero sobre todo hay comedia, muchísima comedia. Solo para adultos estuvo 6 años en la cartelera madrileña, con más de 50.000 espectadores y con gran éxito de crítica y público. Dirigido a: mayores de 18 años. Precio: 18 €. Descuento del 20% para Club Cultura Principado de Asturias o Pasaporte Cultural hasta el 18/12/2026, limitado a 100 unidades. Duración: 90 min. Consultar puntos de venta de entradas .",
@@ -7300,10 +7324,10 @@
       "source_id": "meidinerz_jazz_club",
       "source_name": "Meidinerz Jazz Club",
       "source_url": "https://meidinerzjazzclub.com/",
-      "last_verified_at": "2027-01-01T13:51:37+01:00",
+      "last_verified_at": "2027-01-01T19:24:35+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:37+01:00",
+        "last_verified_at": "2027-01-01T19:24:35+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -7393,10 +7417,10 @@
       "source_id": "meidinerz_jazz_club",
       "source_name": "Meidinerz Jazz Club",
       "source_url": "https://meidinerzjazzclub.com/",
-      "last_verified_at": "2027-01-01T13:51:37+01:00",
+      "last_verified_at": "2027-01-01T19:24:35+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:37+01:00",
+        "last_verified_at": "2027-01-01T19:24:35+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -7486,10 +7510,10 @@
       "source_id": "meidinerz_jazz_club",
       "source_name": "Meidinerz Jazz Club",
       "source_url": "https://meidinerzjazzclub.com/",
-      "last_verified_at": "2027-01-01T13:51:37+01:00",
+      "last_verified_at": "2027-01-01T19:24:35+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:37+01:00",
+        "last_verified_at": "2027-01-01T19:24:35+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -7568,10 +7592,10 @@
       "source_id": "meidinerz_jazz_club",
       "source_name": "Meidinerz Jazz Club",
       "source_url": "https://meidinerzjazzclub.com/",
-      "last_verified_at": "2027-01-01T13:51:37+01:00",
+      "last_verified_at": "2027-01-01T19:24:35+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:37+01:00",
+        "last_verified_at": "2027-01-01T19:24:35+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -7661,10 +7685,10 @@
       "source_id": "camara_recinto_ferial_gijon",
       "source_name": "Cámara de Comercio de Gijón — Recinto Ferial y Palacio de Congresos",
       "source_url": "https://recintoferialasturias.camaragijon.es/es/tratarAplicacionAgenda.do",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -7762,10 +7786,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
       "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "last_verified_at": "2027-01-01T13:45:43+01:00",
+      "last_verified_at": "2027-01-01T19:18:51+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:45:43+01:00",
+        "last_verified_at": "2027-01-01T19:18:51+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -7880,10 +7904,10 @@
       "organizer": "FMCE y UP",
       "source_name": "Centro de Cultura Antiguo Instituto",
       "source_url": "https://www.gijon.es/es/directorio/centro-de-cultura-antiguo-instituto",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -7987,10 +8011,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -8093,10 +8117,10 @@
       "source_id": "gijon_arena",
       "source_name": "Gijón Arena — Próximos eventos",
       "source_url": "https://gijonarena.com/conciertos/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -8200,10 +8224,10 @@
       "source_id": "meidinerz_jazz_club",
       "source_name": "Meidinerz Jazz Club",
       "source_url": "https://meidinerzjazzclub.com/",
-      "last_verified_at": "2027-01-01T13:51:37+01:00",
+      "last_verified_at": "2027-01-01T19:24:35+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:37+01:00",
+        "last_verified_at": "2027-01-01T19:24:35+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -8293,10 +8317,10 @@
       "source_id": "teatro_albeniz_gijon",
       "source_name": "Teatro Albéniz Gijón",
       "source_url": "https://www.teatroalbenizgijon.com/agenda/lista/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -8415,10 +8439,10 @@
       "source_id": "bioparc_acuario_gijon",
       "source_name": "BIOPARC Acuario de Gijón — Actividades y talleres",
       "source_url": "https://acuariogijon.es/prepara-tu-visita/actividades-y-talleres/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -8518,10 +8542,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -8623,10 +8647,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
       "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "last_verified_at": "2027-01-01T13:45:43+01:00",
+      "last_verified_at": "2027-01-01T19:18:51+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:45:43+01:00",
+        "last_verified_at": "2027-01-01T19:18:51+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -8740,10 +8764,10 @@
       "organizer": "FMCE y UP",
       "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
       "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "last_verified_at": "2027-01-01T13:45:43+01:00",
+      "last_verified_at": "2027-01-01T19:18:51+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:45:43+01:00",
+        "last_verified_at": "2027-01-01T19:18:51+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -8857,10 +8881,10 @@
       "organizer": "FMCE y UP",
       "source_name": "Centro de Cultura Antiguo Instituto",
       "source_url": "https://www.gijon.es/es/directorio/centro-de-cultura-antiguo-instituto",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -8967,10 +8991,10 @@
       "organizer": "FMCE y UP",
       "source_name": "Centro de Cultura Antiguo Instituto",
       "source_url": "https://www.gijon.es/es/directorio/centro-de-cultura-antiguo-instituto",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -9074,10 +9098,10 @@
       "organizer": "FMCE y UP",
       "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
       "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "last_verified_at": "2027-01-01T13:45:43+01:00",
+      "last_verified_at": "2027-01-01T19:18:51+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:45:43+01:00",
+        "last_verified_at": "2027-01-01T19:18:51+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -9193,10 +9217,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
       "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "last_verified_at": "2027-01-01T13:45:43+01:00",
+      "last_verified_at": "2027-01-01T19:18:51+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:45:43+01:00",
+        "last_verified_at": "2027-01-01T19:18:51+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -9314,10 +9338,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -9420,10 +9444,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
       "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "last_verified_at": "2027-01-01T13:45:43+01:00",
+      "last_verified_at": "2027-01-01T19:18:51+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:45:43+01:00",
+        "last_verified_at": "2027-01-01T19:18:51+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -9540,10 +9564,10 @@
       "organizer": "FMCE y UP",
       "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
       "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "last_verified_at": "2027-01-01T13:45:43+01:00",
+      "last_verified_at": "2027-01-01T19:18:51+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:45:43+01:00",
+        "last_verified_at": "2027-01-01T19:18:51+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -9667,10 +9691,10 @@
       "organizer": "FMCE y UP",
       "source_name": "Centro de Cultura Antiguo Instituto",
       "source_url": "https://www.gijon.es/es/directorio/centro-de-cultura-antiguo-instituto",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -9782,10 +9806,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
       "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "last_verified_at": "2027-01-01T13:45:43+01:00",
+      "last_verified_at": "2027-01-01T19:18:51+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:45:43+01:00",
+        "last_verified_at": "2027-01-01T19:18:51+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -9902,10 +9926,10 @@
       "organizer": "FMCE y UP",
       "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
       "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "last_verified_at": "2027-01-01T13:45:43+01:00",
+      "last_verified_at": "2027-01-01T19:18:51+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:45:43+01:00",
+        "last_verified_at": "2027-01-01T19:18:51+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -10024,10 +10048,10 @@
       "source_id": "teatro_albeniz_gijon",
       "source_name": "Teatro Albéniz Gijón",
       "source_url": "https://www.teatroalbenizgijon.com/agenda/lista/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -10142,10 +10166,10 @@
       "source_id": "meidinerz_jazz_club",
       "source_name": "Meidinerz Jazz Club",
       "source_url": "https://meidinerzjazzclub.com/",
-      "last_verified_at": "2027-01-01T13:51:37+01:00",
+      "last_verified_at": "2027-01-01T19:24:35+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:37+01:00",
+        "last_verified_at": "2027-01-01T19:24:35+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -10235,10 +10259,10 @@
       "source_id": "meidinerz_jazz_club",
       "source_name": "Meidinerz Jazz Club",
       "source_url": "https://meidinerzjazzclub.com/",
-      "last_verified_at": "2027-01-01T13:51:37+01:00",
+      "last_verified_at": "2027-01-01T19:24:35+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:37+01:00",
+        "last_verified_at": "2027-01-01T19:24:35+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -10317,10 +10341,10 @@
       "source_id": "camara_recinto_ferial_gijon",
       "source_name": "Cámara de Comercio de Gijón — Recinto Ferial y Palacio de Congresos",
       "source_url": "https://recintoferialasturias.camaragijon.es/es/tratarAplicacionAgenda.do",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -10439,10 +10463,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -10544,10 +10568,10 @@
       "source_id": "teatro_albeniz_gijon",
       "source_name": "Teatro Albéniz Gijón",
       "source_url": "https://www.teatroalbenizgijon.com/agenda/lista/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -10662,10 +10686,10 @@
       "source_id": "camara_recinto_ferial_gijon",
       "source_name": "Cámara de Comercio de Gijón — Recinto Ferial y Palacio de Congresos",
       "source_url": "https://recintoferialasturias.camaragijon.es/es/tratarAplicacionAgenda.do",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -10784,10 +10808,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -10888,10 +10912,10 @@
       "organizer": "FMCE y UP",
       "source_name": "Centro de Cultura Antiguo Instituto",
       "source_url": "https://www.gijon.es/es/directorio/centro-de-cultura-antiguo-instituto",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -10997,10 +11021,10 @@
       "source_id": "gijon_arena",
       "source_name": "Gijón Arena — Próximos eventos",
       "source_url": "https://gijonarena.com/conciertos/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -11105,10 +11129,10 @@
       "organizer": "FMCE y UP",
       "source_name": "Centro de Cultura Antiguo Instituto",
       "source_url": "https://www.gijon.es/es/directorio/centro-de-cultura-antiguo-instituto",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -11212,10 +11236,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -11319,10 +11343,10 @@
       "source_id": "teatro_albeniz_gijon",
       "source_name": "Teatro Albéniz Gijón",
       "source_url": "https://www.teatroalbenizgijon.com/agenda/lista/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -11437,10 +11461,10 @@
       "source_id": "teatro_albeniz_gijon",
       "source_name": "Teatro Albéniz Gijón",
       "source_url": "https://www.teatroalbenizgijon.com/agenda/lista/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -11559,10 +11583,10 @@
       "source_id": "camara_recinto_ferial_gijon",
       "source_name": "Cámara de Comercio de Gijón — Recinto Ferial y Palacio de Congresos",
       "source_url": "https://recintoferialasturias.camaragijon.es/es/tratarAplicacionAgenda.do",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -11681,10 +11705,10 @@
       "organizer": "FMCE y UP",
       "source_name": "Centro de Cultura Antiguo Instituto",
       "source_url": "https://www.gijon.es/es/directorio/centro-de-cultura-antiguo-instituto",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -11809,10 +11833,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -11913,10 +11937,10 @@
       "organizer": "FMCE y UP",
       "source_name": "Centro de Cultura Antiguo Instituto",
       "source_url": "https://www.gijon.es/es/directorio/centro-de-cultura-antiguo-instituto",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -12040,10 +12064,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -12145,10 +12169,10 @@
       "organizer": "FMCE y UP",
       "source_name": "Centro de Cultura Antiguo Instituto",
       "source_url": "https://www.gijon.es/es/directorio/centro-de-cultura-antiguo-instituto",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -12272,10 +12296,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -12380,10 +12404,10 @@
       "source_id": "teatro_albeniz_gijon",
       "source_name": "Teatro Albéniz Gijón",
       "source_url": "https://www.teatroalbenizgijon.com/agenda/lista/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -12499,10 +12523,10 @@
       "source_id": "gijon_arena",
       "source_name": "Gijón Arena — Próximos eventos",
       "source_url": "https://gijonarena.com/conciertos/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -12607,10 +12631,10 @@
       "source_id": "teatro_albeniz_gijon",
       "source_name": "Teatro Albéniz Gijón",
       "source_url": "https://www.teatroalbenizgijon.com/agenda/lista/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -12728,10 +12752,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -12837,10 +12861,10 @@
       "source_id": "gijon_arena",
       "source_name": "Gijón Arena — Próximos eventos",
       "source_url": "https://gijonarena.com/conciertos/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -12945,10 +12969,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -13050,10 +13074,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -13156,10 +13180,10 @@
       "source_id": "teatro_albeniz_gijon",
       "source_name": "Teatro Albéniz Gijón",
       "source_url": "https://www.teatroalbenizgijon.com/agenda/lista/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -13274,10 +13298,10 @@
       "source_id": "teatro_albeniz_gijon",
       "source_name": "Teatro Albéniz Gijón",
       "source_url": "https://www.teatroalbenizgijon.com/agenda/lista/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -13392,10 +13416,10 @@
       "source_id": "teatro_albeniz_gijon",
       "source_name": "Teatro Albéniz Gijón",
       "source_url": "https://www.teatroalbenizgijon.com/agenda/lista/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -13492,10 +13516,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Centro de Cultura Antiguo Instituto",
       "source_url": "https://www.gijon.es/es/directorio/centro-de-cultura-antiguo-instituto",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -13599,10 +13623,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -13706,10 +13730,10 @@
       "source_id": "teatro_albeniz_gijon",
       "source_name": "Teatro Albéniz Gijón",
       "source_url": "https://www.teatroalbenizgijon.com/agenda/lista/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -13849,10 +13873,10 @@
           "start": "2027-02-12T20:30:00+01:00",
           "venue": "teatro de la laboral",
           "ticket_url": "https://entradas.turismoasturias.es/es/laboral-ciudad-de-la-cultura/albert-pla/",
-          "checked_at": "2027-01-01T13:51:19+01:00",
+          "checked_at": "2027-01-01T19:24:20+01:00",
           "prior_verified_at": "2026-09-22T00:04:11+02:00",
           "prior_official_url": "https://www.laboralciudaddelacultura.com/agenda/-/calendarsuite/event/albert-pla-no-quiero-hablar-de-mi-pero-yo/17481820/kiUgFekyAvs3",
-          "document_sha256": "3067b59957530a8e06bda6be33a199a1575c10312ed99a7bbfa55819f66779c1"
+          "document_sha256": "899786feb04cc9772b1873ad1f69f37ff5ce279c710306929f46caed7ab02bdc"
         }
       },
       "description": "Albert Pla, artista inclasificable, provocador, tierno, incómodo y siempre imprevisible, presenta su nueva gira No quiero hablar de mí, pero yo , gira en la que presentará las canciones de su esperado nuevo álbum y en la que tampoco faltarán sus temas más emblemáticos. Precio: foso: 38 €. Patio de butacas (fila 1 a 10): 36 €. Patio de butacas (filas 11 a 20) y anfiteatro: 32 €. Público infantil de 0 a 3 años que no ocupe butaca (por cuestiones de aforo, esta tipología de entradas tiene disponibilidad limitada): 1 €. Descuento del 20% para Club Cultura Principado de Asturias o Pasaporte Cultural hasta 22/1/2027, limitado a 100 unidades. Duración: 90 min. Consultar puntos de venta de entradas .",
@@ -13948,10 +13972,10 @@
       "source_id": "camara_recinto_ferial_gijon",
       "source_name": "Cámara de Comercio de Gijón — Recinto Ferial y Palacio de Congresos",
       "source_url": "https://recintoferialasturias.camaragijon.es/es/tratarAplicacionAgenda.do",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -14049,10 +14073,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -14182,10 +14206,10 @@
           "start": "2027-02-13T21:00:00+01:00",
           "venue": "teatro de la laboral",
           "ticket_url": "https://entradas.turismoasturias.es/es/laboral-ciudad-de-la-cultura/belen-aguilera/",
-          "checked_at": "2027-01-01T13:51:19+01:00",
+          "checked_at": "2027-01-01T19:24:20+01:00",
           "prior_verified_at": "2026-09-22T00:04:11+02:00",
           "prior_official_url": "https://www.laboralciudaddelacultura.com/agenda/-/calendarsuite/event/belen-aguilera-puro-teatro-tour/17063341/kiUgFekyAvs3",
-          "document_sha256": "1db3a6c99908e018b1dec06e5ab4db7b542a808201ca28463b2e45fd758d5697"
+          "document_sha256": "94bf2e079ee3bbb8c5fdb1b7cc8698129e4a0797204f3958e6819afcff618db6"
         }
       },
       "description": "Belén Aguilera presenta Puro Teatro Tour , una gira de teatros por España tras su paso por el Movistar Arena de Madrid. El universo Anela inicia una nueva etapa sobre los escenarios. Aquel espectáculo —íntimo y a la vez imponente— sentó las bases de una propuesta donde la narrativa visual, la sensibilidad al piano y la energía pop conviven en perfecta armonía. Ahora, esa experiencia evoluciona y se expande en una gira por los teatros más emblemáticos del país y que promete profundizar en el viaje emocional de su último trabajo, llevando su imaginario artístico a nuevos recintos y ciudades. Precio: foso: 58 €. Patio de butacas (filas 1 a 10): 55 €. Patio de butacas (filas 11 a 20): 45 €. Palcos: 40 €. Anfiteatro: 35 €. Público infantil de 0 a 3 años que no ocupe butaca (por cuestiones de aforo, esta tipología de entradas tiene disponibilidad limitada): 1 €. Descuento del 20% para Club Cultura Principado de Asturias o Pasaporte Cultural hasta 23/01/2027, limitado a 100 unidades. Duración: 105 min. Consultar puntos de venta de entradas .",
@@ -14280,10 +14304,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -14387,10 +14411,10 @@
       "source_id": "gijon_arena",
       "source_name": "Gijón Arena — Próximos eventos",
       "source_url": "https://gijonarena.com/conciertos/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -14495,10 +14519,10 @@
       "source_id": "camara_recinto_ferial_gijon",
       "source_name": "Cámara de Comercio de Gijón — Recinto Ferial y Palacio de Congresos",
       "source_url": "https://recintoferialasturias.camaragijon.es/es/tratarAplicacionAgenda.do",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -14598,10 +14622,10 @@
       "source_id": "gijon_arena",
       "source_name": "Gijón Arena — Próximos eventos",
       "source_url": "https://gijonarena.com/conciertos/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -14705,10 +14729,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Jardín Botánico Atlántico",
       "source_url": "https://www.gijon.es/es/directorio/jardin-botanico-atlantico-de-gijon",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -14830,10 +14854,10 @@
       "source_id": "camara_recinto_ferial_gijon",
       "source_name": "Cámara de Comercio de Gijón — Recinto Ferial y Palacio de Congresos",
       "source_url": "https://recintoferialasturias.camaragijon.es/es/tratarAplicacionAgenda.do",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -14931,10 +14955,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -15051,10 +15075,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -15156,10 +15180,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -15263,10 +15287,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -15396,10 +15420,10 @@
           "start": "2027-03-05T21:00:00+01:00",
           "venue": "teatro de la laboral",
           "ticket_url": "https://entradas.turismoasturias.es/es/laboral-ciudad-de-la-cultura/malu/",
-          "checked_at": "2027-01-01T13:51:20+01:00",
+          "checked_at": "2027-01-01T19:24:21+01:00",
           "prior_verified_at": "2026-09-22T00:04:11+02:00",
           "prior_official_url": "https://www.laboralciudaddelacultura.com/agenda/-/calendarsuite/event/malu-quince-tour/17237490/kiUgFekyAvs3",
-          "document_sha256": "27effa2de0a19eccafec073ca9240be2df9fcb8917bb1978f1373f9479b2779a"
+          "document_sha256": "98f9878ef57437e13acedee3ec74bb404e652d71b0e578cbfa4b060472e428df"
         }
       },
       "description": "Tras el lanzamiento de QUINCE , el álbum más personal y emocional de toda su trayectoria, Malú anuncia QUINCE TOUR , la nueva gira con la que recorrerá todo el país durante los próximos meses y que se extenderá hasta 2027. QUINCE TOUR será mucho más que una gira: será la traducción en directo del universo emocional de QUINCE , un proyecto en el que Malú se muestra más libre, fuerte, consciente y conectada consigo misma que nunca, donde se reconcilia con la niña que comenzó su carrera con apenas 15 años. A lo largo de todos estos meses, Malú llevará a los escenarios un show emocionante, donde convivirán las canciones de QUINCE con los grandes himnos que han marcado su carrera y forman ya parte de la historia de la música en español. Con esta nueva gira, Malú reafirma una vez más su posición como una de las artistas y voces femeninas más importantes de la música en español, abriendo una nueva etapa marcada por la honestidad, la emoción y la ilusión de volver a empezar. Salida a la venta el 3/6/2026, a las 12:00 horas. Precio: foso: 90 €. Patio de butacas (fila 1 a 10): 80 €. Patio de butacas (filas 11 a 20): 75 €. Palcos: 70 €. Anfiteatro: 65 €. Público infantil de 0 a 3 años que no ",
@@ -15496,10 +15520,10 @@
       "source_id": "gijon_arena",
       "source_name": "Gijón Arena — Próximos eventos",
       "source_url": "https://gijonarena.com/conciertos/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -15603,10 +15627,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -15708,10 +15732,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -15813,10 +15837,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -15918,10 +15942,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -16025,10 +16049,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -16132,10 +16156,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -16239,10 +16263,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -16345,10 +16369,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -16450,10 +16474,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -16557,10 +16581,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -16664,10 +16688,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -16771,10 +16795,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -16876,10 +16900,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -16906,8 +16930,19 @@
       "audience": "General",
       "registration_requirements": null,
       "image": {
-        "url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/la-vidad-despues-de-ti-TJ-1-27-540x405px.png?itok=SJXmXwqj",
-        "alt": "la vida después de ti"
+        "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/la-vidad-despues-de-ti-TJ-1-27-540x405px.png?itok=SJXmXwqj",
+        "url": "./assets/event-images/gijon/dfafac88c330cf1ba1290749.webp",
+        "alt": "la vida después de ti",
+        "cache": {
+          "source_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/la-vidad-despues-de-ti-TJ-1-27-540x405px.png?itok=SJXmXwqj",
+          "repository_path": "app/assets/event-images/gijon/dfafac88c330cf1ba1290749.webp",
+          "sha256": "dfafac88c330cf1ba1290749cbd1954e1694a098bf83459475db65361b6e0861",
+          "format": "webp",
+          "width": 540,
+          "height": 405,
+          "cached_at": "2027-01-01T18:25:47+00:00",
+          "source_content_type": "image/png"
+        }
       },
       "source_id": "teatro_jovellanos",
       "editorial": {
@@ -16919,12 +16954,7 @@
         "content_quality": "needs_enrichment",
         "content_quality_issues": [
           "generic_description"
-        ],
-        "official_image_materialization": {
-          "status": "pending",
-          "reason": "download_budget_exhausted",
-          "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/la-vidad-despues-de-ti-TJ-1-27-540x405px.png?itok=SJXmXwqj"
-        }
+        ]
       },
       "original_title": "LA VIDA DESPUÉS DE TI"
     },
@@ -16977,10 +17007,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -17006,8 +17036,19 @@
       "audience": "General",
       "registration_requirements": null,
       "image": {
-        "url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/dulcinea-TJ-1-27-540x405px.png?itok=qmV-dHjH",
-        "alt": "Dulcinea"
+        "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/dulcinea-TJ-1-27-540x405px.png?itok=qmV-dHjH",
+        "url": "./assets/event-images/gijon/0cc0a026e33f473c12e0f6c6.webp",
+        "alt": "Dulcinea",
+        "cache": {
+          "source_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/dulcinea-TJ-1-27-540x405px.png?itok=qmV-dHjH",
+          "repository_path": "app/assets/event-images/gijon/0cc0a026e33f473c12e0f6c6.webp",
+          "sha256": "0cc0a026e33f473c12e0f6c6513a5ae29e314778418295760e95e17568615b50",
+          "format": "webp",
+          "width": 540,
+          "height": 405,
+          "cached_at": "2027-01-01T18:25:47+00:00",
+          "source_content_type": "image/png"
+        }
       },
       "source_id": "teatro_jovellanos",
       "editorial": {
@@ -17019,12 +17060,7 @@
         "content_quality": "needs_enrichment",
         "content_quality_issues": [
           "generic_description"
-        ],
-        "official_image_materialization": {
-          "status": "pending",
-          "reason": "download_budget_exhausted",
-          "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/dulcinea-TJ-1-27-540x405px.png?itok=qmV-dHjH"
-        }
+        ]
       },
       "original_title": "DULCINEA"
     },
@@ -17077,10 +17113,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -17106,8 +17142,19 @@
       "audience": "General",
       "registration_requirements": null,
       "image": {
-        "url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/dulcinea-TJ-1-27-540x405px.png?itok=qmV-dHjH",
-        "alt": "Dulcinea"
+        "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/dulcinea-TJ-1-27-540x405px.png?itok=qmV-dHjH",
+        "url": "./assets/event-images/gijon/0cc0a026e33f473c12e0f6c6.webp",
+        "alt": "Dulcinea",
+        "cache": {
+          "source_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/dulcinea-TJ-1-27-540x405px.png?itok=qmV-dHjH",
+          "repository_path": "app/assets/event-images/gijon/0cc0a026e33f473c12e0f6c6.webp",
+          "sha256": "0cc0a026e33f473c12e0f6c6513a5ae29e314778418295760e95e17568615b50",
+          "format": "webp",
+          "width": 540,
+          "height": 405,
+          "cached_at": "2027-01-01T18:25:47+00:00",
+          "source_content_type": "image/png"
+        }
       },
       "source_id": "teatro_jovellanos",
       "editorial": {
@@ -17119,12 +17166,7 @@
         "content_quality": "needs_enrichment",
         "content_quality_issues": [
           "generic_description"
-        ],
-        "official_image_materialization": {
-          "status": "pending",
-          "reason": "download_budget_exhausted",
-          "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/dulcinea-TJ-1-27-540x405px.png?itok=qmV-dHjH"
-        }
+        ]
       },
       "original_title": "DULCINEA"
     },
@@ -17177,10 +17219,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -17205,8 +17247,19 @@
       "audience": "General",
       "registration_requirements": null,
       "image": {
-        "url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Encaja2--Rachid-B-TJ-1-27-540x405px.png?itok=F6CtXTCi",
-        "alt": "RACHID B"
+        "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Encaja2--Rachid-B-TJ-1-27-540x405px.png?itok=F6CtXTCi",
+        "url": "./assets/event-images/gijon/b362a062af38e0dbcea2288d.webp",
+        "alt": "RACHID B",
+        "cache": {
+          "source_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Encaja2--Rachid-B-TJ-1-27-540x405px.png?itok=F6CtXTCi",
+          "repository_path": "app/assets/event-images/gijon/b362a062af38e0dbcea2288d.webp",
+          "sha256": "b362a062af38e0dbcea2288d7dda779b084db6d924a73245df33e4ea4017e484",
+          "format": "webp",
+          "width": 540,
+          "height": 405,
+          "cached_at": "2027-01-01T18:25:47+00:00",
+          "source_content_type": "image/png"
+        }
       },
       "source_id": "teatro_jovellanos",
       "editorial": {
@@ -17218,12 +17271,7 @@
         "content_quality": "needs_enrichment",
         "content_quality_issues": [
           "generic_description"
-        ],
-        "official_image_materialization": {
-          "status": "pending",
-          "reason": "download_budget_exhausted",
-          "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Encaja2--Rachid-B-TJ-1-27-540x405px.png?itok=F6CtXTCi"
-        }
+        ]
       },
       "original_title": "RACHID B. ENCAJA2"
     },
@@ -17276,10 +17324,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -17304,8 +17352,19 @@
       "audience": "General",
       "registration_requirements": null,
       "image": {
-        "url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Encaja2--Palmeras-Negras-TJ-1-27-540x405px.png?itok=4lCLEOUA",
-        "alt": "palmeras negras"
+        "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Encaja2--Palmeras-Negras-TJ-1-27-540x405px.png?itok=4lCLEOUA",
+        "url": "./assets/event-images/gijon/3f8c860b41ec1e89162b7db3.webp",
+        "alt": "palmeras negras",
+        "cache": {
+          "source_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Encaja2--Palmeras-Negras-TJ-1-27-540x405px.png?itok=4lCLEOUA",
+          "repository_path": "app/assets/event-images/gijon/3f8c860b41ec1e89162b7db3.webp",
+          "sha256": "3f8c860b41ec1e89162b7db375aa8685bf944849194efdf4f160d3d874473ee3",
+          "format": "webp",
+          "width": 540,
+          "height": 405,
+          "cached_at": "2027-01-01T18:25:47+00:00",
+          "source_content_type": "image/png"
+        }
       },
       "source_id": "teatro_jovellanos",
       "editorial": {
@@ -17318,12 +17377,7 @@
         "content_quality_issues": [
           "generic_description"
         ],
-        "title_quality_review_required": true,
-        "official_image_materialization": {
-          "status": "pending",
-          "reason": "download_budget_exhausted",
-          "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Encaja2--Palmeras-Negras-TJ-1-27-540x405px.png?itok=4lCLEOUA"
-        }
+        "title_quality_review_required": true
       }
     },
     {
@@ -17375,10 +17429,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -17404,8 +17458,19 @@
       "audience": "General",
       "registration_requirements": null,
       "image": {
-        "url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Filarmonica-7-abril-TJ-1-27-540x405px.png?itok=r_-VI2lC",
-        "alt": "7 abril"
+        "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Filarmonica-7-abril-TJ-1-27-540x405px.png?itok=r_-VI2lC",
+        "url": "./assets/event-images/gijon/312b902560c0a23ef20f09a3.webp",
+        "alt": "7 abril",
+        "cache": {
+          "source_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Filarmonica-7-abril-TJ-1-27-540x405px.png?itok=r_-VI2lC",
+          "repository_path": "app/assets/event-images/gijon/312b902560c0a23ef20f09a3.webp",
+          "sha256": "312b902560c0a23ef20f09a358b6bef898a8e8476a0643e57ea13552d9b818be",
+          "format": "webp",
+          "width": 540,
+          "height": 405,
+          "cached_at": "2027-01-01T18:25:47+00:00",
+          "source_content_type": "image/png"
+        }
       },
       "source_id": "teatro_jovellanos",
       "editorial": {
@@ -17417,12 +17482,7 @@
         "content_quality": "needs_enrichment",
         "content_quality_issues": [
           "generic_description"
-        ],
-        "official_image_materialization": {
-          "status": "pending",
-          "reason": "download_budget_exhausted",
-          "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Filarmonica-7-abril-TJ-1-27-540x405px.png?itok=r_-VI2lC"
-        }
+        ]
       },
       "original_title": "ENTRE DOS MUNDOS"
     },
@@ -17475,10 +17535,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -17504,8 +17564,19 @@
       "audience": "General",
       "registration_requirements": null,
       "image": {
-        "url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Ospa-8-abril-TJ-1-27-540x405px.png?itok=g7_kXlcF",
-        "alt": "OSPA 8 ABRIL"
+        "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Ospa-8-abril-TJ-1-27-540x405px.png?itok=g7_kXlcF",
+        "url": "./assets/event-images/gijon/6b902500fa36c33e26cd3e12.webp",
+        "alt": "OSPA 8 ABRIL",
+        "cache": {
+          "source_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Ospa-8-abril-TJ-1-27-540x405px.png?itok=g7_kXlcF",
+          "repository_path": "app/assets/event-images/gijon/6b902500fa36c33e26cd3e12.webp",
+          "sha256": "6b902500fa36c33e26cd3e12a5afc038c428e310c6183075a5bdcb45bf50f6bf",
+          "format": "webp",
+          "width": 540,
+          "height": 405,
+          "cached_at": "2027-01-01T18:25:47+00:00",
+          "source_content_type": "image/png"
+        }
       },
       "source_id": "teatro_jovellanos",
       "editorial": {
@@ -17519,12 +17590,7 @@
         "content_quality": "needs_enrichment",
         "content_quality_issues": [
           "generic_description"
-        ],
-        "official_image_materialization": {
-          "status": "pending",
-          "reason": "download_budget_exhausted",
-          "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Ospa-8-abril-TJ-1-27-540x405px.png?itok=g7_kXlcF"
-        }
+        ]
       },
       "original_title": "BRAHMS PROKOFIEV. OSPA"
     },
@@ -17577,10 +17643,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -17605,8 +17671,19 @@
       "audience": "General",
       "registration_requirements": null,
       "image": {
-        "url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Paco-Montalvo-TJ-1-27-540x405px.png?itok=39Vm6ERp",
-        "alt": "PACO MONTALVO"
+        "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Paco-Montalvo-TJ-1-27-540x405px.png?itok=39Vm6ERp",
+        "url": "./assets/event-images/gijon/69e9de891ad3f0faa3589af1.webp",
+        "alt": "PACO MONTALVO",
+        "cache": {
+          "source_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Paco-Montalvo-TJ-1-27-540x405px.png?itok=39Vm6ERp",
+          "repository_path": "app/assets/event-images/gijon/69e9de891ad3f0faa3589af1.webp",
+          "sha256": "69e9de891ad3f0faa3589af1f9f10b35d3e0334c5baa03ed217b9f1fc90d90f8",
+          "format": "webp",
+          "width": 540,
+          "height": 405,
+          "cached_at": "2027-01-01T18:25:47+00:00",
+          "source_content_type": "image/png"
+        }
       },
       "source_id": "teatro_jovellanos",
       "editorial": {
@@ -17618,12 +17695,7 @@
         "content_quality": "needs_enrichment",
         "content_quality_issues": [
           "generic_description"
-        ],
-        "official_image_materialization": {
-          "status": "pending",
-          "reason": "download_budget_exhausted",
-          "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Paco-Montalvo-TJ-1-27-540x405px.png?itok=39Vm6ERp"
-        }
+        ]
       },
       "original_title": "PACO MONTALVO"
     },
@@ -17678,10 +17750,10 @@
       "source_id": "gijon_arena",
       "source_name": "Gijón Arena — Próximos eventos",
       "source_url": "https://gijonarena.com/conciertos/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -17702,8 +17774,19 @@
       "audience": null,
       "registration_requirements": null,
       "image": {
-        "url": "https://gijonarena.com/wp-content/uploads/2026/10/BARRYB_GIRA_FEED_GIJON.png",
-        "alt": "Barry B"
+        "origin_url": "https://gijonarena.com/wp-content/uploads/2026/10/BARRYB_GIRA_FEED_GIJON.png",
+        "url": "./assets/event-images/gijon/a6906fdd35a645c19463f595.webp",
+        "alt": "Barry B",
+        "cache": {
+          "source_url": "https://gijonarena.com/wp-content/uploads/2026/10/BARRYB_GIRA_FEED_GIJON.png",
+          "repository_path": "app/assets/event-images/gijon/a6906fdd35a645c19463f595.webp",
+          "sha256": "a6906fdd35a645c19463f59550757ec2c29630e1a67b1cce749878d3f7312b2a",
+          "format": "webp",
+          "width": 1280,
+          "height": 1600,
+          "cached_at": "2027-01-01T18:25:47+00:00",
+          "source_content_type": "image/png"
+        }
       },
       "editorial": {
         "classification": "event",
@@ -17722,12 +17805,7 @@
         "time_audit_reason": "explicit_start_time",
         "time_audit_duration_days": 1,
         "content_quality": "rich",
-        "content_quality_issues": [],
-        "official_image_materialization": {
-          "status": "pending",
-          "reason": "download_budget_exhausted",
-          "origin_url": "https://gijonarena.com/wp-content/uploads/2026/10/BARRYB_GIRA_FEED_GIJON.png"
-        }
+        "content_quality_issues": []
       }
     },
     {
@@ -17779,10 +17857,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -17809,8 +17887,19 @@
       "audience": "General",
       "registration_requirements": null,
       "image": {
-        "url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Divinas-Palabras-TJ-1-27-540x405px.png?itok=RCymle3C",
-        "alt": "DIVINAS PALABRAS"
+        "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Divinas-Palabras-TJ-1-27-540x405px.png?itok=RCymle3C",
+        "url": "./assets/event-images/gijon/c25247beb62d0d06b9dcb78e.webp",
+        "alt": "DIVINAS PALABRAS",
+        "cache": {
+          "source_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Divinas-Palabras-TJ-1-27-540x405px.png?itok=RCymle3C",
+          "repository_path": "app/assets/event-images/gijon/c25247beb62d0d06b9dcb78e.webp",
+          "sha256": "c25247beb62d0d06b9dcb78e59683c2273a917276462c1ced870fb0053de5dae",
+          "format": "webp",
+          "width": 540,
+          "height": 405,
+          "cached_at": "2027-01-01T18:25:47+00:00",
+          "source_content_type": "image/png"
+        }
       },
       "source_id": "teatro_jovellanos",
       "editorial": {
@@ -17822,12 +17911,7 @@
         "content_quality": "needs_enrichment",
         "content_quality_issues": [
           "generic_description"
-        ],
-        "official_image_materialization": {
-          "status": "pending",
-          "reason": "download_budget_exhausted",
-          "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Divinas-Palabras-TJ-1-27-540x405px.png?itok=RCymle3C"
-        }
+        ]
       },
       "original_title": "DIVINAS PALABRAS"
     },
@@ -17880,10 +17964,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -17910,8 +17994,19 @@
       "audience": "General",
       "registration_requirements": null,
       "image": {
-        "url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/adolescencia-infinita-TJ-1-27-540x405px.png?itok=RX6VpBjb",
-        "alt": "adolescencia infinita"
+        "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/adolescencia-infinita-TJ-1-27-540x405px.png?itok=RX6VpBjb",
+        "url": "./assets/event-images/gijon/324993eb8abb486ab30531e4.webp",
+        "alt": "adolescencia infinita",
+        "cache": {
+          "source_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/adolescencia-infinita-TJ-1-27-540x405px.png?itok=RX6VpBjb",
+          "repository_path": "app/assets/event-images/gijon/324993eb8abb486ab30531e4.webp",
+          "sha256": "324993eb8abb486ab30531e46efe76b6b14adfef34b1a1c3193b9d029581c0cd",
+          "format": "webp",
+          "width": 540,
+          "height": 405,
+          "cached_at": "2027-01-01T18:25:47+00:00",
+          "source_content_type": "image/png"
+        }
       },
       "source_id": "teatro_jovellanos",
       "editorial": {
@@ -17923,12 +18018,7 @@
         "content_quality": "needs_enrichment",
         "content_quality_issues": [
           "generic_description"
-        ],
-        "official_image_materialization": {
-          "status": "pending",
-          "reason": "download_budget_exhausted",
-          "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/adolescencia-infinita-TJ-1-27-540x405px.png?itok=RX6VpBjb"
-        }
+        ]
       },
       "original_title": "ADOLESCENCIA INFINITA"
     },
@@ -17981,10 +18071,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -18078,10 +18168,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -18175,10 +18265,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -18204,8 +18294,19 @@
       "audience": "General",
       "registration_requirements": null,
       "image": {
-        "url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Filarmonica-21-abril-TJ-1-27-540x405px.png?itok=UnlpEULk",
-        "alt": "21 abril"
+        "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Filarmonica-21-abril-TJ-1-27-540x405px.png?itok=UnlpEULk",
+        "url": "./assets/event-images/gijon/b9cbce7b0d221259a6998717.webp",
+        "alt": "21 abril",
+        "cache": {
+          "source_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Filarmonica-21-abril-TJ-1-27-540x405px.png?itok=UnlpEULk",
+          "repository_path": "app/assets/event-images/gijon/b9cbce7b0d221259a6998717.webp",
+          "sha256": "b9cbce7b0d221259a6998717bdcb3bdd75b2526b7a5372681963204376b04b31",
+          "format": "webp",
+          "width": 540,
+          "height": 405,
+          "cached_at": "2027-01-01T18:25:47+00:00",
+          "source_content_type": "image/png"
+        }
       },
       "source_id": "teatro_jovellanos",
       "editorial": {
@@ -18217,12 +18318,7 @@
         "content_quality": "needs_enrichment",
         "content_quality_issues": [
           "generic_description"
-        ],
-        "official_image_materialization": {
-          "status": "pending",
-          "reason": "download_budget_exhausted",
-          "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/Filarmonica-21-abril-TJ-1-27-540x405px.png?itok=UnlpEULk"
-        }
+        ]
       },
       "original_title": "MÁS ALLÁ DEL CUARTETO"
     },
@@ -18275,10 +18371,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": null,
         "registration_closed": null,
         "cancelled": false,
@@ -18304,8 +18400,19 @@
       "audience": "General",
       "registration_requirements": null,
       "image": {
-        "url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/OSPA-22-abril-TJ-1-27-540x405px.png?itok=p9OOBX-Y",
-        "alt": "OSPA 22 ABRIL"
+        "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/OSPA-22-abril-TJ-1-27-540x405px.png?itok=p9OOBX-Y",
+        "url": "./assets/event-images/gijon/eeb5a15ac2324fc4d31ebb12.webp",
+        "alt": "OSPA 22 ABRIL",
+        "cache": {
+          "source_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/OSPA-22-abril-TJ-1-27-540x405px.png?itok=p9OOBX-Y",
+          "repository_path": "app/assets/event-images/gijon/eeb5a15ac2324fc4d31ebb12.webp",
+          "sha256": "eeb5a15ac2324fc4d31ebb12602ea0bde3505d7aa87ad9df5c627f5a67753f35",
+          "format": "webp",
+          "width": 540,
+          "height": 405,
+          "cached_at": "2027-01-01T18:25:47+00:00",
+          "source_content_type": "image/png"
+        }
       },
       "source_id": "teatro_jovellanos",
       "editorial": {
@@ -18318,12 +18425,7 @@
         "content_quality_issues": [
           "generic_description",
           "opendata_only_link"
-        ],
-        "official_image_materialization": {
-          "status": "pending",
-          "reason": "download_budget_exhausted",
-          "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/OSPA-22-abril-TJ-1-27-540x405px.png?itok=p9OOBX-Y"
-        }
+        ]
       },
       "original_title": "BRAHMS PROKOFIEV. OSPA"
     },
@@ -18376,10 +18478,10 @@
       "organizer": "Ayuntamiento",
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -18406,8 +18508,19 @@
       "audience": "General",
       "registration_requirements": null,
       "image": {
-        "url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/largo-viaje-hacia-la-noche-TJ-1-27-540x405px.png?itok=zMff47ka",
-        "alt": "LARGO VIAJE HACIA LA NOCHE"
+        "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/largo-viaje-hacia-la-noche-TJ-1-27-540x405px.png?itok=zMff47ka",
+        "url": "./assets/event-images/gijon/c385c833209588c6b612e84a.webp",
+        "alt": "LARGO VIAJE HACIA LA NOCHE",
+        "cache": {
+          "source_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/largo-viaje-hacia-la-noche-TJ-1-27-540x405px.png?itok=zMff47ka",
+          "repository_path": "app/assets/event-images/gijon/c385c833209588c6b612e84a.webp",
+          "sha256": "c385c833209588c6b612e84af4631c5d668053327ad2915f2fa983a0024f0c91",
+          "format": "webp",
+          "width": 540,
+          "height": 405,
+          "cached_at": "2027-01-01T18:25:47+00:00",
+          "source_content_type": "image/png"
+        }
       },
       "source_id": "teatro_jovellanos",
       "editorial": {
@@ -18419,12 +18532,7 @@
         "content_quality": "needs_enrichment",
         "content_quality_issues": [
           "generic_description"
-        ],
-        "official_image_materialization": {
-          "status": "pending",
-          "reason": "download_budget_exhausted",
-          "origin_url": "https://www.gijon.es/sites/default/files/styles/imagen_4_3/public/2026-11/largo-viaje-hacia-la-noche-TJ-1-27-540x405px.png?itok=zMff47ka"
-        }
+        ]
       },
       "original_title": "LARGO VIAJE HACIA LA NOCHE"
     },
@@ -18479,10 +18587,10 @@
       "source_id": "gijon_arena",
       "source_name": "Gijón Arena — Próximos eventos",
       "source_url": "https://gijonarena.com/conciertos/",
-      "last_verified_at": "2027-01-01T13:51:20+01:00",
+      "last_verified_at": "2027-01-01T19:24:21+01:00",
       "public_status": {
         "source_official": true,
-        "last_verified_at": "2027-01-01T13:51:20+01:00",
+        "last_verified_at": "2027-01-01T19:24:21+01:00",
         "registration_open": true,
         "registration_closed": null,
         "cancelled": false,
@@ -18503,8 +18611,19 @@
       "audience": null,
       "registration_requirements": null,
       "image": {
-        "url": "https://gijonarena.com/wp-content/uploads/2026/11/POST-MOCEDADES_PANCHOS-GIJON.png",
-        "alt": "60 Aniversario – Mocedades y Los Panchos"
+        "origin_url": "https://gijonarena.com/wp-content/uploads/2026/11/POST-MOCEDADES_PANCHOS-GIJON.png",
+        "url": "./assets/event-images/gijon/ce9f3b722237f1134e71c0f8.webp",
+        "alt": "60 Aniversario – Mocedades y Los Panchos",
+        "cache": {
+          "source_url": "https://gijonarena.com/wp-content/uploads/2026/11/POST-MOCEDADES_PANCHOS-GIJON.png",
+          "repository_path": "app/assets/event-images/gijon/ce9f3b722237f1134e71c0f8.webp",
+          "sha256": "ce9f3b722237f1134e71c0f8b418078cb6386d62f8cb5326ea8682aa392fecab",
+          "format": "webp",
+          "width": 1080,
+          "height": 1350,
+          "cached_at": "2027-01-01T18:25:47+00:00",
+          "source_content_type": "image/png"
+        }
       },
       "editorial": {
         "classification": "event",
@@ -18523,18 +18642,13 @@
         "time_audit_reason": "explicit_start_time",
         "time_audit_duration_days": 1,
         "content_quality": "rich",
-        "content_quality_issues": [],
-        "official_image_materialization": {
-          "status": "pending",
-          "reason": "download_budget_exhausted",
-          "origin_url": "https://gijonarena.com/wp-content/uploads/2026/11/POST-MOCEDADES_PANCHOS-GIJON.png"
-        }
+        "content_quality_issues": []
       }
     }
   ],
   "publication_corrections": {
     "checked_at": "2027-01-01",
-    "active_corrections": 145,
+    "active_corrections": 146,
     "applied_count": 0,
     "applied": [],
     "reviewed_duplicates": [],
@@ -18578,24 +18692,12 @@
         "reason": "retained_enrichment"
       },
       {
-        "event_id": "gijon_laboral_ciudad_cultura_5ae5056634dd9513",
-        "reason": "title_quality_review"
-      },
-      {
         "event_id": "agenda_gijon_1b2dce7b0a5d4164",
         "reason": "retained_enrichment"
       },
       {
-        "event_id": "gijon_laboral_ciudad_cultura_a06331fc6e92663c",
-        "reason": "title_quality_review"
-      },
-      {
         "event_id": "gijon_ciclismo_asturias_66b7c0fa37d98819",
         "reason": "retained_enrichment"
-      },
-      {
-        "event_id": "gijon_laboral_ciudad_cultura_229d3806419a20b4",
-        "reason": "title_quality_review"
       },
       {
         "event_id": "agenda_gijon_d283b64ab45bec74",
@@ -18620,10 +18722,6 @@
       {
         "event_id": "agenda_gijon_cd255e4a56b111d5",
         "reason": "retained_enrichment"
-      },
-      {
-        "event_id": "gijon_laboral_ciudad_cultura_ecf39bf6542d5e24",
-        "reason": "title_quality_review"
       },
       {
         "event_id": "gijon_camara_recinto_ferial_gijon_7e543fd6e6a865e5",
@@ -18746,20 +18844,12 @@
         "reason": "retained_enrichment"
       },
       {
-        "event_id": "gijon_laboral_ciudad_cultura_4ec1d6d29b9f7752",
-        "reason": "title_quality_review"
-      },
-      {
         "event_id": "gijon_camara_recinto_ferial_gijon_107bd0657a6e9096",
         "reason": "retained_enrichment"
       },
       {
         "event_id": "agenda_gijon_c4a05b6a2740ca7b",
         "reason": "retained_enrichment"
-      },
-      {
-        "event_id": "gijon_laboral_ciudad_cultura_312e78286078f0c5",
-        "reason": "title_quality_review"
       },
       {
         "event_id": "agenda_gijon_bbb486e40dcc6586",
@@ -18792,10 +18882,6 @@
       {
         "event_id": "agenda_gijon_3960f2c2c7347476",
         "reason": "retained_enrichment"
-      },
-      {
-        "event_id": "gijon_laboral_ciudad_cultura_c3290c6e650368f9",
-        "reason": "title_quality_review"
       },
       {
         "event_id": "agenda_gijon_9119fe2616531caf",
@@ -18921,38 +19007,38 @@
   },
   "enrichment": {
     "gijon_link_quality_audit": {
-      "events_reviewed": 108,
+      "events_reviewed": 107,
       "opendata_events_reviewed": 29,
-      "municipal_alias_events_reviewed": 79,
-      "municipal_aliases_preserved": 108,
+      "municipal_alias_events_reviewed": 78,
+      "municipal_aliases_preserved": 107,
       "direct_ticketing": 0,
       "direct_registration": 48,
-      "direct_official": 37,
+      "direct_official": 36,
       "opendata_fallback": 23,
-      "direct_enrichment_reviewed": 60,
-      "direct_enrichment_promoted": 37,
+      "direct_enrichment_reviewed": 59,
+      "direct_enrichment_promoted": 36,
       "direct_descriptions_upgraded": 0,
       "direct_enrichment_unresolved": 23,
       "direct_enrichment_unresolved_titles": [
         "Exposición de fotografías",
         "ESPOSICIÓN Cultivu del güertu ecolóxicu n'Asturies (Sala 3 CCAI)",
-        "Exposición fotográfica \"PURIFICACIÓN CITOULA, TESTIGO DE UN TIEMPO\"",
         "XXV ANIVERSARIO DE LA FUNDACIÓN DEL GRUPO FILATÉLICO EL TEXU",
         "Teatro infantil en el Botánico: Navidades con sabor a cuento",
-        "Taller familiar: La Navidad se viste de naturaleza",
+        "Exposición fotográfica \"PURIFICACIÓN CITOULA, TESTIGO DE UN TIEMPO\"",
         "Teatro infantil en el Botánico: Navidades con sabor a cuento",
-        "BIENVENIDO 2027. Gala de baile BANGO ART",
-        "IV Ciclu RENE: XI Alcuentru El Presente ye’l Motor de la Hestoria",
-        "Encuentros Poéticos en el Antiguo Instituto",
+        "Taller familiar: La Navidad se viste de naturaleza",
         "BIENVENIDO 2027. Gala de música BANGO ART",
+        "IV Ciclu RENE: XI Alcuentru El Presente ye’l Motor de la Hestoria",
         "Los violentos años 20 (The Roaring Twenties)",
-        "Documental del mes: \"Un zorro bajo la luna rosa\"",
+        "BIENVENIDO 2027. Gala de baile BANGO ART",
+        "Encuentros Poéticos en el Antiguo Instituto",
         "Charla-Taller: Testamento Vital. Cómo y dónde formalizarlo",
-        "Cárceles bajo tierra. Los destacamentos penales de la minería asturiana",
+        "Documental del mes: \"Un zorro bajo la luna rosa\"",
         "Charla. El Patriarcado",
         "Teatro. El conde. Picamaro Teatro",
-        "XV Ciclo de cine africano",
+        "Cárceles bajo tierra. Los destacamentos penales de la minería asturiana",
         "XXIX Semana del Aula Popular “José Luis García Rúa”: ¿Un nuevo ciclo?",
+        "XV Ciclo de cine africano",
         "XXIX Semana del Aula Popular “José Luis García Rúa”: ¿Un nuevo ciclo?",
         "MENDELSSOHN HAYDN. OSPA",
         "Días de las camelias",
@@ -18965,41 +19051,38 @@
         "ESPOSICIÓN Cultivu del güertu ecolóxicu n'Asturies (Sala 3 CCAI)": [
           "content_mismatch:https://drupal.gijon.es/es/esposicion-cultivu-del-guertu-ecoloxicu-nasturies-sala-3-ccai"
         ],
-        "Exposición fotográfica \"PURIFICACIÓN CITOULA, TESTIGO DE UN TIEMPO\"": [
-          "content_mismatch:https://drupal.gijon.es/es/exposicion-fotografica-purificacion-citoula-testigo-de-un-tiempo"
-        ],
         "XXV ANIVERSARIO DE LA FUNDACIÓN DEL GRUPO FILATÉLICO EL TEXU": [
           "content_mismatch:https://drupal.gijon.es/es/exposicion-xxv-aniversario-de-la-fundacion-del-grupo-filatelico-el-texu"
         ],
         "Teatro infantil en el Botánico: Navidades con sabor a cuento": [
           "content_mismatch:https://drupal.gijon.es/es/teatro-infantil-en-el-botanico-navidades-con-sabor-cuento-0"
         ],
+        "Exposición fotográfica \"PURIFICACIÓN CITOULA, TESTIGO DE UN TIEMPO\"": [
+          "content_mismatch:https://drupal.gijon.es/es/exposicion-fotografica-purificacion-citoula-testigo-de-un-tiempo"
+        ],
         "Taller familiar: La Navidad se viste de naturaleza": [
           "content_mismatch:https://drupal.gijon.es/es/taller-familiar-la-navidad-se-viste-de-naturaleza"
-        ],
-        "BIENVENIDO 2027. Gala de baile BANGO ART": [
-          "content_mismatch:https://drupal.gijon.es/es/bienvenido-2027-gala-de-baile-bango-art"
-        ],
-        "IV Ciclu RENE: XI Alcuentru El Presente ye’l Motor de la Hestoria": [
-          "content_mismatch:https://drupal.gijon.es/es/iv-ciclu-rene-xi-alcuentru-el-presente-yel-motor-de-la-hestoria"
-        ],
-        "Encuentros Poéticos en el Antiguo Instituto": [
-          "content_mismatch:https://drupal.gijon.es/es/encuentros-poeticos-en-el-antiguo-instituto-23"
         ],
         "BIENVENIDO 2027. Gala de música BANGO ART": [
           "content_mismatch:https://drupal.gijon.es/es/bienvenido-2027-gala-de-musica-bango-art"
         ],
+        "IV Ciclu RENE: XI Alcuentru El Presente ye’l Motor de la Hestoria": [
+          "content_mismatch:https://drupal.gijon.es/es/iv-ciclu-rene-xi-alcuentru-el-presente-yel-motor-de-la-hestoria"
+        ],
         "Los violentos años 20 (The Roaring Twenties)": [
           "content_mismatch:https://drupal.gijon.es/es/los-violentos-anos-20-roaring-twenties"
         ],
-        "Documental del mes: \"Un zorro bajo la luna rosa\"": [
-          "content_mismatch:https://drupal.gijon.es/es/documental-del-mes-un-zorro-bajo-la-luna-rosa"
+        "BIENVENIDO 2027. Gala de baile BANGO ART": [
+          "content_mismatch:https://drupal.gijon.es/es/bienvenido-2027-gala-de-baile-bango-art"
+        ],
+        "Encuentros Poéticos en el Antiguo Instituto": [
+          "content_mismatch:https://drupal.gijon.es/es/encuentros-poeticos-en-el-antiguo-instituto-23"
         ],
         "Charla-Taller: Testamento Vital. Cómo y dónde formalizarlo": [
           "content_mismatch:https://drupal.gijon.es/es/charla-taller-testamento-vital-como-y-donde-formalizarlo-33"
         ],
-        "Cárceles bajo tierra. Los destacamentos penales de la minería asturiana": [
-          "content_mismatch:https://drupal.gijon.es/es/exposicion-carceles-bajo-tierra-los-destacamentos-penales-de-la-mineria-asturiana"
+        "Documental del mes: \"Un zorro bajo la luna rosa\"": [
+          "content_mismatch:https://drupal.gijon.es/es/documental-del-mes-un-zorro-bajo-la-luna-rosa"
         ],
         "Charla. El Patriarcado": [
           "content_mismatch:https://drupal.gijon.es/es/charla-el-patriarcado"
@@ -19007,11 +19090,14 @@
         "Teatro. El conde. Picamaro Teatro": [
           "content_mismatch:https://drupal.gijon.es/es/teatro-el-conde-picamaro-teatro"
         ],
-        "XV Ciclo de cine africano": [
-          "content_mismatch:https://drupal.gijon.es/es/xv-ciclo-de-cine-africano"
+        "Cárceles bajo tierra. Los destacamentos penales de la minería asturiana": [
+          "content_mismatch:https://drupal.gijon.es/es/exposicion-carceles-bajo-tierra-los-destacamentos-penales-de-la-mineria-asturiana"
         ],
         "XXIX Semana del Aula Popular “José Luis García Rúa”: ¿Un nuevo ciclo?": [
           "content_mismatch:https://drupal.gijon.es/es/xxix-semana-del-aula-popular-jose-luis-garcia-rua-un-nuevo-ciclo-1"
+        ],
+        "XV Ciclo de cine africano": [
+          "content_mismatch:https://drupal.gijon.es/es/xv-ciclo-de-cine-africano"
         ],
         "MENDELSSOHN HAYDN. OSPA": [
           "content_mismatch:https://drupal.gijon.es/es/mendelssohn-haydn-ospa"
@@ -19025,10 +19111,10 @@
       }
     },
     "gijon_time_quality_audit": {
-      "events_reviewed": 165,
+      "events_reviewed": 164,
       "verified_time_corrections": 0,
       "source_artifacts_removed": 0,
-      "confirmed_start_time": 118,
+      "confirmed_start_time": 117,
       "venue_hours_available": 10,
       "no_single_start_expected": 9,
       "awaiting_official_time": 2,
@@ -19166,8 +19252,8 @@
       "apify_used": false
     },
     "gijon_content_quality_audit": {
-      "events_reviewed": 172,
-      "rich": 71,
+      "events_reviewed": 171,
+      "rich": 70,
       "adequate": 28,
       "adequate_with_source_fallback": 5,
       "needs_enrichment": 68,
@@ -19380,7 +19466,9 @@
           "DIÁLOGOS",
           "DIÁLOGOS"
         ],
-        "fetch_errors": {}
+        "fetch_errors": {
+          "https://teatrojovellanos.janto.es/es/espectaculo/dialogos/160427": "HTTPError: 403 Client Error: Forbidden for url: https://teatrojovellanos.janto.es/es/espectaculo/dialogos/160427"
+        }
       }
     },
     "gijon_maintenance": {
@@ -19388,7 +19476,7 @@
       "reference_date": "2027-01-01",
       "parser_drift_preserved": 0,
       "revalidation": {
-        "checked": 17,
+        "checked": 13,
         "schedule_updates": 0,
         "images_recovered": 0,
         "cancelled_marked": 0
@@ -19415,5 +19503,5 @@
     },
     "shared_publication_content_removed": []
   },
-  "diagnostics_generated_at": "2027-01-01T13:51:34+01:00"
+  "diagnostics_generated_at": "2027-01-01T19:24:33+01:00"
 }
