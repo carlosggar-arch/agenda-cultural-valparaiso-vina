@@ -1,8 +1,8 @@
 {
   "baseline_error": null,
   "compare_ref": null,
-  "fingerprint": "d0917ba7795df4aaffe6c4fb1df59aded0b848e3c57cf277e397809391051fbe",
-  "generated_at": "2027-01-01T18:28:33Z",
+  "fingerprint": "700712fc360860a703e7ffba27a5c49925834e70746e12ebe9cfb7168aa4355b",
+  "generated_at": "2027-01-02T06:53:25Z",
   "history_schema_version": "1.0.0",
   "schema_version": "1.0.0",
   "semantic_contract": "1.0.0",
@@ -17,7 +17,7 @@
       "dominant_share": 1.0,
       "source_name": "BIOPARC Acuario de Gijón — Actividades y talleres",
       "source_url": "https://acuariogijon.es/prepara-tu-visita/actividades-y-talleres/",
-      "total": 4,
+      "total": 5,
       "unclassified": 0,
       "unclassified_rate": 0.0
     },
@@ -81,17 +81,17 @@
     },
     "gijon::jardin botanico atlantico": {
       "category_distribution": {
-        "cursos-talleres-campus": 0.333333,
-        "exposiciones": 0.166667,
-        "naturaleza-aire-libre": 0.166667,
-        "teatro": 0.333333
+        "cursos-talleres-campus": 0.2,
+        "exposiciones": 0.2,
+        "naturaleza-aire-libre": 0.2,
+        "teatro": 0.4
       },
       "city_id": "gijon",
-      "dominant_category": "cursos-talleres-campus",
-      "dominant_share": 0.333333,
+      "dominant_category": "teatro",
+      "dominant_share": 0.4,
       "source_name": "Jardín Botánico Atlántico",
       "source_url": "https://www.gijon.es/es/directorio/jardin-botanico-atlantico-de-gijon",
-      "total": 6,
+      "total": 5,
       "unclassified": 0,
       "unclassified_rate": 0.0
     },
@@ -137,19 +137,19 @@
     },
     "gijon::open data ayuntamiento de gijon xixon agenda de eventos": {
       "category_distribution": {
-        "charlas-conferencias": 0.136364,
-        "cine": 0.090909,
-        "cursos-talleres-campus": 0.272727,
-        "exposiciones": 0.363636,
-        "musica": 0.045455,
-        "teatro": 0.090909
+        "charlas-conferencias": 0.16,
+        "cine": 0.16,
+        "cursos-talleres-campus": 0.24,
+        "exposiciones": 0.32,
+        "musica": 0.04,
+        "teatro": 0.08
       },
       "city_id": "gijon",
       "dominant_category": "exposiciones",
-      "dominant_share": 0.363636,
+      "dominant_share": 0.32,
       "source_name": "Open Data Ayuntamiento de Gijón/Xixón — Agenda de Eventos",
       "source_url": "https://opendata.gijon.es/descargar.php?id=728&tipo=XHTML",
-      "total": 22,
+      "total": 25,
       "unclassified": 0,
       "unclassified_rate": 0.0
     },
@@ -168,15 +168,15 @@
     },
     "gijon::teatro jovellanos": {
       "category_distribution": {
-        "musica": 0.615385,
-        "teatro": 0.384615
+        "musica": 0.607843,
+        "teatro": 0.392157
       },
       "city_id": "gijon",
       "dominant_category": "musica",
-      "dominant_share": 0.615385,
+      "dominant_share": 0.607843,
       "source_name": "Teatro Jovellanos",
       "source_url": "https://www.gijon.es/es/directorio/teatro-jovellanos",
-      "total": 52,
+      "total": 51,
       "unclassified": 0,
       "unclassified_rate": 0.0
     },
@@ -530,12 +530,12 @@
       "unclassified_rate": 0.0
     }
   },
-  "source_ref": "330a3d0edf02d6eb1fb945ad644435267d927f9c",
+  "source_ref": "3056cfd1f5af943852197a388a7e2576f16c2679",
   "summary": {
     "anomaly_count": 0,
     "critical_anomaly_count": 0,
     "source_count": 38,
-    "total_events": 281,
+    "total_events": 283,
     "unclassified_count": 0,
     "unclassified_rate": 0.0
   },
