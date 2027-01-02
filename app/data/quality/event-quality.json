@@ -1,102 +1,102 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2027-01-02T13:22:32+00:00",
+  "generated_at": "2027-01-02T15:33:44+00:00",
   "cities": {
     "valparaiso-vina": {
       "city_id": "valparaiso-vina",
       "publication_date": "2027-01-02",
-      "generated_at": "2027-01-02T13:22:30+00:00",
+      "generated_at": "2027-01-02T15:33:42+00:00",
       "summary": {
-        "total_events": 143,
-        "average_quality_score": 81.9,
+        "total_events": 158,
+        "average_quality_score": 83.5,
         "quality_class": "correct",
         "sources_catalogued": 68,
         "sources_producing": 29,
         "sources_zero": 36,
         "review_priority_zero_sources": 36,
         "zero_sources_covered_elsewhere": 3,
-        "top3_source_share_pct": 55.9,
+        "top3_source_share_pct": 51.9,
         "unattributed_events": 0,
         "verified_inactive_zero_sources": 0
       },
       "field_coverage": {
-        "date_pct": 71.3,
-        "time_pct": 62.9,
-        "venue_pct": 97.2,
-        "image_pct": 95.1,
+        "date_pct": 74.1,
+        "time_pct": 66.5,
+        "venue_pct": 97.5,
+        "image_pct": 94.9,
         "official_link_pct": 100.0,
         "source_attribution_pct": 100.0,
-        "official_source_pct": 49.0,
-        "price_known_pct": 48.3
+        "official_source_pct": 51.9,
+        "price_known_pct": 53.2
       },
       "category_distribution": [
         {
           "id": "musica",
           "label": "Música",
-          "count": 54,
-          "share_pct": 37.8,
+          "count": 65,
+          "share_pct": 41.1,
           "underrepresented": false
         },
         {
           "id": "exposiciones",
           "label": "Exposiciones",
-          "count": 51,
-          "share_pct": 35.7,
+          "count": 52,
+          "share_pct": 32.9,
           "underrepresented": false
         },
         {
           "id": "teatro",
           "label": "Teatro",
-          "count": 15,
-          "share_pct": 10.5,
+          "count": 17,
+          "share_pct": 10.8,
           "underrepresented": false
         },
         {
           "id": "otros",
           "label": "Otros panoramas",
           "count": 13,
-          "share_pct": 9.1,
+          "share_pct": 8.2,
           "underrepresented": false
         },
         {
           "id": "cursos-talleres",
           "label": "Cursos y talleres",
           "count": 5,
-          "share_pct": 3.5,
+          "share_pct": 3.2,
+          "underrepresented": true
+        },
+        {
+          "id": "naturaleza-deportes",
+          "label": "Naturaleza y deportes",
+          "count": 3,
+          "share_pct": 1.9,
           "underrepresented": true
         },
         {
           "id": "cine",
           "label": "Cine",
           "count": 3,
-          "share_pct": 2.1,
-          "underrepresented": true
-        },
-        {
-          "id": "naturaleza-deportes",
-          "label": "Naturaleza y deportes",
-          "count": 2,
-          "share_pct": 1.4,
+          "share_pct": 1.9,
           "underrepresented": true
         }
       ],
       "area_distribution": [
         {
           "area": "Valparaíso",
-          "count": 85,
-          "share_pct": 59.4
+          "count": 99,
+          "share_pct": 62.7
         },
         {
           "area": "Viña del Mar",
-          "count": 58,
-          "share_pct": 40.6
+          "count": 59,
+          "share_pct": 37.3
         }
       ],
       "coverage_gaps": {
         "underrepresented_categories": [
           "cursos-talleres",
-          "cine",
-          "naturaleza-deportes"
+          "naturaleza-deportes",
+          "cine"
         ],
         "source_concentration_high": false,
         "review_priority_zero_sources": [
@@ -146,15 +146,15 @@
       },
       "pipeline_quality": {
         "duplicate_groups": 0,
-        "relevant_image_pct": 95.1,
+        "relevant_image_pct": 94.9,
         "removed_events": {}
       },
       "sources": [
         {
           "id": "portaltickets_valparaiso",
           "name": "PortalTickets — Región de Valparaíso",
-          "count": 48,
-          "quality_score": 98.4,
+          "count": 50,
+          "quality_score": 98.5,
           "quality_class": "excellent",
           "attention": "none",
           "covered_by_other_sources": [],
@@ -168,10 +168,11 @@
             "image_pct": 100.0,
             "official_link_pct": 100.0,
             "official_source_pct": 0.0,
-            "price_known_pct": 89.6
+            "price_known_pct": 90.0
           },
           "categories": {
-            "musica": 41,
+            "naturaleza-deportes": 1,
+            "musica": 42,
             "otros": 5,
             "teatro": 2
           },
@@ -229,6 +230,32 @@
           "verified_inactive": false
         },
         {
+          "id": "trotamundosvalpo",
+          "name": "Trotamundos Valparaíso",
+          "count": 15,
+          "quality_score": 98.0,
+          "quality_class": "excellent",
+          "attention": "none",
+          "covered_by_other_sources": [],
+          "priority": null,
+          "role": null,
+          "source_type": null,
+          "coverage": {
+            "date_pct": 100.0,
+            "time_pct": 100.0,
+            "venue_pct": 100.0,
+            "image_pct": 100.0,
+            "official_link_pct": 100.0,
+            "official_source_pct": 100.0,
+            "price_known_pct": 86.7
+          },
+          "categories": {
+            "musica": 11,
+            "teatro": 4
+          },
+          "verified_inactive": false
+        },
+        {
           "id": "enjoy_vina",
           "name": "Enjoy Viña del Mar",
           "count": 8,
@@ -258,8 +285,8 @@
         {
           "id": "deportes_vina",
           "name": "Deportes Viña del Mar",
-          "count": 6,
-          "quality_score": 86.7,
+          "count": 7,
+          "quality_score": 85.7,
           "quality_class": "correct",
           "attention": "none",
           "covered_by_other_sources": [],
@@ -268,17 +295,18 @@
           "source_type": null,
           "coverage": {
             "date_pct": 100.0,
-            "time_pct": 66.7,
-            "venue_pct": 83.3,
-            "image_pct": 50.0,
+            "time_pct": 71.4,
+            "venue_pct": 85.7,
+            "image_pct": 28.6,
             "official_link_pct": 100.0,
             "official_source_pct": 0.0,
-            "price_known_pct": 83.3
+            "price_known_pct": 85.7
           },
           "categories": {
             "cursos-talleres": 1,
             "teatro": 3,
             "naturaleza-deportes": 1,
+            "exposiciones": 1,
             "musica": 1
           },
           "verified_inactive": false
@@ -355,8 +383,8 @@
             "price_known_pct": 75.0
           },
           "categories": {
-            "exposiciones": 3,
-            "musica": 1
+            "musica": 1,
+            "exposiciones": 3
           },
           "verified_inactive": false
         },
@@ -408,32 +436,6 @@
           },
           "categories": {
             "teatro": 3
-          },
-          "verified_inactive": false
-        },
-        {
-          "id": "trotamundosvalpo",
-          "name": "Trotamundos Valparaíso",
-          "count": 3,
-          "quality_score": 90.0,
-          "quality_class": "excellent",
-          "attention": "none",
-          "covered_by_other_sources": [],
-          "priority": null,
-          "role": null,
-          "source_type": null,
-          "coverage": {
-            "date_pct": 100.0,
-            "time_pct": 100.0,
-            "venue_pct": 100.0,
-            "image_pct": 100.0,
-            "official_link_pct": 100.0,
-            "official_source_pct": 100.0,
-            "price_known_pct": 33.3
-          },
-          "categories": {
-            "musica": 1,
-            "teatro": 2
           },
           "verified_inactive": false
         },
@@ -817,7 +819,7 @@
           "id": "valparaiso_trekking",
           "name": "Valparaíso Trekking SpA",
           "count": 1,
-          "quality_score": 45.0,
+          "quality_score": 55.0,
           "quality_class": "review",
           "attention": "none",
           "covered_by_other_sources": [],
@@ -828,7 +830,7 @@
             "date_pct": 0.0,
             "time_pct": 0.0,
             "venue_pct": 100.0,
-            "image_pct": 0.0,
+            "image_pct": 100.0,
             "official_link_pct": 100.0,
             "official_source_pct": 0.0,
             "price_known_pct": 0.0
@@ -893,22 +895,22 @@
     "gijon": {
       "city_id": "gijon",
       "publication_date": "2027-01-02",
-      "generated_at": "2027-01-02T13:47:45+01:00",
+      "generated_at": "2027-01-02T15:55:23+01:00",
       "summary": {
-        "total_events": 174,
-        "average_quality_score": 97.4,
+        "total_events": 189,
+        "average_quality_score": 97.7,
         "quality_class": "excellent",
         "sources_catalogued": 50,
         "sources_producing": 19,
         "sources_zero": 31,
         "review_priority_zero_sources": 31,
         "zero_sources_covered_elsewhere": 0,
-        "top3_source_share_pct": 56.9,
+        "top3_source_share_pct": 52.4,
         "unattributed_events": 0
       },
       "field_coverage": {
         "date_pct": 100.0,
-        "time_pct": 74.7,
+        "time_pct": 77.8,
         "venue_pct": 100.0,
         "image_pct": 98.9,
         "official_link_pct": 100.0,
@@ -920,57 +922,57 @@
         {
           "id": "teatro",
           "label": "Teatro",
-          "count": 65,
-          "share_pct": 37.4,
+          "count": 73,
+          "share_pct": 38.6,
           "underrepresented": false
         },
         {
           "id": "musica",
           "label": "Música",
-          "count": 37,
-          "share_pct": 21.3,
+          "count": 41,
+          "share_pct": 21.7,
           "underrepresented": false
         },
         {
           "id": "exposiciones",
           "label": "Exposiciones",
           "count": 22,
-          "share_pct": 12.6,
+          "share_pct": 11.6,
           "underrepresented": false
         },
         {
           "id": "actividad-panorama",
           "label": "Actividad / panorama",
-          "count": 15,
-          "share_pct": 8.6,
+          "count": 17,
+          "share_pct": 9.0,
           "underrepresented": false
         },
         {
           "id": "cultura",
           "label": "Cultura",
           "count": 13,
-          "share_pct": 7.5,
+          "share_pct": 6.9,
           "underrepresented": false
         },
         {
           "id": "cine",
           "label": "Cine",
           "count": 9,
-          "share_pct": 5.2,
-          "underrepresented": false
+          "share_pct": 4.8,
+          "underrepresented": true
         },
         {
           "id": "cursos-talleres",
           "label": "Cursos y talleres",
           "count": 5,
-          "share_pct": 2.9,
+          "share_pct": 2.6,
           "underrepresented": true
         },
         {
           "id": "museos",
           "label": "Museos",
-          "count": 4,
-          "share_pct": 2.3,
+          "count": 3,
+          "share_pct": 1.6,
           "underrepresented": true
         },
         {
@@ -986,31 +988,48 @@
           "count": 2,
           "share_pct": 1.1,
           "underrepresented": true
+        },
+        {
+          "id": "cursos-talleres-campus",
+          "label": "Cursos, talleres y experiencias",
+          "count": 1,
+          "share_pct": 0.5,
+          "underrepresented": true
+        },
+        {
+          "id": "literatura",
+          "label": "Literatura",
+          "count": 1,
+          "share_pct": 0.5,
+          "underrepresented": true
         }
       ],
       "area_distribution": [
         {
           "area": "Gijón",
-          "count": 172,
+          "count": 187,
           "share_pct": 98.9
         },
         {
           "area": "VILLAVICIOSA",
           "count": 1,
-          "share_pct": 0.6
+          "share_pct": 0.5
         },
         {
           "area": "GIJON",
           "count": 1,
-          "share_pct": 0.6
+          "share_pct": 0.5
         }
       ],
       "coverage_gaps": {
         "underrepresented_categories": [
+          "cine",
           "cursos-talleres",
           "museos",
           "gastronomia-ferias",
-          "deporte-bienestar"
+          "deporte-bienestar",
+          "cursos-talleres-campus",
+          "literatura"
         ],
         "source_concentration_high": false,
         "review_priority_zero_sources": [
@@ -1102,7 +1121,8 @@
             "cine": 5,
             "teatro": 6,
             "exposiciones": 10,
-            "museos": 4,
+            "cursos-talleres-campus": 1,
+            "museos": 3,
             "cultura": 4,
             "musica": 1,
             "cursos-talleres": 2
@@ -1139,7 +1159,7 @@
           "id": "gijon_arena",
           "name": "Gijón Arena — Próximos eventos",
           "count": 14,
-          "quality_score": 96.4,
+          "quality_score": 97.1,
           "quality_class": "excellent",
           "attention": "none",
           "covered_by_other_sources": [],
@@ -1148,7 +1168,7 @@
           "source_type": null,
           "coverage": {
             "date_pct": 100.0,
-            "time_pct": 64.3,
+            "time_pct": 71.4,
             "venue_pct": 100.0,
             "image_pct": 100.0,
             "official_link_pct": 100.0,
@@ -1157,6 +1177,30 @@
           },
           "categories": {
             "musica": 14
+          }
+        },
+        {
+          "id": "meidinerz_jazz_club",
+          "name": "Meidinerz Jazz Club",
+          "count": 11,
+          "quality_score": 100.0,
+          "quality_class": "excellent",
+          "attention": "none",
+          "covered_by_other_sources": [],
+          "priority": null,
+          "role": null,
+          "source_type": null,
+          "coverage": {
+            "date_pct": 100.0,
+            "time_pct": 100.0,
+            "venue_pct": 100.0,
+            "image_pct": 100.0,
+            "official_link_pct": 100.0,
+            "official_source_pct": 100.0,
+            "price_known_pct": 100.0
+          },
+          "categories": {
+            "musica": 11
           }
         },
         {
@@ -1185,6 +1229,30 @@
           }
         },
         {
+          "id": "el_percebe_gijon",
+          "name": "El Percebe Comedy",
+          "count": 10,
+          "quality_score": 99.0,
+          "quality_class": "excellent",
+          "attention": "none",
+          "covered_by_other_sources": [],
+          "priority": null,
+          "role": null,
+          "source_type": null,
+          "coverage": {
+            "date_pct": 100.0,
+            "time_pct": 90.0,
+            "venue_pct": 100.0,
+            "image_pct": 100.0,
+            "official_link_pct": 100.0,
+            "official_source_pct": 100.0,
+            "price_known_pct": 100.0
+          },
+          "categories": {
+            "teatro": 10
+          }
+        },
+        {
           "id": "camara_recinto_ferial_gijon",
           "name": "Cámara de Comercio de Gijón — Recinto Ferial y Palacio de Congresos",
           "count": 8,
@@ -1207,6 +1275,30 @@
           "categories": {
             "gastronomia-ferias": 2,
             "actividad-panorama": 6
+          }
+        },
+        {
+          "id": "bioparc_acuario_gijon",
+          "name": "BIOPARC Acuario de Gijón — Actividades y talleres",
+          "count": 7,
+          "quality_score": 100.0,
+          "quality_class": "excellent",
+          "attention": "none",
+          "covered_by_other_sources": [],
+          "priority": null,
+          "role": null,
+          "source_type": null,
+          "coverage": {
+            "date_pct": 100.0,
+            "time_pct": 100.0,
+            "venue_pct": 100.0,
+            "image_pct": 100.0,
+            "official_link_pct": 100.0,
+            "official_source_pct": 100.0,
+            "price_known_pct": 100.0
+          },
+          "categories": {
+            "actividad-panorama": 7
           }
         },
         {
@@ -1261,54 +1353,6 @@
           }
         },
         {
-          "id": "meidinerz_jazz_club",
-          "name": "Meidinerz Jazz Club",
-          "count": 7,
-          "quality_score": 100.0,
-          "quality_class": "excellent",
-          "attention": "none",
-          "covered_by_other_sources": [],
-          "priority": null,
-          "role": null,
-          "source_type": null,
-          "coverage": {
-            "date_pct": 100.0,
-            "time_pct": 100.0,
-            "venue_pct": 100.0,
-            "image_pct": 100.0,
-            "official_link_pct": 100.0,
-            "official_source_pct": 100.0,
-            "price_known_pct": 100.0
-          },
-          "categories": {
-            "musica": 7
-          }
-        },
-        {
-          "id": "bioparc_acuario_gijon",
-          "name": "BIOPARC Acuario de Gijón — Actividades y talleres",
-          "count": 5,
-          "quality_score": 100.0,
-          "quality_class": "excellent",
-          "attention": "none",
-          "covered_by_other_sources": [],
-          "priority": null,
-          "role": null,
-          "source_type": null,
-          "coverage": {
-            "date_pct": 100.0,
-            "time_pct": 100.0,
-            "venue_pct": 100.0,
-            "image_pct": 100.0,
-            "official_link_pct": 100.0,
-            "official_source_pct": 100.0,
-            "price_known_pct": 100.0
-          },
-          "categories": {
-            "actividad-panorama": 5
-          }
-        },
-        {
           "id": "laboral_centro_arte",
           "name": "LABoral Centro de Arte y Creación Industrial",
           "count": 5,
@@ -1358,8 +1402,8 @@
           }
         },
         {
-          "id": "el_percebe_gijon",
-          "name": "El Percebe Comedy",
+          "id": "feten_gijon",
+          "name": "FETEN — Feria Internacional de Artes Escénicas",
           "count": 2,
           "quality_score": 90.0,
           "quality_class": "excellent",
@@ -1382,10 +1426,10 @@
           }
         },
         {
-          "id": "feten_gijon",
-          "name": "FETEN — Feria Internacional de Artes Escénicas",
+          "id": "la_revoltosa_gijon",
+          "name": "La Revoltosa Gijón",
           "count": 2,
-          "quality_score": 90.0,
+          "quality_score": 95.0,
           "quality_class": "excellent",
           "attention": "none",
           "covered_by_other_sources": [],
@@ -1394,7 +1438,7 @@
           "source_type": null,
           "coverage": {
             "date_pct": 100.0,
-            "time_pct": 0.0,
+            "time_pct": 50.0,
             "venue_pct": 100.0,
             "image_pct": 100.0,
             "official_link_pct": 100.0,
@@ -1402,7 +1446,8 @@
             "price_known_pct": 100.0
           },
           "categories": {
-            "teatro": 2
+            "musica": 1,
+            "literatura": 1
           }
         },
         {
@@ -1475,30 +1520,6 @@
           },
           "categories": {
             "teatro": 1
-          }
-        },
-        {
-          "id": "la_revoltosa_gijon",
-          "name": "La Revoltosa Gijón",
-          "count": 1,
-          "quality_score": 90.0,
-          "quality_class": "excellent",
-          "attention": "none",
-          "covered_by_other_sources": [],
-          "priority": null,
-          "role": null,
-          "source_type": null,
-          "coverage": {
-            "date_pct": 100.0,
-            "time_pct": 0.0,
-            "venue_pct": 100.0,
-            "image_pct": 100.0,
-            "official_link_pct": 100.0,
-            "official_source_pct": 100.0,
-            "price_known_pct": 100.0
-          },
-          "categories": {
-            "musica": 1
           }
         },
         {

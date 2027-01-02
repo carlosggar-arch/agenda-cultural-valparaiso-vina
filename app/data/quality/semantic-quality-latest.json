@@ -1,8 +1,8 @@
 {
   "baseline_error": null,
   "compare_ref": null,
-  "fingerprint": "a35319b64272f934febcaf78ea6e3352b4157a7ed426ea1de45ca0d2a0bb9618",
-  "generated_at": "2027-01-02T13:24:14Z",
+  "fingerprint": "fdb8aa57a8cb630211a44c8f0c5d69cbf7344fb5b2842cbfdc63e28451b27ea2",
+  "generated_at": "2027-01-02T15:36:06Z",
   "history_schema_version": "1.0.0",
   "schema_version": "1.0.0",
   "semantic_contract": "1.0.0",
@@ -17,7 +17,7 @@
       "dominant_share": 1.0,
       "source_name": "BIOPARC Acuario de Gijón — Actividades y talleres",
       "source_url": "https://acuariogijon.es/prepara-tu-visita/actividades-y-talleres/",
-      "total": 5,
+      "total": 7,
       "unclassified": 0,
       "unclassified_rate": 0.0
     },
@@ -53,6 +53,19 @@
       "unclassified": 0,
       "unclassified_rate": 0.0
     },
+    "gijon::el percebe comedy": {
+      "category_distribution": {
+        "teatro": 1.0
+      },
+      "city_id": "gijon",
+      "dominant_category": "teatro",
+      "dominant_share": 1.0,
+      "source_name": "El Percebe Comedy",
+      "source_url": "https://elpercebecomedy.com/percebe/",
+      "total": 9,
+      "unclassified": 0,
+      "unclassified_rate": 0.0
+    },
     "gijon::federacion de ciclismo del principado de asturias calendario": {
       "category_distribution": {
         "deportes-actividad-fisica": 1.0
@@ -75,7 +88,7 @@
       "dominant_share": 1.0,
       "source_name": "Gijón Arena — Próximos eventos",
       "source_url": "https://gijonarena.com/conciertos/",
-      "total": 9,
+      "total": 10,
       "unclassified": 0,
       "unclassified_rate": 0.0
     },
@@ -92,6 +105,19 @@
       "source_name": "Jardín Botánico Atlántico",
       "source_url": "https://www.gijon.es/es/directorio/jardin-botanico-atlantico-de-gijon",
       "total": 5,
+      "unclassified": 0,
+      "unclassified_rate": 0.0
+    },
+    "gijon::la revoltosa gijon": {
+      "category_distribution": {
+        "literatura": 1.0
+      },
+      "city_id": "gijon",
+      "dominant_category": "literatura",
+      "dominant_share": 1.0,
+      "source_name": "La Revoltosa Gijón",
+      "source_url": "https://elmicroesvuestro.wordpress.com/proximos-eventos/",
+      "total": 1,
       "unclassified": 0,
       "unclassified_rate": 0.0
     },
@@ -247,16 +273,17 @@
     },
     "valparaiso::deportes vina del mar": {
       "category_distribution": {
-        "cursos-talleres-campus": 0.333333,
-        "musica": 0.166667,
-        "teatro": 0.5
+        "cursos-talleres-campus": 0.285714,
+        "exposiciones": 0.142857,
+        "musica": 0.142857,
+        "teatro": 0.428571
       },
       "city_id": "valparaiso",
       "dominant_category": "teatro",
-      "dominant_share": 0.5,
+      "dominant_share": 0.428571,
       "source_name": "Deportes Viña del Mar",
-      "source_url": "https://www.instagram.com/p/DhSwIlkG2Fb/",
-      "total": 6,
+      "source_url": "https://visitavina.munivina.cl/",
+      "total": 7,
       "unclassified": 0,
       "unclassified_rate": 0.0
     },
@@ -410,15 +437,16 @@
     },
     "valparaiso::portaltickets region de valparaiso": {
       "category_distribution": {
-        "musica": 0.875,
-        "teatro": 0.125
+        "musica": 0.86,
+        "naturaleza-aire-libre": 0.02,
+        "teatro": 0.12
       },
       "city_id": "valparaiso",
       "dominant_category": "musica",
-      "dominant_share": 0.875,
+      "dominant_share": 0.86,
       "source_name": "PortalTickets — Región de Valparaíso",
-      "source_url": "https://www.portaldisc.com/evento/70s-80s-vina",
-      "total": 48,
+      "source_url": "https://www.portaldisc.com/evento/ravefree",
+      "total": 50,
       "unclassified": 0,
       "unclassified_rate": 0.0
     },
@@ -491,15 +519,15 @@
     },
     "valparaiso::trotamundos valparaiso": {
       "category_distribution": {
-        "musica": 0.333333,
-        "teatro": 0.666667
+        "musica": 0.733333,
+        "teatro": 0.266667
       },
       "city_id": "valparaiso",
-      "dominant_category": "teatro",
-      "dominant_share": 0.666667,
+      "dominant_category": "musica",
+      "dominant_share": 0.733333,
       "source_name": "Trotamundos Valparaíso",
       "source_url": "https://linktr.ee/trotavalparaiso",
-      "total": 3,
+      "total": 15,
       "unclassified": 0,
       "unclassified_rate": 0.0
     },
@@ -569,12 +597,12 @@
       "unclassified_rate": 0.0
     }
   },
-  "source_ref": "d8e58d68958b1b25bcacf6ffe4377a0166be4a6a",
+  "source_ref": "b9acab328eb46573687a5c620f8d00350c60b997",
   "summary": {
     "anomaly_count": 0,
     "critical_anomaly_count": 0,
-    "source_count": 41,
-    "total_events": 289,
+    "source_count": 43,
+    "total_events": 317,
     "unclassified_count": 0,
     "unclassified_rate": 0.0
   },
