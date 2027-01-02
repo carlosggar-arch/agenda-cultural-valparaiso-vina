@@ -1,8 +1,8 @@
 {
   "baseline_error": null,
   "compare_ref": null,
-  "fingerprint": "700712fc360860a703e7ffba27a5c49925834e70746e12ebe9cfb7168aa4355b",
-  "generated_at": "2027-01-02T06:53:25Z",
+  "fingerprint": "a35319b64272f934febcaf78ea6e3352b4157a7ed426ea1de45ca0d2a0bb9618",
+  "generated_at": "2027-01-02T13:24:14Z",
   "history_schema_version": "1.0.0",
   "schema_version": "1.0.0",
   "semantic_contract": "1.0.0",
@@ -188,8 +188,8 @@
       "dominant_category": "exposiciones",
       "dominant_share": 1.0,
       "source_name": "Artequin Viña del Mar",
-      "source_url": "https://artequinvina.cl/events/museo-cerrado/",
-      "total": 2,
+      "source_url": "https://artequinvina.cl/events/verano-elemental-2027/",
+      "total": 1,
       "unclassified": 0,
       "unclassified_rate": 0.0
     },
@@ -285,6 +285,32 @@
       "source_name": "Estadio Español Recreo",
       "source_url": "https://www.instagram.com/p/DhA9KYlnHHk",
       "total": 4,
+      "unclassified": 0,
+      "unclassified_rate": 0.0
+    },
+    "valparaiso::insomnia cine": {
+      "category_distribution": {
+        "cine": 1.0
+      },
+      "city_id": "valparaiso",
+      "dominant_category": "cine",
+      "dominant_share": 1.0,
+      "source_name": "Insomnia Cine",
+      "source_url": "https://www.passline.com/eventos/sanguine-2026",
+      "total": 2,
+      "unclassified": 0,
+      "unclassified_rate": 0.0
+    },
+    "valparaiso::jardin botanico nacional de vina del mar": {
+      "category_distribution": {
+        "cursos-talleres-campus": 1.0
+      },
+      "city_id": "valparaiso",
+      "dominant_category": "cursos-talleres-campus",
+      "dominant_share": 1.0,
+      "source_name": "Jardín Botánico Nacional de Viña del Mar",
+      "source_url": "https://escuelaverano.jbn.cl/",
+      "total": 2,
       "unclassified": 0,
       "unclassified_rate": 0.0
     },
@@ -384,15 +410,15 @@
     },
     "valparaiso::portaltickets region de valparaiso": {
       "category_distribution": {
-        "musica": 0.87234,
-        "teatro": 0.12766
+        "musica": 0.875,
+        "teatro": 0.125
       },
       "city_id": "valparaiso",
       "dominant_category": "musica",
-      "dominant_share": 0.87234,
+      "dominant_share": 0.875,
       "source_name": "PortalTickets — Región de Valparaíso",
       "source_url": "https://www.portaldisc.com/evento/70s-80s-vina",
-      "total": 47,
+      "total": 48,
       "unclassified": 0,
       "unclassified_rate": 0.0
     },
@@ -465,15 +491,15 @@
     },
     "valparaiso::trotamundos valparaiso": {
       "category_distribution": {
-        "musica": 0.5,
-        "teatro": 0.5
+        "musica": 0.333333,
+        "teatro": 0.666667
       },
       "city_id": "valparaiso",
-      "dominant_category": "musica",
-      "dominant_share": 0.5,
+      "dominant_category": "teatro",
+      "dominant_share": 0.666667,
       "source_name": "Trotamundos Valparaíso",
       "source_url": "https://linktr.ee/trotavalparaiso",
-      "total": 4,
+      "total": 3,
       "unclassified": 0,
       "unclassified_rate": 0.0
     },
@@ -528,14 +554,27 @@
       "total": 1,
       "unclassified": 0,
       "unclassified_rate": 0.0
+    },
+    "valparaiso::vam escenario mescalina": {
+      "category_distribution": {
+        "musica": 1.0
+      },
+      "city_id": "valparaiso",
+      "dominant_category": "musica",
+      "dominant_share": 1.0,
+      "source_name": "VAM — Escenario Mescalina",
+      "source_url": "https://www.portaldisc.com/evento/vam2027duoc14enero",
+      "total": 3,
+      "unclassified": 0,
+      "unclassified_rate": 0.0
     }
   },
-  "source_ref": "3056cfd1f5af943852197a388a7e2576f16c2679",
+  "source_ref": "d8e58d68958b1b25bcacf6ffe4377a0166be4a6a",
   "summary": {
     "anomaly_count": 0,
     "critical_anomaly_count": 0,
-    "source_count": 38,
-    "total_events": 283,
+    "source_count": 41,
+    "total_events": 289,
     "unclassified_count": 0,
     "unclassified_rate": 0.0
   },
