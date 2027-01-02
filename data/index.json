@@ -1,6 +1,20 @@
 {
   "certifications": [
     {
+      "archive_sha256": "50670c39590c4aba8a0a400fcabfac2f6275e4f297bd18485ae44d89d410c714",
+      "chain_algorithm": "sha256",
+      "head_sha": "28a02b87172e8d9fc2aaf4b7123cb875cf0d031b",
+      "path": "data/releases/v271/28a02b87172e8d9fc2aaf4b7123cb875cf0d031b.json",
+      "previous_archive_sha256": "b4fd622b672ae0c584c0578f478b3304e8576efffd6a17db96b7d7f70a894f47",
+      "previous_path": "data/releases/v271/816fffc1fb62e37d96cde74a7e15df093e04c642.json",
+      "publication_state": "published_and_visually_verified",
+      "release": 271,
+      "release_fingerprint": "d95973e95d2fe3062a6c0b3a68c4da4362c4f319a654ee46c455135a9c0b2bab",
+      "release_id": "v271-d95973e95d2f",
+      "verified_at": "2027-01-02T12:15:16Z",
+      "workflow_run_id": "53295658753"
+    },
+    {
       "archive_sha256": "b4fd622b672ae0c584c0578f478b3304e8576efffd6a17db96b7d7f70a894f47",
       "chain_algorithm": "sha256",
       "head_sha": "816fffc1fb62e37d96cde74a7e15df093e04c642",
@@ -1530,24 +1544,24 @@
   "chain": {
     "algorithm": "sha256",
     "anchor_path": "data/releases/v225/8c46f9e7a8497819248cf00a6b3c923f5c87652e.json",
-    "head_archive_sha256": "b4fd622b672ae0c584c0578f478b3304e8576efffd6a17db96b7d7f70a894f47",
-    "length": 109
+    "head_archive_sha256": "50670c39590c4aba8a0a400fcabfac2f6275e4f297bd18485ae44d89d410c714",
+    "length": 110
   },
   "contract": "vivamos-production-certification-history",
   "environment": "production",
   "latest": {
-    "archive_sha256": "b4fd622b672ae0c584c0578f478b3304e8576efffd6a17db96b7d7f70a894f47",
+    "archive_sha256": "50670c39590c4aba8a0a400fcabfac2f6275e4f297bd18485ae44d89d410c714",
     "chain_algorithm": "sha256",
-    "head_sha": "816fffc1fb62e37d96cde74a7e15df093e04c642",
-    "path": "data/releases/v271/816fffc1fb62e37d96cde74a7e15df093e04c642.json",
-    "previous_archive_sha256": "6734bd74a305ee068942649c7fdf06d093120e9ec53c4a8cd5c4f225fa77fcf0",
-    "previous_path": "data/releases/v271/2999a18d14ab08af4b977198a7aaefc7a7764933.json",
+    "head_sha": "28a02b87172e8d9fc2aaf4b7123cb875cf0d031b",
+    "path": "data/releases/v271/28a02b87172e8d9fc2aaf4b7123cb875cf0d031b.json",
+    "previous_archive_sha256": "b4fd622b672ae0c584c0578f478b3304e8576efffd6a17db96b7d7f70a894f47",
+    "previous_path": "data/releases/v271/816fffc1fb62e37d96cde74a7e15df093e04c642.json",
     "publication_state": "published_and_visually_verified",
     "release": 271,
-    "release_fingerprint": "bd253bbb886b75cf4c6390d22e7b9dcb22a074e32cff6f2972a6f6cff35d18fb",
-    "release_id": "v271-bd253bbb886b",
-    "verified_at": "2027-01-01T18:32:17Z",
-    "workflow_run_id": "53180705979"
+    "release_fingerprint": "d95973e95d2fe3062a6c0b3a68c4da4362c4f319a654ee46c455135a9c0b2bab",
+    "release_id": "v271-d95973e95d2f",
+    "verified_at": "2027-01-02T12:15:16Z",
+    "workflow_run_id": "53295658753"
   },
   "schema_version": "1.1.0"
 }
