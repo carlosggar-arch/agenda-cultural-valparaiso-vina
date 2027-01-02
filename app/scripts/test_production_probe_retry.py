@@ -101,6 +101,72 @@ class ProductionProbeRetryTests(unittest.TestCase):
         self.assertEqual(len(calls), 1)
 
 
+    def _render_fixture(self, rows):
+        module = self.module
+        event_id = "agenda_gijon_7c6a8a011acc419d"
+
+        class Driver:
+            def __init__(self):
+                self.rows = iter(rows)
+                self.calls = 0
+
+            def execute_script(self, script, target, forbidden):
+                assert target == event_id
+                assert "data-grouped-event-id" in script
+                assert forbidden == module.GIJON_FORBIDDEN_TITLE_FRAGMENT
+                self.calls += 1
+                return next(self.rows)
+
+        class Wait:
+            def __init__(self, driver, timeout, poll_frequency):
+                self.driver = driver
+                assert timeout == module.READY_TIMEOUT_SECONDS
+                assert poll_frequency == 0.05
+
+            def until(self, condition):
+                for _ in range(3):
+                    result = condition(self.driver)
+                    if result:
+                        return result
+                raise FakeTimeout("fixture timeout")
+
+        driver = Driver()
+        with patch.object(module, "WebDriverWait", Wait):
+            evidence = module.wait_for_gijon_semantic_evidence(driver, event_id)
+        return evidence, driver.calls
+
+    def test_grouped_exhibition_arrives_after_ready_flag(self):
+        empty = {"matches": [], "forbiddenHits": [], "safeMode": ""}
+        ready = {"matches": [{"id": "agenda_gijon_7c6a8a011acc419d",
+                              "category": "exposiciones", "heading": "Cosiquines de La Campa"}],
+                 "forbiddenHits": [], "safeMode": ""}
+        evidence, calls = self._render_fixture([empty, empty, ready])
+        self.assertEqual(evidence, ready)
+        self.assertEqual(calls, 3)
+
+    def test_true_absence_remains_failure_evidence(self):
+        empty = {"matches": [], "forbiddenHits": [], "safeMode": ""}
+        evidence, calls = self._render_fixture([empty, empty, empty])
+        self.assertEqual(evidence, empty)
+        self.assertEqual(calls, 3)
+
+    def test_bad_evidence_is_never_retried_away(self):
+        target = {"id": "agenda_gijon_7c6a8a011acc419d", "category": "exposiciones",
+                  "heading": "Cosiquines de La Campa"}
+        ready = {"matches": [target], "safeMode": "", "forbiddenHits": []}
+        for bad in (
+            {"matches": [target, target], "safeMode": "", "forbiddenHits": []},
+            {"matches": [{**target, "category": "musica"}], "safeMode": "", "forbiddenHits": []},
+            {"matches": [{**target, "heading": "Other title"}], "safeMode": "", "forbiddenHits": []},
+            {"matches": [], "safeMode": "active", "forbiddenHits": []},
+            {"matches": [], "safeMode": "", "forbiddenHits": [{"heading": "Malformed caption"}]},
+        ):
+            with self.subTest(bad=bad):
+                evidence, calls = self._render_fixture([bad, ready])
+                self.assertEqual(evidence, bad)
+                self.assertEqual(calls, 1)
+
+
 def run_contract() -> dict[str, object]:
     result = unittest.TextTestRunner(verbosity=1).run(
         unittest.defaultTestLoader.loadTestsFromTestCase(ProductionProbeRetryTests)

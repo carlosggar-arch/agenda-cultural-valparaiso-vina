@@ -587,6 +587,53 @@ def verify_valpo_semantics(
             driver.quit()
 
 
+def read_gijon_semantic_evidence(driver: webdriver.Chrome, event_id: str) -> dict:
+    return driver.execute_script(
+        r"""
+        const eventId = arguments[0];
+        const forbidden = arguments[1].toLocaleLowerCase('es');
+        const compact = s => String(s || '').replace(/\s+/g, ' ').trim();
+        const roots = [
+          ...document.querySelectorAll('.event-card[data-event-id]'),
+          ...document.querySelectorAll('[data-grouped-event-id]'),
+        ];
+        const cards = roots.map(root => {
+          const id = root.dataset.eventId || root.dataset.groupedEventId || '';
+          const heading = compact(root.querySelector('h3,h4,strong')?.innerText);
+          const categoryOwner = root.closest('[data-category]');
+          const category = root.dataset.category || categoryOwner?.dataset.category || '';
+          return {id, heading, category, text: compact(root.innerText)};
+        });
+        const matches = cards.filter(item => item.id === eventId);
+        const forbiddenHits = cards.filter(item => item.heading.toLocaleLowerCase('es').includes(forbidden));
+        return {matches, forbiddenHits, safeMode: document.documentElement.dataset.vivamosSafeMode || ''};
+        """,
+        event_id,
+        GIJON_FORBIDDEN_TITLE_FRAGMENT,
+    )
+
+
+def wait_for_gijon_semantic_evidence(driver: webdriver.Chrome, event_id: str) -> dict:
+    """The ready flag can precede asynchronous grouped exhibition materialization."""
+    latest: dict = {}
+
+    def evidence_ready(current):
+        nonlocal latest
+        latest = read_gijon_semantic_evidence(current, event_id)
+        # An actually observed duplicate, malformed card, or safe mode is not
+        # retried away. Only the not-yet-present target waits for the bounded
+        # render window; final exact count/category/title checks remain intact.
+        return latest if (
+            latest.get("matches") or latest.get("forbiddenHits")
+            or latest.get("safeMode") == "active"
+        ) else False
+
+    try:
+        return WebDriverWait(driver, READY_TIMEOUT_SECONDS, poll_frequency=0.05).until(evidence_ready)
+    except TimeoutException:
+        return latest
+
+
 def verify_gijon_semantics(
     origin: str,
     base: str,
@@ -604,29 +651,7 @@ def verify_gijon_semantics(
             WebDriverWait(driver, READY_TIMEOUT_SECONDS, poll_frequency=0.05).until(
                 lambda current: runtime_ready(current, "gijon", expected_release)
             )
-            evidence = driver.execute_script(
-                r"""
-                const eventId = arguments[0];
-                const forbidden = arguments[1].toLocaleLowerCase('es');
-                const compact = s => String(s || '').replace(/\s+/g, ' ').trim();
-                const roots = [
-                  ...document.querySelectorAll('.event-card[data-event-id]'),
-                  ...document.querySelectorAll('[data-grouped-event-id]'),
-                ];
-                const cards = roots.map(root => {
-                  const id = root.dataset.eventId || root.dataset.groupedEventId || '';
-                  const heading = compact(root.querySelector('h3,h4,strong')?.innerText);
-                  const categoryOwner = root.closest('[data-category]');
-                  const category = root.dataset.category || categoryOwner?.dataset.category || '';
-                  return {id, heading, category, text: compact(root.innerText)};
-                });
-                const matches = cards.filter(item => item.id === eventId);
-                const forbiddenHits = cards.filter(item => item.heading.toLocaleLowerCase('es').includes(forbidden));
-                return {matches, forbiddenHits, safeMode: document.documentElement.dataset.vivamosSafeMode || ''};
-                """,
-                semantic_case["id"],
-                GIJON_FORBIDDEN_TITLE_FRAGMENT,
-            )
+            evidence = wait_for_gijon_semantic_evidence(driver, semantic_case["id"])
             if evidence.get("safeMode") == "active":
                 raise SystemExit(f"Gijón semantic verification entered safe mode for {origin}/app")
             matches = evidence.get("matches") or []
